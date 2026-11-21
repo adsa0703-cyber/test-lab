@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>협력사 납기·입고검사 현황 | 구매·품질 운영</title>
+<style>
+:root {
+  --navy: #152e48; --ink: #182d42; --muted: #526575; --teal: #14655f;
+  --line: #d9e2e8; --soft: #f4f7f9; --late: #a84b0b; --late-bg: #fff0e0;
+  --issue: #ac3041; --issue-bg: #fceef0; --content: 1440px; --pad: clamp(16px, 3vw, 48px);
+}
+* { box-sizing: border-box; }
+html { background: white; scroll-padding-top: 16px; }
+body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.6 "Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif; font-variant-numeric: tabular-nums; word-break: keep-all; }
+a { color: inherit; }
+button, input, select { color: inherit; font: inherit; }
+button, select, summary { cursor: pointer; }
+button { background: none; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid #197c9b; outline-offset: 3px; }
+.shell { max-width: var(--content); margin: 0 auto; padding: 0 var(--pad); }
+.skip { position: absolute; left: 16px; top: -100px; z-index: 1; padding: 8px 16px; background: white; }
+.skip:focus { top: 8px; }
+.topbar { background: var(--navy); color: #fff; }
+.bar-inner, .wordmark, nav { display: flex; align-items: center; }
+.bar-inner { min-height: 60px; justify-content: space-between; gap: 20px; }
+.wordmark { gap: 11px; font-size: 17px; font-weight: 700; letter-spacing: -.055em; }
+.brand-icon { display: inline-flex; gap: 3px; align-items: end; width: 23px; height: 20px; }
+.brand-icon i { display: block; width: 5px; background: #a7ddd7; border-radius: 1px; }
+.brand-icon i:nth-child(1) { height: 8px; } .brand-icon i:nth-child(2) { height: 14px; } .brand-icon i:nth-child(3) { height: 20px; background: white; }
+nav { gap: 26px; font-size: 14px; }
+nav a { color: #e4ebf0; text-decoration: none; }
+nav a:hover { color: white; text-decoration: underline; text-underline-offset: 5px; }
+.mast { display: flex; justify-content: space-between; align-items: end; gap: 18px; padding: 31px 0 19px; }
+h1,h2,h3,h4,p,dl,dd { margin: 0; }
+h1 { font-size: clamp(26px, 3.2vw, 42px); letter-spacing: -.075em; line-height: 1.28; font-weight: 750; }
+.period { margin-top: 6px; color: var(--muted); font-size: 14px; }
+.asof { text-align: right; flex: 0 0 auto; font-size: 13px; color: var(--muted); }
+.asof strong { display: block; color: var(--navy); font: 700 17px/1.4 Arial,sans-serif; }
+.kpis { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.stat { padding: 16px 19px 14px; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 6px; min-width: 0; }
+.stat h2 { color: var(--muted); font-size: 15px; font-weight: 650; }
+.stat .metric { color: var(--accent); display: flex; align-items: baseline; gap: 3px; margin: 4px 0 3px; font: 700 clamp(30px, 3.6vw, 44px)/1.15 Arial,"Malgun Gothic",sans-serif; letter-spacing: -.05em; }
+.metric .unit { color: inherit; font: 650 .48em/1 "Malgun Gothic",sans-serif; letter-spacing: -.04em; }
+.stat small { color: var(--muted); font-size: 13px; }
+.priority { margin-top: 14px; padding: 12px 16px; display: flex; align-items: center; gap: 13px; background: #fff8f1; border: 1px solid #eedccc; border-left: 4px solid #cc712a; border-radius: 5px; }
+.priority strong { font-size: 14px; color: #874012; white-space: nowrap; }
+.priority p { flex: 1; font-size: 15px; }
+.priority a { color: #68340f; font-size: 14px; font-weight: 700; text-underline-offset: 4px; white-space: nowrap; }
+.section { margin-top: 30px; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px 20px; margin-bottom: 12px; }
+.section-head h2 { font-size: 23px; letter-spacing: -.055em; line-height: 1.35; }
+.scope { font-size: 13px; color: var(--muted); }
+.charts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.chart { min-width: 0; padding: 17px 20px 14px; border: 1px solid var(--line); border-radius: 7px; }
+.chart h3 { font-size: 17px; letter-spacing: -.035em; }
+.workbench { display: grid; grid-template-columns: minmax(0,2.05fr) minmax(295px,1fr); align-items: start; gap: 15px; }
+.panel { min-width: 0; border: 1px solid var(--line); border-radius: 7px; }
+.filters { display: grid; grid-template-columns: minmax(90px,1.1fr) minmax(83px,.93fr) minmax(85px,.93fr) minmax(125px,1.22fr) auto; align-items: end; gap: 10px; padding: 15px; background: var(--soft); border-radius: 7px 7px 0 0; border-bottom: 1px solid var(--line); }
+.filters label { display: grid; min-width: 0; gap: 4px; font-size: 13px; font-weight: 650; color: #45596a; }
+.filters input,.filters select,.filters button { width: 100%; min-width: 0; height: 39px; border: 1px solid #b6c5d0; border-radius: 4px; background-color: white; padding: 0 9px; color: var(--ink); font-size: 14px; font-weight: 500; }
+.filters select { appearance: none; padding-right: 22px; background-image: linear-gradient(45deg,transparent 50%,#526575 50%),linear-gradient(135deg,#526575 50%,transparent 50%); background-position: calc(100% - 12px) 50%,calc(100% - 8px) 50%; background-size: 4px 4px; background-repeat: no-repeat; }
+.filters button { padding: 0 12px; }
+.filters button:hover { border-color: var(--navy); }
+.result { padding: 11px 14px; font-size: 14px; font-weight: 650; }
+.table-wrap { overflow-x: auto; border-radius: 0 0 7px 7px; }
+table { width: 100%; min-width: 575px; border-collapse: collapse; text-align: left; white-space: nowrap; font-size: 14px; }
+th,td { padding: 9px 10px; border-top: 1px solid #e1e8ec; }
+thead th { background: #f2f6f8; color: #4d6171; font-size: 13px; }
+tbody th { border-left: 3px solid transparent; }
+tbody tr[data-current="true"] { background: #eef6fa; }
+tbody tr[data-current="true"] th { border-left-color: #256183; }
+.order-button { color: #1c5374; font-weight: 720; border: 0; padding: 3px 2px; text-decoration: underline; text-underline-offset: 3px; }
+.flag { display: inline-block; font-size: 13px; font-weight: 650; line-height: 1.6; padding: 1px 6px; border-radius: 4px; }
+.normal { color: var(--teal); background: #eaf4f1; }
+.late { color: var(--late); background: var(--late-bg); }
+.issue { color: var(--issue); background: var(--issue-bg); }
+.progress { color: #315477; } .finished { color: #51626d; }
+.detail { border-top: 3px solid var(--navy); padding: 15px 18px 17px; scroll-margin-top: 12px; }
+.detail h3 { font-size: 22px; line-height: 1.3; letter-spacing: -.04em; }
+.detail .meta { margin: 5px 0 13px; color: var(--muted); font-size: 14px; }
+.detail dl { font-size: 14px; display: grid; grid-template-columns: auto 1fr; gap: 5px 15px; padding: 12px 0; border-top: 1px solid var(--line); }
+.detail dt { color: var(--muted); }
+.detail dd { font-weight: 600; }
+.detail h4 { margin-top: 12px; font-size: 14px; }
+.detail p.copy { margin-top: 3px; font-size: 14px; overflow-wrap: anywhere; }
+.detail .source { border-top: 1px solid var(--line); margin-top: 15px; padding-top: 9px; color: var(--muted); font-size: 12px; }
+.empty { padding: 24px 14px; color: var(--muted); white-space: normal; }
+.criteria { margin: 20px 0 32px; padding: 11px 15px; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
+.criteria summary { width: fit-content; font-weight: 700; }
+.criteria ul { color: var(--muted); margin: 8px 0 3px; padding-left: 21px; }
+.sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+@media (max-width: 1060px) { .workbench { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .stat { padding: 12px; } .stat h2 { font-size: 14px; } .stat small { font-size: 12px; }
+  .kpis { gap: 8px; } .chart { padding: 14px; } .charts { gap: 10px; }
+}
+@media (max-width: 650px) {
+  .bar-inner { min-height: 52px; gap: 8px; } .wordmark { font-size: 15px; gap: 8px; }
+  nav { gap: 12px; font-size: 13px; } .mast { padding: 22px 0 13px; align-items: start; flex-direction: column; gap: 4px; }
+  .asof { display: flex; align-items: baseline; gap: 7px; text-align: left; } .asof strong { font-size: 14px; }
+  .kpis { grid-template-columns: repeat(2,minmax(0,1fr)); } .charts { grid-template-columns: 1fr; }
+  .priority { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; } .priority p { grid-row: 2; grid-column: 1/-1; } .priority a { grid-row: 1; grid-column: 2; }
+  .filters { grid-template-columns: repeat(2,minmax(0,1fr)); } .filters button { width: auto; justify-self: start; }
+  .section { margin-top: 24px; } .section-head h2 { font-size: 21px; }
+}
+@media (max-width: 365px) { nav { gap: 8px; font-size: 12px; } .brand-icon { display: none; } }
+.chart .chart-body { min-width: 0; margin-top: 16px; color: #263f52; font-variant-numeric: tabular-nums; }
+.chart .plot-legend, .chart .plot-quality-legend { list-style: none; margin: 0; padding: 0; }
+.chart .plot-legend { display: flex; align-items: center; gap: 17px; min-height: 20px; }
+.chart .plot-legend li, .chart .plot-quality-legend li { display: flex; gap: 7px; align-items: center; }
+.chart .plot-legend li, .chart .plot-unit { color: #4d6274; font-size: .8125rem; }
+.chart .plot-key { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 2px; }
+.chart .plot-suppliers { display: grid; gap: 10px; margin-top: 15px; }
+.chart .plot-supplier-row { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 14px; align-items: center; }
+.chart .plot-supplier-name { font-size: .875rem; white-space: nowrap; }
+.chart .plot-supplier-track { display: flex; height: 21px; border-radius: 3px; overflow: hidden; background: #eff3f5; }
+.chart .plot-supplier-segment { display: grid; place-content: center; font-size: .8125rem; color: #fff; font-weight: 700; }
+.chart .plot-quality-layout { display: grid; grid-template-columns: minmax(0,.86fr) minmax(0,1.14fr); align-items: center; gap: clamp(12px,2vw,32px); min-height: 154px; }
+.chart .plot-ring { width: min(100%, 145px); aspect-ratio: 1; justify-self: center; display: grid; place-items: center; border-radius: 50%; background: #e6eaed; }
+.chart .plot-ring-center { display: flex; width: 69%; height: 69%; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: #fff; }
+.chart .plot-ring-center span { font-size: .75rem; color: #526777; line-height: 1.35; }
+.chart .plot-ring-center strong { font-size: clamp(1.15rem,2vw,1.65rem); font-weight: 740; color: #942e3b; line-height: 1.3; }
+.chart .plot-quality-legend { display: grid; align-content: center; gap: 0; }
+.chart .plot-quality-legend li { min-height: 32px; gap: 8px; border-bottom: 1px solid #e7edf0; font-size: .875rem; }
+.chart .plot-quality-legend li:last-child { border: 0; }
+.chart .plot-quality-legend strong { margin-left: auto; font-weight: 700; white-space: nowrap; }
+.chart .plot-caption { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.chart .plot-columns { display: grid; grid-template-columns: 12px minmax(0,1fr); grid-template-rows: 91px 20px; column-gap: 5px; row-gap: 7px; margin: 23px 2px 0 0; }
+.chart .plot-y-axis, .chart .plot-field { position: relative; }
+.chart .plot-y-axis span { position: absolute; right: 0; transform: translateY(50%); color: #647788; font-size: .75rem; line-height: 1; }
+.chart .plot-field, .chart .plot-x-axis { display: grid; grid-template-columns: repeat(var(--plot-count),minmax(0,1fr)); }
+.chart .plot-gridline { position: absolute; width: 100%; left: 0; border-top: 1px solid #dbe4e9; pointer-events: none; }
+.chart .plot-bar-group { position: relative; display: flex; min-width: 0; height: 100%; align-items: flex-end; justify-content: center; gap: 3px; }
+.chart .plot-bar { position: relative; width: min(58%,28px); border-radius: 3px 3px 0 0; }
+.chart .plot-bar-group:has(> :nth-child(2)) .plot-bar { width: min(34%,19px); }
+.chart .plot-bar[data-zero="true"] { height: 2px !important; border-radius: 3px; }
+.chart .plot-bar-value { position: absolute; left: 50%; bottom: calc(100% + 3px); transform: translateX(-50%); color: #3d5365; line-height: 1; font-size: .75rem; font-weight: 650; }
+.chart .plot-value-inside { bottom: auto; top: 5px; color: #fff; }
+.chart .plot-x-axis { grid-column: 2; color: #536777; font-size: .75rem; line-height: 1; text-align: center; white-space: nowrap; }
+@media (max-width: 540px) {
+  .chart .plot-quality-layout { min-height: 144px; }
+  .chart .plot-supplier-row { gap: 8px; }
+  .chart .plot-bar-group { gap: 2px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#orders">주문 조회로 이동</a>
+<header class="topbar"><div class="shell bar-inner">
+  <div class="wordmark"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>구매·품질 운영</div>
+  <nav aria-label="대시보드 탐색"><a href="#overview">운영 요약</a><a href="#charts">지표 분석</a><a href="#orders">주문 조회</a></nav>
+</div></header>
+<main class="shell">
+  <section id="overview" aria-labelledby="title">
+    <div class="mast"><div><h1 id="title">협력사 납기·입고검사 현황</h1><p class="period" id="period"></p></div>
+      <p class="asof">집계 기준일<strong id="asof"></strong></p></div>
+    <div id="kpis" class="kpis" aria-label="전체 주문 기준 핵심 지표"></div>
+    <div class="priority"><strong>우선 검토</strong><p id="priority-text"></p><a id="open-r02" href="#detail">R02 상세 보기</a></div>
+  </section>
+  <section id="charts" class="section" aria-labelledby="charts-title">
+    <div class="section-head"><h2 id="charts-title">납기·검사 지표</h2><span class="scope" id="chart-scope"></span></div>
+    <div class="charts">
+      <article class="chart"><h3>협력사별 납기 준수와 지연</h3><div id="supplier-chart" class="chart-body"></div></article>
+      <article class="chart"><h3>입고검사 결과 구성</h3><div id="quality-chart" class="chart-body"></div></article>
+      <article class="chart"><h3>주문별 지연 일수</h3><div id="delay-chart" class="chart-body"></div></article>
+      <article class="chart"><h3>일별 입고와 검사 이상</h3><div id="receipt-chart" class="chart-body"></div></article>
+    </div>
+  </section>
+  <section id="orders" class="section" aria-labelledby="order-heading">
+    <div class="section-head"><h2 id="order-heading">주문 조회</h2><span class="scope">주문번호를 선택하면 상세 내역을 볼 수 있습니다.</span></div>
+    <div class="workbench">
+      <div class="panel">
+        <form class="filters" id="filters" aria-label="주문표 검색 및 필터">
+          <label>주문번호 검색<input type="search" id="search" name="search" placeholder="예: R02" autocomplete="off" spellcheck="false"></label>
+          <label>협력사<select id="supplier" name="supplier"><option value="">전체</option></select></label>
+          <label>처리 상태<select id="state" name="state"><option value="">전체</option></select></label>
+          <label>예외 유형<select id="exception" name="exception"><option value="">전체</option><option value="late">납기 지연</option><option value="issue">검사 이상</option><option value="both">지연 및 검사 이상</option></select></label>
+          <button type="reset" id="reset">초기화</button>
+        </form>
+        <p class="result" id="count" role="status"></p>
+        <div class="table-wrap" role="region" aria-label="주문표" tabindex="0"><table>
+          <caption class="sr">협력사 주문별 납기·검사 결과 및 처리 상태</caption>
+          <thead><tr><th scope="col">주문번호</th><th scope="col">협력사</th><th scope="col">약정 납기</th><th scope="col">실제 입고</th><th scope="col">납기 결과</th><th scope="col">검사 결과</th><th scope="col">처리 상태</th></tr></thead>
+          <tbody id="rows"></tbody></table>
+        </div>
+      </div>
+      <aside id="detail" class="detail panel" aria-label="선택한 주문 상세" aria-live="polite" tabindex="-1"></aside>
+    </div>
+  </section>
+  <details id="criteria" class="criteria"><summary>집계 기준과 출처</summary><ul>
+    <li>주문·날짜·검사 결과·처리 상태는 주문 CSV를 기준으로 집계했습니다. 비율의 분모는 전체 주문 수입니다.</li>
+    <li>입고일이 약정일보다 늦으면 지연, 검사 결과가 ‘정상’ 이외이면 검사 이상입니다. 한 주문이 두 항목에 함께 포함될 수 있습니다.</li>
+    <li>검색과 필터는 주문표와 선택 주문 상세에 적용됩니다. 지표와 그래프는 전체 주문 기준입니다.</li>
+    <li>후속조치와 종결 조건은 「협력사 납기·입고검사 현황 보고」 3쪽의 제안입니다. R02의 증빙 상태와 요청사항은 같은 보고서 2·4쪽에서 확인했습니다.</li>
+  </ul></details>
+  <noscript>대시보드 조회를 위해 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</main>
+<script type="application/json" id="order-data">[
+  {
+    "order_id": "R01",
+    "supplier": "A",
+    "due_date": "2026-11-14",
+    "received_date": "2026-11-14",
+    "quality": "정상",
+    "status": "완료"
+  },
+  {
+    "order_id": "R02",
+    "supplier": "A",
+    "due_date": "2026-11-15",
+    "received_date": "2026-11-17",
+    "quality": "외관 불량",
+    "status": "진행"
+  },
+  {
+    "order_id": "R03",
+    "supplier": "B",
+    "due_date": "2026-11-16",
+    "received_date": "2026-11-16",
+    "quality": "규격 불일치",
+    "status": "진행"
+  },
+  {
+    "order_id": "R04",
+    "supplier": "C",
+    "due_date": "2026-11-16",
+    "received_date": "2026-11-18",
+    "quality": "정상",
+    "status": "완료"
+  },
+  {
+    "order_id": "R05",
+    "supplier": "B",
+    "due_date": "2026-11-17",
+    "received_date": "2026-11-17",
+    "quality": "정상",
+    "status": "완료"
+  },
+  {
+    "order_id": "R06",
+    "supplier": "D",
+    "due_date": "2026-11-17",
+    "received_date": "2026-11-19",
+    "quality": "정상",
+    "status": "진행"
+  },
+  {
+    "order_id": "R07",
+    "supplier": "C",
+    "due_date": "2026-11-18",
+    "received_date": "2026-11-18",
+    "quality": "포장 손상",
+    "status": "진행"
+  },
+  {
+    "order_id": "R08",
+    "supplier": "D",
+    "due_date": "2026-11-19",
+    "received_date": "2026-11-19",
+    "quality": "정상",
+    "status": "완료"
+  }
+]</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const dayMs = 86400000;
+const orders = JSON.parse(byId('order-data').textContent).map(row => ({
+  id: row.order_id, supplier: row.supplier, due: row.due_date, received: row.received_date,
+  quality: row.quality, status: row.status,
+  daysLate: Math.max(0, (Date.parse(row.received_date) - Date.parse(row.due_date)) / dayMs),
+  issue: row.quality !== '정상'
+}));
+const orderById = new Map(orders.map(order => [order.id, order]));
+const byDate = orders.map(order => order.received).sort();
+const suppliers = [...new Set(orders.map(order => order.supplier))].sort();
+const lateCount = orders.filter(order => order.daysLate > 0).length;
+const issueCount = orders.filter(order => order.issue).length;
+const progressCount = orders.filter(order => order.status === '진행').length;
+const onTime = orders.length - lateCount;
+const formatDate = value => value.replaceAll('-', '.');
+const shortDate = value => formatDate(value.slice(5));
+const percent = count => (100 * count / orders.length).toFixed(1);
+const el = (tag, words, cls) => {
+  const node = document.createElement(tag);
+  if (words !== undefined) node.textContent = words;
+  if (cls) node.className = cls;
+  return node;
+};
+const reportPlan = {
+  R02: {
+    action: '검사 사진과 검사성적서 보유 여부를 확인합니다. 협력사 A에 지연 경위와 불량 원인을 구분해 회신하도록 요청하고, 불량 범위·수량과 근거 자료를 대조합니다.',
+    close: '지연이 일정에 미친 영향과 불량품 처분을 검토합니다. 시정조치 이행 및 효과를 확인한 뒤, 근거와 종결 판단을 기록합니다.'
+  },
+  R03: {
+    action: '발주 규격과 입고품을 대조하고 규격 차이와 영향 범위를 확인합니다.',
+    close: '차이 항목과 적용 범위를 기록하고, 처분 또는 재검 결과를 확인합니다.'
+  },
+  R06: {
+    action: '협력사 D에 지연 경위를 확인하고 후속 일정에 미친 영향을 검토합니다.',
+    close: '지연 경위와 후속 일정 영향, 필요한 대응 결과를 기록합니다.'
+  },
+  R07: {
+    action: '포장 손상 부위와 내용물에 미친 영향을 확인하고 처리 방법을 검토합니다.',
+    close: '내용물 점검 결과와 포장 손상에 대한 처분을 기록합니다.'
+  }
+};
+function renderSummary() {
+  const total = orders.length;
+  const metrics = [
+    ['전체 주문', total, '건', '협력사 ' + suppliers.length + '곳', '#19374f'],
+    ['납기 준수율', percent(onTime), '%', '준수 ' + onTime + '건 · 지연 ' + lateCount + '건', '#14655f'],
+    ['검사 이상률', percent(issueCount), '%', '검사 이상 ' + issueCount + '건 / 전체 ' + total + '건', '#ac3041'],
+    ['진행 건수', progressCount, '건', '완료 ' + (total-progressCount) + '건 / 전체 ' + total + '건', '#315477']
+  ];
+  for (const [label, value, unit, note, color] of metrics) {
+    const card = el('article', undefined, 'stat');
+    card.style.setProperty('--accent', color);
+    const metric = el('strong', String(value), 'metric');
+    metric.append(el('span', unit, 'unit'));
+    card.append(el('h2', label), metric, el('small', note));
+    byId('kpis').append(card);
+  }
+  byId('period').textContent = '입고 기간 ' + formatDate(byDate[0]) + ' – ' + formatDate(byDate.at(-1));
+  byId('asof').textContent = formatDate(byDate.at(-1));
+  byId('chart-scope').textContent = '전체 주문 ' + total + '건 기준';
+  const focus = orderById.get('R02');
+  byId('priority-text').textContent = 'R02는 약정일보다 ' + focus.daysLate + '일 늦게 입고됐으며, 검사 결과는 ‘' + focus.quality + '’입니다.';
+}
+function addFacts(pairs) {
+  const list = el('dl');
+  for (const [key, value, cls] of pairs) {
+    const desc = el('dd');
+    desc.append(cls ? el('span', value, 'flag ' + cls) : document.createTextNode(value));
+    list.append(el('dt', key), desc);
+  }
+  return list;
+}
+function addSection(container, heading, body) {
+  container.append(el('h4', heading), el('p', body, 'copy'));
+}
+function renderDetail(order) {
+  const detail = byId('detail');
+  detail.replaceChildren();
+  if (!order) {
+    detail.append(el('h3', '주문 상세'), el('p', '현재 조건에 해당하는 주문이 없습니다.', 'meta'));
+    return;
+  }
+  detail.append(el('h3', order.id + ' 주문 상세'), el('p', '협력사 ' + order.supplier + ' · 처리 ' + order.status, 'meta'));
+  detail.append(addFacts([
+    ['약정 납기', formatDate(order.due)], ['실제 입고', formatDate(order.received)],
+    ['납기 결과', order.daysLate ? order.daysLate + '일 지연' : '준수', order.daysLate ? 'late' : 'normal'],
+    ['입고검사', order.quality, order.issue ? 'issue' : 'normal']
+  ]));
+  if (order.id === 'R02') {
+    detail.append(el('h4', '증빙 상태 · IQC-R02'));
+    detail.append(addFacts([['검사 사진', '첨부 없음'], ['검사성적서', '첨부 없음'],
+      ['불량 범위·수량', '미확인(기록 없음)'], ['발생 원인', '미확인(확인 전)']]));
+  }
+  const plan = reportPlan[order.id];
+  if (plan) {
+    addSection(detail, '후속조치(안)', plan.action);
+    addSection(detail, '종결 조건(안)', plan.close);
+  }
+  if (order.id === 'R02') addSection(detail, '시정조치 요청서', '발행은 결재 요청 단계이며, 담당자와 회신 기한은 발행 시 지정합니다.');
+  detail.append(el('p', order.id === 'R02' ? '근거  주문 CSV R02 · 보고서 2~4쪽' :
+    '근거  주문 CSV ' + order.id + (plan ? ' · 보고서 3쪽' : ''), 'source'));
+}
+let currentId = 'R02';
+function filteredOrders() {
+  const query = byId('search').value.trim().toUpperCase();
+  const supplier = byId('supplier').value, state = byId('state').value, kind = byId('exception').value;
+  return orders.filter(order => {
+    const delayed = order.daysLate > 0;
+    const exceptionMatch = !kind || (kind === 'late' && delayed) || (kind === 'issue' && order.issue) || (kind === 'both' && delayed && order.issue);
+    return order.id.includes(query) && (!supplier || order.supplier === supplier) && (!state || order.status === state) && exceptionMatch;
+  });
+}
+function selectOrder(id) {
+  currentId = id;
+  for (const button of byId('rows').querySelectorAll('button[data-order]')) {
+    const selected = id === button.dataset.order;
+    button.setAttribute('aria-pressed', String(selected));
+    button.closest('tr').dataset.current = String(selected);
+  }
+  renderDetail(orderById.get(id));
+}
+function statusCell(value, cls) {
+  const cell = el('td'); cell.append(el('span', value, 'flag ' + cls)); return cell;
+}
+function renderOrders() {
+  const visible = filteredOrders();
+  if (!visible.some(order => order.id === currentId)) currentId = visible[0]?.id;
+  const rows = byId('rows');
+  rows.replaceChildren();
+  for (const order of visible) {
+    const row = el('tr'), rowHeader = el('th'), button = el('button', order.id, 'order-button');
+    rowHeader.scope = 'row';
+    button.type = 'button'; button.dataset.order = order.id; button.setAttribute('aria-controls','detail');
+    rowHeader.append(button);
+    row.append(rowHeader, el('td', order.supplier), el('td', shortDate(order.due)), el('td', shortDate(order.received)),
+      statusCell(order.daysLate ? order.daysLate + '일 지연' : '준수', order.daysLate ? 'late' : 'normal'),
+      statusCell(order.quality, order.issue ? 'issue' : 'normal'), el('td', order.status, order.status === '진행' ? 'progress' : 'finished'));
+    rows.append(row);
+  }
+  if (!visible.length) {
+    const row = el('tr'), cell = el('td', '조건에 맞는 주문이 없습니다. 검색어나 필터를 변경해 주세요.', 'empty');
+    cell.colSpan = 7; row.append(cell); rows.append(row);
+  }
+  byId('count').textContent = '조회 ' + visible.length + '건 / 전체 ' + orders.length + '건';
+  selectOrder(currentId);
+}
+for (const value of suppliers) byId('supplier').add(new Option('협력사 ' + value, value));
+for (const value of [...new Set(orders.map(order => order.status))].sort()) byId('state').add(new Option(value, value));
+byId('filters').addEventListener('submit', event => event.preventDefault());
+byId('search').addEventListener('input', renderOrders);
+for (const id of ['supplier','state','exception']) byId(id).addEventListener('change', renderOrders);
+byId('filters').addEventListener('reset', event => {
+  event.preventDefault();
+  for (const id of ['search','supplier','state','exception']) byId(id).value = '';
+  currentId = 'R02'; renderOrders();
+});
+byId('rows').addEventListener('click', event => {
+  const button = event.target.closest('button[data-order]');
+  if (button) selectOrder(button.dataset.order);
+});
+byId('open-r02').addEventListener('click', () => {
+  if (!filteredOrders().some(order => order.id === 'R02')) byId('filters').reset();
+  selectOrder('R02'); byId('detail').focus({preventScroll:true});
+});
+function renderCharts(orders) {
+  const navy = '#285575';
+  const teal = '#316e79';
+  const orange = '#b65514';
+  const red = '#be4351';
+  const dayInMs = 86400000;
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function legend(series) {
+    const list = el('ul', 'plot-legend');
+    for (const item of series) {
+      const entry = el('li');
+      const key = el('i', 'plot-key');
+      key.style.background = item.color;
+      key.setAttribute('aria-hidden', 'true');
+      entry.append(key, document.createTextNode(item.name));
+      list.append(entry);
+    }
+    return list;
+  }
+
+  function describeChart(node, label) {
+    node.setAttribute('role', 'img');
+    node.setAttribute('aria-label', label);
+    return node;
+  }
+
+  function supplierPlot() {
+    const container = document.getElementById('supplier-chart');
+    const suppliers = [...new Set(orders.map(order => order.supplier))].sort();
+    const groups = suppliers.map(supplier => {
+      const matches = orders.filter(order => order.supplier === supplier);
+      const late = matches.filter(order => order.daysLate > 0).length;
+      return { supplier, total: matches.length, late, onTime: matches.length - late };
+    });
+    const maximum = Math.max(1, ...groups.map(group => group.total));
+    const rows = el('div', 'plot-suppliers');
+    for (const group of groups) {
+      const row = describeChart(el('div', 'plot-supplier-row'),
+        '협력사 ' + group.supplier + ', 납기 준수 ' + group.onTime + '건, 납기 지연 ' + group.late + '건');
+      const track = el('div', 'plot-supplier-track');
+      for (const [count, color, name] of [[group.onTime, teal, '납기 준수'], [group.late, orange, '납기 지연']]) {
+        if (!count) continue;
+        const bar = el('span', 'plot-supplier-segment', count);
+        bar.style.width = (100 * count / maximum) + '%';
+        bar.style.background = color;
+        bar.title = name + ' ' + count + '건';
+        track.append(bar);
+      }
+      row.append(el('span', 'plot-supplier-name', '협력사 ' + group.supplier), track);
+      rows.append(row);
+    }
+    container.replaceChildren(legend([{ name: '준수', color: teal }, { name: '지연', color: orange }]), rows);
+  }
+
+  function qualityPlot() {
+    const container = document.getElementById('quality-chart');
+    const colors = [teal, '#ae3444', '#cd5665', '#de8a97'];
+    const labels = [...new Set(orders.map(order => order.quality))];
+    if (labels.includes('정상')) {
+      labels.splice(labels.indexOf('정상'), 1);
+      labels.unshift('정상');
+    }
+    const total = orders.length;
+    const issues = orders.filter(order => order.issue).length;
+    const layout = el('div', 'plot-quality-layout');
+    const donut = describeChart(el('div', 'plot-ring'), '전체 ' + total + '건 중 검사 이상 ' + issues + '건');
+    const list = el('ul', 'plot-quality-legend');
+    const fills = [];
+    let start = 0;
+    let issueColorIndex = 0;
+    labels.forEach(label => {
+      const count = orders.filter(order => order.quality === label).length;
+      const color = label === '정상' ? colors[0] : colors[1 + issueColorIndex++ % 3];
+      const end = start + 100 * count / total;
+      fills.push(color + ' ' + start + '% ' + end + '%');
+      start = end;
+      const item = el('li');
+      const key = el('i', 'plot-key');
+      key.style.background = color;
+      item.append(key, el('span', '', label), el('strong', '', count + '건'));
+      list.append(item);
+    });
+    if (fills.length) donut.style.backgroundImage = 'conic-gradient(' + fills.join(', ') + ')';
+    const inner = el('div', 'plot-ring-center');
+    inner.append(el('span', '', '검사 이상'), el('strong', '', issues + '건'));
+    donut.append(inner);
+    layout.append(donut, list);
+    container.replaceChildren(layout);
+  }
+
+  function columnPlot(containerId, labels, series, unit) {
+    const container = document.getElementById(containerId);
+    const maximum = Math.max(1, ...series.flatMap(item => item.values));
+    const plot = el('div', 'plot-columns');
+    const yAxis = el('div', 'plot-y-axis');
+    const field = el('div', 'plot-field');
+    const xAxis = el('div', 'plot-x-axis');
+    field.style.setProperty('--plot-count', labels.length || 1);
+    xAxis.style.setProperty('--plot-count', labels.length || 1);
+    const ticks = maximum <= 4 ? maximum : 4;
+    for (let tick = 0; tick <= ticks; tick++) {
+      const fraction = tick / ticks;
+      const guide = el('div', 'plot-gridline');
+      guide.style.bottom = (100 * fraction) + '%';
+      field.append(guide);
+      const number = el('span', '', String(Number((fraction * maximum).toFixed(1))));
+      number.style.bottom = guide.style.bottom;
+      yAxis.append(number);
+    }
+    labels.forEach((label, position) => {
+      const values = series.map(item => item.name + ' ' + item.values[position] + unit).join(', ');
+      const group = describeChart(el('div', 'plot-bar-group'), label + ', ' + values);
+      group.title = label + ' · ' + values;
+      for (const item of series) {
+        const value = item.values[position];
+        const bar = el('div', 'plot-bar');
+        bar.dataset.zero = String(value === 0);
+        bar.style.background = item.color;
+        bar.style.height = (100 * value / maximum) + '%';
+        const number = el('span', 'plot-bar-value', String(value));
+        if (series.length > 1 && value > 0) number.classList.add('plot-value-inside');
+        bar.append(number);
+        group.append(bar);
+      }
+      field.append(group);
+      xAxis.append(el('span', '', label));
+    });
+    plot.append(yAxis, field, xAxis);
+    const top = el('div', 'plot-caption');
+    top.append(legend(series), el('span', 'plot-unit', '단위 · ' + unit));
+    container.replaceChildren(top, plot);
+  }
+
+  function receiptsPlot() {
+    const received = orders.map(order => order.received).sort();
+    const dates = [];
+    if (received.length) {
+      const end = Date.parse(received[received.length - 1]);
+      for (let cursor = Date.parse(received[0]); cursor <= end; cursor += dayInMs) {
+        dates.push(new Date(cursor).toISOString().slice(0, 10));
+      }
+    }
+    const groups = dates.map(date => orders.filter(order => order.received === date));
+    columnPlot('receipt-chart', dates.map(date => date.slice(5).replace('-', '.')), [
+      { name: '전체 입고', color: navy, values: groups.map(group => group.length) },
+      { name: '검사 이상', color: red, values: groups.map(group => group.filter(order => order.issue).length) }
+    ], '건');
+  }
+
+  supplierPlot();
+  qualityPlot();
+  columnPlot('delay-chart', orders.map(order => order.id), [
+    { name: '납기 지연', color: orange, values: orders.map(order => order.daysLate) }
+  ], '일');
+  receiptsPlot();
+}
+renderSummary();
+renderOrders();
+renderCharts(orders);
+</script>
+</body>
+</html>
