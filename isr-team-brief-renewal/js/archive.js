@@ -1,0 +1,246 @@
+/* 출처·자료실 — 검색, 필터, 상세 패널, 확인 범위 */
+(function () {
+  'use strict';
+  var S = window.ISR_SOURCES || [];
+  var R = window.ISR_REVIEWS || [];
+  var esc = window.ISR.esc;
+  if (!S.length) return;
+
+  var state = { q: '', inst: '', year: '', proj: '', access: '' };
+  var grid = document.getElementById('list');
+  var countEl = document.getElementById('count');
+
+  /* ---------- 필터 옵션 ---------- */
+  function fillSelect(sel, values, label) {
+    if (!sel) return;
+    values.forEach(function (v) {
+      var o = document.createElement('option');
+      o.value = v; o.textContent = v + (label || '');
+      sel.appendChild(o);
+    });
+  }
+  var insts = Array.from(new Set(S.map(function (s) { return s.institution; }))).sort(function (a, b) {
+    return a.localeCompare(b, 'ko');
+  });
+  var yrs = Array.from(new Set(S.map(function (s) { return (s.date || '').match(/\d{4}/); })
+    .filter(Boolean).map(function (m) { return m[0]; }))).sort().reverse();
+  var projs = Array.from(new Set([].concat.apply([], S.map(function (s) { return s.projects || []; })))).sort(function (a, b) {
+    return a.localeCompare(b, 'ko');
+  });
+  fillSelect(document.getElementById('f-inst'), insts);
+  fillSelect(document.getElementById('f-year'), yrs, '년');
+  fillSelect(document.getElementById('f-proj'), projs);
+
+  /* ---------- 목록 ---------- */
+  function match(s) {
+    if (state.inst && s.institution !== state.inst) return false;
+    if (state.year && (s.date || '').indexOf(state.year) < 0) return false;
+    if (state.proj && (s.projects || []).indexOf(state.proj) < 0) return false;
+    if (state.access && s.access !== state.access) return false;
+    if (state.q) {
+      var hay = [s.id, s.title, s.institution, s.kind, s.date, s.summary, s.locator, (s.projects || []).join(' ')]
+        .join(' ').toLowerCase();
+      if (hay.indexOf(state.q.toLowerCase()) < 0) return false;
+    }
+    return true;
+  }
+
+  function draw() {
+    var rows = S.filter(match);
+    if (countEl) {
+      countEl.innerHTML = '<b>' + rows.length + '</b>건 표시 중 · 전체 ' + S.length + '건' +
+        (state.access === 'internal' ? ' · 내부 근거' : state.access === 'public' ? ' · 공개 문헌' : '');
+    }
+    if (!rows.length) {
+      grid.innerHTML = '<p class="tl-empty">조건에 맞는 자료가 없다. 필터를 초기화하거나 키워드를 바꿔 보라.</p>';
+      return;
+    }
+    grid.innerHTML = rows.map(function (s) {
+      var internal = s.access === 'internal';
+      return '<article class="src-card' + (internal ? ' internal' : '') + '" tabindex="0" role="button" data-id="' + esc(s.id) + '" aria-label="' + esc(s.id + ' ' + s.title + ' 상세 열기') + '">' +
+        '<div class="sc-top"><span class="sc-id">' + esc(s.id) + '</span>' +
+        '<span class="badge ' + (internal ? 'amber' : 'plain') + '">' + esc(s.kind) + '</span></div>' +
+        '<h4>' + esc(s.title) + '</h4>' +
+        '<div class="sc-inst">' + esc(s.institution) + '</div>' +
+        '<p class="sc-sum">' + esc(s.summary) + '</p>' +
+        '<div class="sc-foot"><span class="sc-date">' + esc(s.date) + '</span>' +
+        '<span class="badge ' + (internal ? 'amber' : 'cyan') + '" style="font-size:9.5px">' +
+        (internal ? '내부 근거' : '공개') + '</span></div>' +
+        '</article>';
+    }).join('');
+
+    grid.querySelectorAll('.src-card').forEach(function (c) {
+      c.addEventListener('click', function () { open(c.getAttribute('data-id')); });
+      c.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c.getAttribute('data-id')); }
+      });
+    });
+  }
+
+  /* ---------- 상세 ---------- */
+  var modal = document.getElementById('modal');
+  var mbody = document.getElementById('modal-body');
+  var lastFocus = null;
+
+  function usesLabel(u) {
+    return String(u).split(/[,·]/).map(function (x) {
+      var t = x.trim();
+      if (/^3-/.test(t)) return '과거 10년 ' + t;
+      if (/^4-/.test(t)) return '미래 ISR ' + t;
+      if (/^5-/.test(t)) return '방법론·AI ' + t;
+      if (/^6-/.test(t)) return '출처·자료실 ' + t;
+      return t;
+    }).join(' · ');
+  }
+
+  function block(label, text) {
+    if (!text) return '';
+    return '<div class="m-block"><div class="m-k">' + esc(label) + '</div><p>' + esc(text) + '</p></div>';
+  }
+
+  function open(id) {
+    var s = S.filter(function (x) { return x.id === id; })[0];
+    if (!s || !modal) return;
+    lastFocus = document.activeElement;
+    var internal = s.access === 'internal';
+    mbody.innerHTML =
+      '<div class="sc-top" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' +
+      '<span class="badge ' + (internal ? 'amber' : 'cyan') + '">' + esc(s.id) + '</span>' +
+      '<span class="badge plain">' + esc(s.kind) + '</span>' +
+      '<span class="badge ' + (internal ? 'amber' : 'emerald') + '">' + (internal ? '내부 근거' : '공개 문헌') + '</span>' +
+      '</div>' +
+      '<h3 id="m-title">' + esc(s.title) + '</h3>' +
+      '<p class="m-inst">' + esc(s.institution) + ' · ' + esc(s.date) + '</p>' +
+      '<div class="m-body">' +
+      block('요약', s.summary) +
+      block('인용 위치', s.locator) +
+      block('판단 한계', s.limits) +
+      block('확인 상태', s.status) +
+      (s.uses ? block('본문 사용', usesLabel(s.uses)) : '') +
+      (s.projects && s.projects.length ? '<div class="m-block"><div class="m-k">사업·분야</div><p>' + s.projects.map(function (p) { return '<span class="badge plain" style="margin-right:5px">' + esc(p) + '</span>'; }).join('') + '</p></div>' : '') +
+      '</div>' +
+      '<div class="m-actions">' +
+      (s.url && /^https?:/.test(s.url)
+        ? '<a class="btn primary" href="' + esc(s.url) + '" target="_blank" rel="noopener">원문 열기 ↗</a>'
+        : '<span class="badge plain">외부 링크 없음</span>') +
+      '<button class="btn" type="button" data-close>닫기</button>' +
+      '</div>';
+
+    modal.hidden = false;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    modal.querySelector('.panel').scrollTop = 0;
+    var close = modal.querySelector('.close');
+    if (close) close.focus();
+
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set('source', s.id);
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) { /* file:// 등에서 실패해도 무시 */ }
+  }
+
+  function close() {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    try {
+      var u = new URL(location.href);
+      u.searchParams.delete('source');
+      history.replaceState(null, '', u.pathname + (u.search === '?' ? '' : u.search) + u.hash);
+    } catch (e) { }
+  }
+
+  if (modal) {
+    modal.addEventListener('click', function (e) {
+      if (e.target.hasAttribute('data-close')) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('open')) close();
+    });
+  }
+
+  /* ---------- 이벤트 ---------- */
+  var q = document.getElementById('q'), qt;
+  if (q) q.addEventListener('input', function () {
+    clearTimeout(qt);
+    qt = setTimeout(function () { state.q = q.value.trim(); draw(); }, 120);
+  });
+  ['f-inst', 'f-year', 'f-proj'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('change', function () {
+      state[id === 'f-inst' ? 'inst' : id === 'f-year' ? 'year' : 'proj'] = el.value;
+      draw();
+    });
+  });
+  document.querySelectorAll('.fbtn[data-access]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.access = b.getAttribute('data-access');
+      document.querySelectorAll('.fbtn[data-access]').forEach(function (x) {
+        x.setAttribute('aria-pressed', String(x === b));
+      });
+      draw();
+    });
+  });
+  var reset = document.getElementById('reset');
+  if (reset) reset.addEventListener('click', function () {
+    state = { q: '', inst: '', year: '', proj: '', access: '' };
+    if (q) q.value = '';
+    ['f-inst', 'f-year', 'f-proj'].forEach(function (id) {
+      var el = document.getElementById(id); if (el) el.value = '';
+    });
+    document.querySelectorAll('.fbtn[data-access]').forEach(function (x) {
+      x.setAttribute('aria-pressed', String(x.getAttribute('data-access') === ''));
+    });
+    draw();
+  });
+
+  draw();
+
+  /* ---------- 확인 범위 표 ---------- */
+  (function reviews() {
+    var root = document.getElementById('review-root');
+    if (!root) return;
+    function render(qv) {
+      var rows = R.filter(function (r) {
+        if (!qv) return true;
+        return (r.key + ' ' + r.title + ' ' + r.level + ' ' + r.detail).toLowerCase().indexOf(qv.toLowerCase()) >= 0;
+      });
+      root.innerHTML = '<div class="tbl-wrap"><table class="tbl" style="min-width:820px">' +
+        '<caption>기존 v3의 문헌별 원문 확인 범위 · ' + rows.length + '건</caption>' +
+        '<thead><tr><th scope="col" style="width:22%">검토 ID·문헌</th><th scope="col" style="width:28%">확인 수준·원인</th><th scope="col">해당 대목과 판단 한계</th></tr></thead><tbody>' +
+        rows.map(function (r) {
+          var lines = String(r.detail).split('\n');
+          return '<tr><th scope="row"><span style="font-family:var(--mono);font-size:10.5px;color:#a8ecff">' + esc(r.key) + '</span><br><span style="font-weight:600;color:var(--ink-soft);font-size:12.5px">' + esc(r.title) + '</span></th>' +
+            '<td style="font-size:12px">' + esc(r.level) + '</td>' +
+            '<td style="font-size:12px">' + lines.map(function (l, i) {
+              return i === 0 ? '<span style="color:var(--ink-soft)">' + esc(l) + '</span>' : '<br>' + esc(l);
+            }).join('') + '</td></tr>';
+        }).join('') + '</tbody></table>' +
+        '<p class="tbl-note">직접 본문·직접 원표는 해당 대목을 확인한 기록, ‘v2 기록 내용 확인’은 보관 기록을 읽은 상태, ‘열람 실패·시간 초과’는 원문 접근이 제한된 원인이다.</p></div>';
+    }
+    render('');
+    var qv = document.getElementById('qv'), t;
+    if (qv) qv.addEventListener('input', function () {
+      clearTimeout(t);
+      t = setTimeout(function () { render(qv.value.trim()); }, 120);
+    });
+  })();
+
+  /* ---------- ?source= 딥링크 ---------- */
+  function fromQuery() {
+    var id = null;
+    try { id = new URL(location.href).searchParams.get('source'); } catch (e) { }
+    if (!id) {
+      var m = /[?&]source=([^&]+)/.exec(location.search || '');
+      if (m) id = decodeURIComponent(m[1]);
+    }
+    if (id && S.some(function (s) { return s.id === id; })) {
+      open(id);
+    }
+  }
+  fromQuery();
+})();

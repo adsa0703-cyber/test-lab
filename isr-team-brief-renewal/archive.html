@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>출처·자료실 · 우주기반 감시정찰 — 원자료와 인용 위치</title>
+<meta name="description" content="68건 문헌을 키워드·기관·연도·사업으로 검색하고, 쪽·표·행·문단 단위의 인용 위치와 확인 수준을 함께 읽는다.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="archive">
+<a class="skip-link" href="#main">본문으로 이동</a>
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="우주기반 감시정찰 개요">
+      <span class="mark" aria-hidden="true"></span>
+      <span><b>우주기반 감시정찰</b><span class="sub">Space ISR Briefing</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="main-menu" aria-label="주 메뉴">
+      <a href="index.html">개요<span class="en">Overview</span></a>
+      <a href="history.html">과거 10년<span class="en">History</span></a>
+      <a href="future.html">미래 ISR<span class="en">Future</span></a>
+      <a href="methodology.html">방법론·AI<span class="en">Method</span></a>
+      <a href="archive.html" aria-current="page">출처·자료실<span class="en">Archive</span></a>
+    </nav>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap">
+    <a href="#search">자료 검색</a>
+    <a href="#list">아카이브</a>
+    <a href="#verification">확인 범위</a>
+    <a href="#namespace">출처번호 규칙</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-hero" data-mark="SOURCES">
+    <div class="wrap">
+      <p class="eyebrow">Archive · Sources</p>
+      <h1>원자료와 인용 위치</h1>
+      <p class="lede">주장에 사용한 문헌을 찾고, 같은 판본의 쪽·표·행·문단과 확인 수준을 함께 읽는다. 카드를 누르면 요약·인용 위치·판단 한계가 열린다.</p>
+      <div class="kpi-strip" style="margin-top:28px" data-reveal>
+        <div class="kpi">
+          <div class="k-label">전체 문헌</div>
+          <div class="k-value c"><span data-count="68">68</span><small>건</small></div>
+          <div class="k-note">SRC · V3-DOC · FILE 이름공간</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">공개 문헌</div>
+          <div class="k-value e"><span data-count="62">62</span><small>건</small></div>
+          <div class="k-note">정부·기업·해외 기관 원문 링크</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">내부 근거</div>
+          <div class="k-value a">6<small>건</small></div>
+          <div class="k-note">프로젝트 보관자료 · 판본</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">원문 대조 기록</div>
+          <div class="k-value v">36<small>건</small></div>
+          <div class="k-note">확인 수준·원인·판단 한계</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 검색 ============ -->
+  <section class="section" id="search">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>6-1 · 6-2</b> Search &amp; Archive</p>
+        <h2>자료 검색과 인용 위치</h2>
+        <p>문헌 발행연도와 사건일은 다를 수 있다. 예산 회계연도와 키워드는 동일한 인용 행을 함께 검색한다.</p>
+      </div>
+
+      <div class="filters" data-reveal>
+        <div class="search" style="max-width:380px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="q" placeholder="키워드 · 문헌명 · 기관 · 출처 ID" aria-label="자료 검색">
+        </div>
+        <button class="fbtn" id="reset" style="margin-left:auto">초기화</button>
+        <div style="flex-basis:100%;height:0"></div>
+        <div class="filter-group">
+          <label class="filter-label" for="f-inst">기관</label>
+          <select id="f-inst" class="fbtn" style="padding:7px 10px"><option value="">전체 기관</option></select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" for="f-year">연도</label>
+          <select id="f-year" class="fbtn" style="padding:7px 10px"><option value="">전체 연도</option></select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" for="f-proj">사업·분야</label>
+          <select id="f-proj" class="fbtn" style="padding:7px 10px"><option value="">전체 사업·분야</option></select>
+        </div>
+        <div class="filter-group" role="group" aria-label="자료 구분">
+          <span class="filter-label">구분</span>
+          <button class="fbtn" data-access="" aria-pressed="true">전체</button>
+          <button class="fbtn" data-access="public" aria-pressed="false">공개</button>
+          <button class="fbtn" data-access="internal" aria-pressed="false">내부</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div class="arch-grid" id="list" data-reveal>
+        <noscript><p class="tl-empty">자료 목록을 표시하려면 JavaScript가 필요하다.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 확인 범위 ============ -->
+  <section class="section" id="verification">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>6-3</b> Verification</p>
+        <h2>접근 불가·미확인 자료</h2>
+        <p>아래는 기존 v3가 남긴 원출처 대조 기록이다. 해당 대목을 직접 확인한 기록, 보관 기록을 읽은 상태, 원문 접근이 제한된 원인을 구별한다. 문헌의 존재와 특정 주장에 대한 원문 대조 상태를 함께 읽는다.</p>
+      </div>
+
+      <div class="filters" data-reveal>
+        <div class="search" style="max-width:380px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="qv" placeholder="검토 ID · 문헌명 검색" aria-label="확인 범위 검색">
+        </div>
+        <span class="badge plain">36건 · 확인 수준 표기</span>
+        <button class="fbtn" id="toggle-all">전체 펼치기</button>
+      </div>
+
+      <div id="review-root" data-reveal>
+        <noscript><p class="tl-empty">확인 범위 표를 표시하려면 JavaScript가 필요하다.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 이름공간 ============ -->
+  <section class="section" id="namespace">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>INDEX</b> Namespace</p>
+        <h2>출처번호의 이름공간과 판본</h2>
+        <p>기존 출처번호의 이름공간과 판본을 보존한다. 같은 S번호라도 자료 패키지가 다르면 다른 문헌일 수 있다.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card pad" data-reveal>
+          <span class="badge cyan">SRC-###</span>
+          <h4 style="margin-top:10px">공개 문헌</h4>
+          <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.7">정부 부처·방위사업청·국회·기업 공시·해외 기관의 공개 원문. 인용 위치는 쪽·표·행·문단으로 표시한다.</p>
+        </div>
+        <div class="card pad" data-reveal>
+          <span class="badge violet">V3-DOC-##</span>
+          <h4 style="margin-top:10px">의결·계획 문서</h4>
+          <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.7">v3 검토에서 별도 판본으로 관리한 문서. 예: V3-DOC-01 제172회 방추위 결과(2025-12-22).</p>
+        </div>
+        <div class="card pad" data-reveal>
+          <span class="badge amber">FILE-###</span>
+          <h4 style="margin-top:10px">내부 근거</h4>
+          <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.7">프로젝트 보관자료·원장·제출본. 공개 원문이 아니라 팀의 작업 기록이며, 인용 시 내부 근거로 표시한다.</p>
+        </div>
+      </div>
+      <div class="note info" style="margin-top:18px" data-reveal>
+        <span class="i">READ</span>
+        <div>같은 S번호라도 자료 패키지의 이름공간이 다르면 다른 문헌일 수 있다. 원고 카드와 출처 행을 함께 비교하고, 통합 ID의 별칭으로 보존했다. 예: 군집위성 카드의 S16·S17이 상용영상·법안 자료로 연결되던 문제는 우선협상 절차를 <b>SRC-047</b>로 다시 연결해 해결했다.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 자료 상세 -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="backdrop" data-close></div>
+  <div class="panel" role="document">
+    <button class="close" type="button" aria-label="닫기" data-close>✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="f-brand">
+          <span class="mark" aria-hidden="true" style="width:26px;height:26px"></span>
+          <div><b>우주기반 감시정찰</b><span>SPACE ISR BRIEFING · 2016–2036</span></div>
+        </div>
+        <div class="f-meta" style="margin-top:14px">공개 문헌과 보관 자료를 쪽·표·행·문단 단위로 인용한 연구 브리핑. 기관의 공식 입장이 아닌 팀의 정리·제언을 포함한다.</div>
+      </div>
+      <nav class="f-nav" aria-label="바닥 메뉴">
+        <a href="index.html">개요</a>
+        <a href="history.html">과거 10년</a>
+        <a href="future.html">미래 ISR</a>
+        <a href="methodology.html">방법론·AI</a>
+        <a href="archive.html">출처·자료실</a>
+      </nav>
+    </div>
+    <p class="f-disclaimer">원자료 기준일 2026-11-13 · 다이너마이트 팀(김영재·정도현·김도훈) 기록 기반 · 인용 출처 68건. 계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않는다.</p>
+  </div>
+</footer>
+
+<script src="data/sources.js"></script>
+<script src="data/reviews.js"></script>
+<script src="js/site.js"></script>
+<script src="js/archive.js"></script>
+</body>
+</html>

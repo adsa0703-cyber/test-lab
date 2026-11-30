@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개요 · 우주기반 감시정찰 — 지난 10년의 변화와 다음 10년의 선택</title>
+<meta name="description" content="2016–2026년 국내 우주기반 감시정찰 사업(425사업·초소형위성체계·SAR 개발·상용영상 활용)을 4개 사업군과 6개 분석 영역으로 정리한 연구 브리핑.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body data-page="index">
+<a class="skip-link" href="#main">본문으로 이동</a>
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="우주기반 감시정찰 개요">
+      <span class="mark" aria-hidden="true"></span>
+      <span><b>우주기반 감시정찰</b><span class="sub">Space ISR Briefing</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="main-menu" aria-label="주 메뉴">
+      <a href="index.html" aria-current="page">개요<span class="en">Overview</span></a>
+      <a href="history.html">과거 10년<span class="en">History</span></a>
+      <a href="future.html">미래 ISR<span class="en">Future</span></a>
+      <a href="methodology.html">방법론·AI<span class="en">Method</span></a>
+      <a href="archive.html">출처·자료실<span class="en">Archive</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Space-Based ISR · 2016–2036</p>
+          <h1>지난 10년의 변화와<br><em>다음 10년의 선택</em></h1>
+          <p class="lede">
+            위성·지상체계·자료 처리·정보 활용을 따라 <strong>국내 사업의 변화와 다음 계획의 조건</strong>을 살펴본다.
+            공개 기록 <strong>83건</strong>과 인용 출처 <strong>68건</strong>을 4개 사업군, 6개 분석 영역으로 다시 읽었다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="history.html">과거 10년 기록 보기 <span class="arrow">→</span></a>
+            <a class="btn" href="future.html">미래 ISR 로드맵 <span class="arrow">→</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i></i>과거 분석 2016–2026</span>
+            <span><i></i>미래 전망 2026–2036</span>
+            <span><i></i>원자료 기준일 2026-11-13</span>
+          </div>
+        </div>
+
+        <div class="orbit-stage" aria-hidden="true">
+          <div class="planet"></div>
+          <div class="orbit o1"><div class="spinner"><span class="sat"></span></div></div>
+          <div class="orbit o2"><div class="spinner"><span class="sat"></span></div></div>
+          <div class="orbit o3"><div class="spinner"><span class="sat"></span></div></div>
+          <div class="crosshair c1"></div>
+          <div class="crosshair c2"></div>
+          <div class="hud tl"><span class="dot"></span>EO / IR · SAR</div>
+          <div class="hud bl">ORBIT LEO<br>CONSTELLATION 05</div>
+          <div class="hud br">425 PROJECT<br>2023 → 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KPI ================= -->
+  <section class="section" id="kpi" style="padding-top:0">
+    <div class="wrap">
+      <div class="kpi-strip" data-reveal>
+        <div class="kpi">
+          <div class="k-label">425사업 · Constellation</div>
+          <div class="k-value c">5<small>기</small></div>
+          <div class="k-note">EO/IR 1기 · SAR 4기<br>2023.12 → 2025.11 발사 완료</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">초소형위성체계 · 계획규모</div>
+          <div class="k-value a">1조 4,223<small>억 원</small></div>
+          <div class="k-note">2022~2030년 · 2023년 부처 공동계획<br>단년도 예산과 합산하지 않음</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">분석 기간</div>
+          <div class="k-value v">2016–2036</div>
+          <div class="k-note">과거 10년 기록 + 미래 10년 계획<br>사건 연도와 회계연도를 구분</div>
+        </div>
+        <div class="kpi">
+          <div class="k-label">인용 출처 · Sources</div>
+          <div class="k-value e">68<small>건</small></div>
+          <div class="k-note">공개 문헌 62 · 내부 근거 6<br>쪽·표·행·문단 단위 인용</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 분석 범위 ================= -->
+  <section class="section" id="scope">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>00</b> Scope · 분석 범위</p>
+        <h2>세 개의 시점으로 나눠 읽는다</h2>
+        <p>과거는 정책·사업·예산의 성과와 한계를, 현재는 확보된 체계와 진행 중인 계약을, 미래는 공식 계획과 조건부 전망을 다룬다. 계획서의 목표와 실제 실적은 같은 표에 섞지 않는다.</p>
+      </div>
+
+      <div class="scope" data-reveal>
+        <div class="scope-track"></div>
+        <div class="scope-points">
+          <div class="scope-pt">
+            <span class="node"></span>
+            <div class="yr">2016</div>
+            <div class="lbl">과거 10년의 시작 · 정책·사업·예산</div>
+          </div>
+          <div class="scope-pt">
+            <span class="node"></span>
+            <div class="yr">2026</div>
+            <div class="lbl">현재 · 5기 확보와 후속 계획의 분기점</div>
+          </div>
+          <div class="scope-pt">
+            <span class="node"></span>
+            <div class="yr">2036</div>
+            <div class="lbl">미래 10년 · 공식 계획과 조건부 전망</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 분석 대상 4 ================= -->
+  <section class="section" id="groups">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>01</b> Landscape · 분석 대상</p>
+        <h2>네 개의 사업군이 만드는 하나의 그림</h2>
+        <p>정밀 관측을 담당하는 군 정찰위성, 반복 관측을 겨냥한 초소형위성체계, 그 사이의 기술을 준비하는 SAR 연구·기업 개발, 그리고 민간 영상을 계약으로 이용하는 해외 사례. 각 페이지에서 같은 사업군을 다른 질문으로 다시 만난다.</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card group-card tone-a" data-reveal>
+          <div class="num">01 · 군 정찰위성 사업</div>
+          <h3>425사업 · 군정찰위성-Ⅱ</h3>
+          <p>독자적인 지상 영상정보 확보를 위한 425사업은 EO/IR 1기와 SAR 4기, 지상체로 구성된다. 2023년 12월 1호기 발사 이후 2025년 11월 5호기까지 발사가 이어졌고, 후속 군정찰위성-Ⅱ는 2025년 12월 22일 국내개발 전략이 의결됐다.</p>
+          <div class="chips">
+            <span class="badge cyan"><span class="dot"></span>위성 5기</span>
+            <span class="badge plain">EO/IR 1 · SAR 4</span>
+            <span class="badge plain">군정찰위성-Ⅱ 2027–2035</span>
+          </div>
+          <a class="go" href="history.html#tracker">1~5호기 단계 추적 <span class="arrow">→</span></a>
+        </article>
+
+        <article class="card group-card tone-b" data-reveal>
+          <div class="num">02 · 초소형위성체계</div>
+          <h3>검증위성 · 군집위성 · 군지상체</h3>
+          <p>다수의 작은 위성과 지상체를 함께 개발해 군 정찰·해양 감시에 활용하려는 다부처 공동사업. 우주 부문은 SAR 검증위성에서 후속 SAR 군집위성으로, 지상 부문은 초소형위성 군지상체로 이어진다. 2026년 10월 SAR 군집위성은 우선협상대상자 선정 단계다.</p>
+          <div class="chips">
+            <span class="badge amber"><span class="dot"></span>2022–2030 계획</span>
+            <span class="badge plain">SAR 검증위성</span>
+            <span class="badge plain">군지상체 약 991억</span>
+          </div>
+          <a class="go" href="future.html#plan-small">검증·군집 경로 보기 <span class="arrow">→</span></a>
+        </article>
+
+        <article class="card group-card tone-c" data-reveal>
+          <div class="num">03 · SAR 선행연구·기업 개발</div>
+          <h3>소형·경량 SAR · 초저궤도 SAR</h3>
+          <p>국과연·쎄트렉아이의 소형·경량 SAR 위성군 본체 연구시제 계약과, 한화시스템이 공개한 초저궤도 SAR 개발모델·목업. 기업이 자체 소형 SAR 위성을 발사하고 영상을 공개한 사례는 별개의 실증으로 구분한다.</p>
+          <div class="chips">
+            <span class="badge emerald"><span class="dot"></span>본체 연구시제</span>
+            <span class="badge plain">초저궤도 SAR</span>
+            <span class="badge plain">기업 실증 사례</span>
+          </div>
+          <a class="go" href="future.html#tech">기술 추세 읽기 <span class="arrow">→</span></a>
+        </article>
+
+        <article class="card group-card tone-d" data-reveal>
+          <div class="num">04 · 상용영상·해외 활용 사례</div>
+          <h3>미국 NRO · 일본 방위성</h3>
+          <p>미국 국가정찰국(NRO)은 BlackSky·Maxar·Planet의 상용 광학영상을 계약으로 이용·공유하고, 일본 방위성은 영상 취득과 전용 지상시설 운영·관리를 함께 맡긴다. 두 사례는 국내 단가·성능·우선공급권을 대신 입증하지 않는다.</p>
+          <div class="chips">
+            <span class="badge violet"><span class="dot"></span>EOCL 2022</span>
+            <span class="badge plain">일본 2026–2031</span>
+            <span class="badge plain">이용·공유 조건</span>
+          </div>
+          <a class="go" href="future.html#benchmark">해외 비교 보기 <span class="arrow">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 공통 개념 ================= -->
+  <section class="section" id="concept">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>02</b> Concept · 공통 개념</p>
+        <h2>관측에서 정보 활용까지</h2>
+        <p>위성에 실린 센서가 관측자료를 얻고, 지상체가 이를 수신·처리·저장·배포하며, 분석 단계에서 자료를 대조해 의미를 해석한다. 아래 세 단계가 모든 사업군을 관통하는 공통 뼈대다.</p>
+      </div>
+
+      <div class="flow" data-reveal>
+        <div class="flow-step">
+          <div class="idx">STEP 01</div>
+          <h4>위성 관측</h4>
+          <p>센서로 관측자료 획득 — EO/IR은 빛과 적외선, SAR은 전파 반사 신호를 이용한다.</p>
+        </div>
+        <div class="flow-step">
+          <div class="idx">STEP 02</div>
+          <h4>지상 수신·처리</h4>
+          <p>자료 수신·처리·저장·배포 — 군지상체·425 지상체가 담당하는 과업 범위다.</p>
+        </div>
+        <div class="flow-step">
+          <div class="idx">STEP 03</div>
+          <h4>분석·정보 활용</h4>
+          <p>자료를 대조하고 의미를 해석 — 원영상 재열람·공유 권한이 여기서 갈린다.</p>
+        </div>
+      </div>
+      <p class="result" style="margin-top:14px">
+        <b>도식 근거</b> · 지상체 업무 범위 <a class="srclink" href="archive.html?source=SRC-012">SRC-012</a>
+        · 센서 구성 <a class="srclink" href="archive.html?source=SRC-040">SRC-040</a>
+      </p>
+
+      <div class="grid g2" style="margin-top:26px">
+        <div class="card pad" data-reveal>
+          <div class="card-h"><h3>센서 두 종류</h3><span class="badge plain">용어</span></div>
+          <dl class="term-grid" style="grid-template-columns:1fr">
+            <div class="term">
+              <dt>EO / IR · 전자광학·적외선</dt>
+              <dd>반사된 빛을 관측하는 전자광학(EO)과 열 특성을 관측하는 적외선(IR). 425 1호기가 이 센서를 탑재했다.</dd>
+            </div>
+            <div class="term">
+              <dt>SAR · 영상레이더</dt>
+              <dd>되돌아오는 전파의 반사 신호로 지표 영상을 만든다. 주·야간과 기상 조건의 영향을 덜 받는 관측 방식으로 설명된다.</dd>
+            </div>
+          </dl>
+          <p class="result" style="margin-top:12px"><b>근거</b> · EO/IR·SAR 기술 정의 <a class="srclink" href="archive.html?source=SRC-044">SRC-044</a></p>
+        </div>
+
+        <div class="card pad" data-reveal>
+          <div class="card-h"><h3>성능을 읽는 세 가지 말</h3><span class="badge plain">용어 풀이</span></div>
+          <dl class="term-grid" style="grid-template-columns:1fr">
+            <div class="term"><dt>해상도</dt><dd>영상에서 구분할 수 있는 세밀함.</dd></div>
+            <div class="term"><dt>재방문</dt><dd>같은 지역을 다시 관측하는 기회 사이의 간격.</dd></div>
+            <div class="term"><dt>전달시간</dt><dd>관측·처리한 정보가 사용자에게 도달하는 데 걸리는 시간.</dd></div>
+          </dl>
+          <p class="result" style="margin-top:12px">정밀 관측(425)과 반복 관측(초소형)은 서로 다른 목표이며, 두 지표를 하나의 성능 수치로 합치지 않는다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 425 constellation ================= -->
+  <section class="section" id="constellation">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>03</b> 425 Project · 군 정찰위성</p>
+        <h2>1호기부터 5호기까지, 지금 어디에 있나</h2>
+        <p>발사 → 시험·판정 → 전력화·운용은 서로 다른 단계다. 아래 카드는 각 호기의 <strong>확인된 마지막 단계</strong>를 보여주며, 빈 단계는 기록의 부재이지 활동의 부재가 아니다.</p>
+      </div>
+
+      <div class="constellation" data-reveal>
+        <div class="sat-card">
+          <div class="u">UNIT 01</div>
+          <div class="name"><span class="glyph">EO</span>1호기</div>
+          <div class="st"><b>2023.12.02 발사</b>2024.08.13 전투용 적합 판정</div>
+          <div class="meter"><i class="on"></i><i class="on"></i><i></i></div>
+        </div>
+        <div class="sat-card sar">
+          <div class="u">UNIT 02</div>
+          <div class="name"><span class="glyph">SAR</span>2호기</div>
+          <div class="st"><b>2024.04.08 발사</b>2025.06.16 적합 판정 · 2025.06~07 전력화</div>
+          <div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        </div>
+        <div class="sat-card sar">
+          <div class="u">UNIT 03</div>
+          <div class="name"><span class="glyph">SAR</span>3호기</div>
+          <div class="st"><b>2024.12.21 발사</b>2025.07.30 적합 판정 · 2025.06~07 전력화</div>
+          <div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        </div>
+        <div class="sat-card sar">
+          <div class="u">UNIT 04</div>
+          <div class="name"><span class="glyph">SAR</span>4호기</div>
+          <div class="st"><b>2025.04.22 발사</b>2025년 전력화 · 2026.10.12 운용 잠정 중단 보도</div>
+          <div class="meter"><i class="on"></i><i></i><i class="on"></i></div>
+        </div>
+        <div class="sat-card sar">
+          <div class="u">UNIT 05</div>
+          <div class="name"><span class="glyph">SAR</span>5호기</div>
+          <div class="st"><b>2025.11.02 발사</b>2026.03 운용시험 종료 · 2026.04.29 전력화</div>
+          <div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:20px">
+        <div class="card pad" data-reveal>
+          <div class="card-h"><h3>설명 근거</h3><span class="badge cyan">Fact</span></div>
+          <p style="margin-top:10px;font-size:13px;color:var(--ink-dim);line-height:1.75">
+            발사일은 한국 기준이며, 전투용 적합 판정일과 전력화일은 별도 단계로 구분한다.
+            2·3호기의 정부 전력화 실적은 두 호기를 묶은 2025년 6~7월 기록이고, 개별 적합 판정일은 취재 기사에 근거한다.
+            4호기 운용 중단은 2026년 10월 보도 당시 상태로 한정한다.
+          </p>
+          <div class="pill-row" style="margin-top:12px">
+            <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a>
+            <a class="srclink" href="archive.html?source=SRC-069">SRC-069</a>
+            <a class="srclink" href="archive.html?source=SRC-042">SRC-042</a>
+          </div>
+        </div>
+        <div class="card pad" data-reveal>
+          <div class="card-h"><h3>후속 개발 · 군정찰위성-Ⅱ</h3><span class="badge violet">2027–2035</span></div>
+          <p style="margin-top:10px;font-size:13px;color:var(--ink-dim);line-height:1.75">
+            2025년 12월 22일 제172회 방추위에서 국내개발 사업추진기본전략이 심의·의결됐다.
+            계획기간 2027~2035년, 계획 총사업비 약 1조 8,000억 원, 목표는 해상도 향상과 설계수명 연장이다.
+            <strong style="color:var(--ink-soft)">의결 당시 계획</strong>이며 집행 실적이 아니다.
+          </p>
+          <div class="pill-row" style="margin-top:12px">
+            <a class="srclink" href="archive.html?source=V3-DOC-01">V3-DOC-01</a>
+            <a class="go" href="future.html#plan-425" style="margin-left:auto;font-size:12.5px;font-weight:700;color:var(--cyan)">로드맵에서 보기 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 초소형 구조 ================= -->
+  <section class="section" id="small">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>04</b> Small Satellite · 초소형위성체계</p>
+        <h2>우주 부문과 지상 부문은 함께 간다</h2>
+        <p>상위 개발사업 아래에 SAR 검증위성 → 후속 SAR 군집위성(우주)과 초소형위성 군지상체(지상)가 나란히 놓인다. 개별 계약의 기한·금액은 상위사업의 다년도 계획과 각각 구분해 읽는다.</p>
+      </div>
+
+      <div class="grid g3">
+        <div class="card pad" data-reveal>
+          <span class="badge cyan">상위 개발사업</span>
+          <h3 style="margin-top:12px">초소형위성체계</h3>
+          <p style="margin-top:10px;font-size:13px;color:var(--ink-dim);line-height:1.7">군 정찰·해양 감시를 위한 다부처 공동 개발. 기존 군정찰위성과 상호보완하는 운용 구상을 제시했다.</p>
+          <div class="kpi" style="padding:16px 0 0;border:0">
+            <div class="k-note" style="margin:0">2022~2030년 · 전체 규모 <b style="color:#ffd79a">1조 4,223억 원</b></div>
+          </div>
+          <div class="pill-row" style="margin-top:14px">
+            <a class="srclink" href="archive.html?source=SRC-006">SRC-006</a>
+            <a class="srclink" href="archive.html?source=SRC-002">SRC-002</a>
+          </div>
+        </div>
+
+        <div class="card pad" data-reveal>
+          <span class="badge amber">우주 부문</span>
+          <h3 style="margin-top:12px">SAR 검증위성 → 군집위성</h3>
+          <p style="margin-top:10px;font-size:13px;color:var(--ink-dim);line-height:1.7">군집 확보에 앞선 기술·성능 검증. 공개 계약은 한화시스템의 검증위성 1기 개발과 KAI의 K모델 개발·발사·우주 임무 시험으로 나뉜다.</p>
+          <div class="pill-row" style="margin-top:14px">
+            <span class="badge plain">한화 679억</span>
+            <span class="badge plain">KAI 670억</span>
+            <a class="srclink" href="archive.html?source=SRC-011">SRC-011</a>
+            <a class="srclink" href="archive.html?source=SRC-073">SRC-073</a>
+          </div>
+        </div>
+
+        <div class="card pad" data-reveal>
+          <span class="badge emerald">지상 부문</span>
+          <h3 style="margin-top:12px">초소형위성 군지상체</h3>
+          <p style="margin-top:10px;font-size:13px;color:var(--ink-dim);line-height:1.7">촬영계획·위성 관제와 영상 수신·처리·저장·배포를 담당한다. 위성 개발과 자료 활용을 잇는 연결 지점이다.</p>
+          <div class="pill-row" style="margin-top:14px">
+            <span class="badge plain">LIG넥스원 · 약 991억</span>
+            <a class="srclink" href="archive.html?source=SRC-012">SRC-012</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="note info" style="margin-top:18px" data-reveal>
+        <span class="i">NOTE</span>
+        <div><b>합산하지 않습니다.</b> 상위사업 계획규모(1조 4,223억 원), 하위 계약액(검증위성 679억·KAI 670억, 군지상체 약 991억), 회계연도 예산은 집계 범위가 서로 다르다. 이 브리핑은 어떤 화면에서도 이들을 더해 ‘분야 전체 예산’으로 제시하지 않는다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 해외 사례 ================= -->
+  <section class="section" id="overseas">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>05</b> Commercial · 해외 활용</p>
+        <h2>무엇을 계약으로 사는가</h2>
+        <p>미국은 상용 광학영상의 제공·이용허락·공유를, 일본은 영상 취득과 전용 지상시설의 운영·관리를 계약에 담았다. 확보 대상이 다르면 재열람·공유·보관 책임을 확인할 항목도 달라진다.</p>
+      </div>
+
+      <div class="tbl-wrap" data-reveal>
+        <table class="tbl">
+          <caption>민간 역량을 이용하는 해외 계약 사례</caption>
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">미국 NRO 상용 광학영상 계약</th><th scope="col">일본 방위성 영상·시설 이용계약</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">이용 주체</th><td>미국 국가정찰국(NRO)</td><td>일본 방위성</td></tr>
+            <tr><th scope="row">계약 대상</th><td>상용 광학영상</td><td>위성영상 · 전용 지상시설</td></tr>
+            <tr><th scope="row">주요 과업</th><td>영상 제공 · 이용허락 · 공유</td><td>영상 취득 · 시설 운영·관리</td></tr>
+            <tr><th scope="row">민간 참여</th><td>BlackSky · Maxar · Planet</td><td>계약상 민간 사업자</td></tr>
+            <tr><th scope="row">기간</th><td>2022.05.22 효력 · 기본 5년 + 연간 옵션</td><td>2026.02.19 ~ 2031.03.31</td></tr>
+            <tr><th scope="row">설명 근거</th>
+              <td><a class="srclink" href="archive.html?source=SRC-049">SRC-049</a></td>
+              <td><a class="srclink" href="archive.html?source=SRC-074">SRC-074</a></td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">해외 계약의 범위·기간까지만 비교할 수 있다. 대한민국의 우선공급권·단가·재배포권이나 국내 적용 효과를 이 사례로 대신 입증하지 않는다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 페이지 안내 ================= -->
+  <section class="section" id="next">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="kicker"><b>06</b> Navigate · 이어서</p>
+        <h2>네 개의 질문, 네 개의 페이지</h2>
+        <p>같은 기록을 다른 질문으로 다시 읽는다. 각 페이지는 상단 메뉴에서 언제든 오갈 수 있다.</p>
+      </div>
+      <div class="page-links" data-reveal>
+        <a class="plink" href="history.html">
+          <span class="p-en">History</span><b>과거 10년</b>
+          <span>2016–2026 타임라인, 1~5호기 추적, 예산·사업규모 차트, 83건 기록 탐색</span>
+        </a>
+        <a class="plink" href="future.html">
+          <span class="p-en">Future ISR</span><b>미래 10년</b>
+          <span>2026–2036 로드맵, 제도·해외 비교, 시나리오 A/B, 정책 제언 2건</span>
+        </a>
+        <a class="plink" href="methodology.html">
+          <span class="p-en">Method · AI</span><b>방법론·AI</b>
+          <span>자료 선정 기준, 요청과 산출물, 원문 대조로 고친 3건의 사례, 한계</span>
+        </a>
+        <a class="plink" href="archive.html">
+          <span class="p-en">Archive</span><b>출처·자료실</b>
+          <span>68건 문헌 검색·필터, 인용 위치 확인, 36건 원문 대조 기록</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="f-brand">
+          <span class="mark" aria-hidden="true" style="width:26px;height:26px"></span>
+          <div><b>우주기반 감시정찰</b><span>SPACE ISR BRIEFING · 2016–2036</span></div>
+        </div>
+        <div class="f-meta" style="margin-top:14px">공개 문헌과 보관 자료를 쪽·표·행·문단 단위로 인용한 연구 브리핑. 기관의 공식 입장이 아닌 팀의 정리·제언을 포함한다.</div>
+      </div>
+      <nav class="f-nav" aria-label="바닥 메뉴">
+        <a href="index.html">개요</a>
+        <a href="history.html">과거 10년</a>
+        <a href="future.html">미래 ISR</a>
+        <a href="methodology.html">방법론·AI</a>
+        <a href="archive.html">출처·자료실</a>
+      </nav>
+    </div>
+    <p class="f-disclaimer">원자료 기준일 2026-11-13 · 다이너마이트 팀(김영재·정도현·김도훈) 기록 기반 · 인용 출처 68건. 계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않는다.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
