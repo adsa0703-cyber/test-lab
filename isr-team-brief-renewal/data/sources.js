@@ -945,7 +945,7 @@ window.ISR_SOURCES = [
   "title": "425 대북 정찰위성 ‘문재인 정부 임기내 전력화하고 비밀로 추진’",
   "institution": "경향신문(방위사업청 발표 당일 취재)",
   "date": "2017-08-25",
-  "kind": "정부 문서",
+  "kind": "언론 보도",
   "projects": [
    "425사업"
   ],
@@ -963,7 +963,7 @@ window.ISR_SOURCES = [
   "title": "글로벌호크 영상정보판독체계 내달 인수…대북정보 강화",
   "institution": "연합뉴스 / 국회 국방위원회 국정감사 취재",
   "date": "2020-10-20",
-  "kind": "정부 문서",
+  "kind": "언론 보도",
   "projects": [
    "425사업"
   ],
@@ -981,7 +981,7 @@ window.ISR_SOURCES = [
   "title": "[군 정찰위성 1호 발사] 한국형 3축체계 역량 강화…우주강국 도약",
   "institution": "국방홍보원 국방일보",
   "date": "2023-12-03",
-  "kind": "정부 문서",
+  "kind": "언론 보도",
   "projects": [
    "425사업"
   ],
@@ -1053,7 +1053,7 @@ window.ISR_SOURCES = [
   "title": "소형 SAR 위성 발사",
   "institution": "한화시스템",
   "date": "2023-12-04",
-  "kind": "정부 문서",
+  "kind": "기업 발표",
   "projects": [
    "한화 소형 SAR 위성"
   ],
@@ -1071,7 +1071,7 @@ window.ISR_SOURCES = [
   "title": "소형 SAR 위성 촬영영상 공개",
   "institution": "한화시스템(국문) / 한화그룹(영문)",
   "date": "국문 2024-04-18 / 영문 2024-04-26",
-  "kind": "정부 문서",
+  "kind": "기업 발표",
   "projects": [
    "한화 소형 SAR 위성"
   ],
@@ -1089,7 +1089,7 @@ window.ISR_SOURCES = [
   "title": "2023년도 예산안에 대한 수정안",
   "institution": "대한민국 국회 본회의",
   "date": "2022-12-24",
-  "kind": "정부 문서",
+  "kind": "국회·감사",
   "projects": [
    "425사업"
   ],

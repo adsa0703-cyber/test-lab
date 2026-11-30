@@ -975,3 +975,8 @@ table.tbl.compact caption{padding:14px 16px 10px}
   .stat.big{grid-column:span 1}
   .stages{grid-template-columns:1fr}
 }
+
+/* ---------- 한글 줄바꿈·가독성 보정 ---------- */
+body{word-break:keep-all;overflow-wrap:break-word}
+.takeaways li,.checks li,.stat .s-n,.domain .cell,.stages .stage .ev,.tbl,.card p{word-break:keep-all}
+.takeaway-1 .lb{display:inline-block}
