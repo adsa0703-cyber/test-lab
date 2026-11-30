@@ -811,7 +811,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 }
 .htl-bleed { margin-left: calc(50% - 50vw + 12px); margin-right: calc(50% - 50vw + 12px); }
 .htl-scroll:focus-visible { outline: 2px solid var(--accent-line); outline-offset: 4px; border-radius: 8px; }
-.htl { position: relative; min-width: 1360px; height: 496px; }
+.htl { position: relative; min-width: 1480px; height: 496px; }
 .htl-plot { position: absolute; inset: 0 46px; }
 .htl-band {
   position: absolute; left: 0; right: 0; top: 50%; height: 38px;
@@ -842,6 +842,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .htl-node .htl-card { position: absolute; left: 0; width: 160px; transform: translateX(-50%); }
 .htl-node.up .htl-card { bottom: calc(var(--stem) + 8px); }
 .htl-node.down .htl-card { top: calc(var(--stem) + 8px); }
+.htl-node.align-r .htl-card { transform: translateX(-100%); }
 .htl-node.edge-l .htl-card { transform: translateX(-6px); }
 .htl-node.edge-r .htl-card { transform: translateX(calc(-100% + 6px)); }
 .htl-date { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--navy); letter-spacing: .01em; }
