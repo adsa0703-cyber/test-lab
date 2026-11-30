@@ -809,7 +809,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   overflow-x: auto; overflow-y: hidden; padding: 4px 8px 8px;
   -webkit-overflow-scrolling: touch; scrollbar-width: thin;
 }
-.htl-bleed { margin-left: calc(50% - 50vw + 8px); margin-right: calc(50% - 50vw + 8px); }
+.htl-bleed { margin-left: calc(50% - 50vw + 12px); margin-right: calc(50% - 50vw + 12px); }
 .htl-scroll:focus-visible { outline: 2px solid var(--accent-line); outline-offset: 4px; border-radius: 8px; }
 .htl { position: relative; min-width: 1360px; height: 496px; }
 .htl-plot { position: absolute; inset: 0 46px; }
@@ -822,9 +822,10 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .htl-gl { position: absolute; top: 10px; bottom: 10px; width: 1px; background: #EDF2F9; }
 .htl-yr {
   position: absolute; top: 50%; transform: translate(-50%, -50%);
-  font-family: var(--mono); font-size: 11px; font-weight: 700; color: #7B90AE;
+  font-family: var(--mono); font-size: 11px; font-weight: 700; color: #64789A;
   letter-spacing: .01em; user-select: none;
 }
+.htl-yr.first { transform: translate(-2px, -50%); }
 .htl-node { position: absolute; top: 50%; width: 0; }
 .htl-node .dot {
   position: absolute; left: -5.5px; width: 11px; height: 11px;
