@@ -278,6 +278,7 @@ table.tbl td.dim, table.tbl .dim { color: var(--ink-3); }
 
 /* ------------------------------- 02 flow ------------------------------ */
 .flow { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.flow.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .flow .step {
   position: relative; background: var(--surface); border: 1px solid var(--line);
   border-radius: 10px; padding: 13px 13px 12px; box-shadow: var(--shadow-sm);
@@ -624,6 +625,7 @@ footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
   .compare > article { border-right: 0; border-bottom: 1px solid var(--line); }
   .compare > article:last-child { border-bottom: 0; }
   .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow .step::after { display: none; }
   .units { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
