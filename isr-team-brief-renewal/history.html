@@ -3,25 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>과거 10년 · 우주기반 감시정찰 — 2016–2026 기록</title>
-<meta name="description" content="2016–2026년 425사업·초소형위성체계·SAR 개발·상용영상 활용을 정책·획득·예산·사건·참여주체·성과의 6개 영역으로 정리한 기록. 83건 타임라인과 연도별 예산(집계 기준 표기).">
-<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<title>과거 10년 · 우주기반 감시정찰 — 2016–2026 추진 이력</title>
+<meta name="description" content="2016–2026년 우주기반 감시정찰 10년 기록. 정책·획득·예산·사건·참여 주체·성과한계 6개 영역, 425사업 1~5호기 단계 추적, 연도별 예산 차트와 83건 기록 탐색.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/main.css">
 </head>
-<body data-page="history">
-<a class="skip-link" href="#main">본문으로 이동</a>
-<canvas id="starfield" aria-hidden="true"></canvas>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
 
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>우주기반 감시정찰</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="메뉴 열기"><span></span></button>
-    <nav class="nav" id="main-menu" aria-label="주 메뉴">
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="3.2" fill="#fff" stroke="none"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-28 12 12)"/>
+        </svg>
+      </span>
+      <span>우주기반 감시정찰</span>
+      <em>2016–2036 브리핑</em>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+    <nav class="nav" id="nav" aria-label="주요 페이지">
       <a href="index.html">개요</a>
       <a href="history.html" aria-current="page">과거 10년</a>
-      <a href="future.html">미래 ISR</a>
+      <a href="future.html">미래 10년</a>
       <a href="methodology.html">방법론·AI</a>
       <a href="archive.html">출처·자료실</a>
     </nav>
@@ -30,550 +36,498 @@
 
 <main id="main">
 
-  <section class="page-hero">
+  <div class="pagehead">
     <div class="wrap">
-      <p class="eyebrow">History · 2016–2026</p>
-      <h1>지난 10년의 변화</h1>
-      <p class="lede">요구사항이 정한 <strong>6개 분석 영역</strong> 순서대로 읽는다. 정책 → 획득 → 예산 → 사건 → 참여 주체 → 성과·한계. 각 영역은 “확인된 기록”과 “확인 불가”를 구분해 표시한다.</p>
-      <div class="hero-meta" style="margin-top:20px">
-        <span><i></i>기록 83건</span>
-        <span><i></i>사업군 4개 + 분야 공통</span>
-        <span><i></i>분석 영역 6개</span>
-        <span><i></i>회계연도 기준 2016–2026</span>
+      <p class="crumb">HISTORY · 2016 → 2026</p>
+      <h1>지난 10년: 기술 분류에서 전력화까지</h1>
+      <p class="lead">
+        정책 → 획득 → 예산 → 사건 → 참여 주체 → 성과·한계의 6개 영역 순서로 83건의 공개 기록을 배치함.
+        각 영역은 “확인된 기록”과 “확인 불가”를 구분하고, 사건 연도와 회계연도를 분리해 표기함.
+      </p>
+      <div class="meta-line">
+        <span>공개 기록 83건</span>
+        <span>사업군 4개 + 분야 공통</span>
+        <span>회계연도 2016–2026</span>
+        <span>확인 불가 항목 별도 표기</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 정책 -->
+  <section class="section" id="policy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01 — POLICY</span>
+        <h2>정책 문서는 기술의 이름과 위상을 세 번 바꿈</h2>
+      </div>
+      <p class="sec-desc">
+        같은 기술이 문서마다 다른 이름과 위상을 가짐. 2016년에는 ‘핵심기술’, 2023년에는 전략기술임.
+        계보를 확인하면 사업이 왜 이 시점에 제도화됐는지 읽을 수 있음.
+      </p>
+
+      <div class="chain mt20">
+        <div class="node">
+          <div class="when">2014.07 · 2016 적용 <a class="srclink" href="archive.html?source=SRC-080">SRC-080</a></div>
+          <div class="what">진흥정책서(안) 2014–2028</div>
+          <div class="desc">위성용 영상레이더와 초소형 전술급 정찰위성 분석기술을 핵심기술로 제시. 2016년 적용 맥락이며 425·초소형 계약의 근거는 아님.</div>
+        </div>
+        <div class="node">
+          <div class="when">2019.07 <a class="srclink" href="archive.html?source=SRC-077">SRC-077</a></div>
+          <div class="what">국방과학기술진흥정책서 2019–2033</div>
+          <div class="desc">감시정찰 기술 방향에 정찰위성·소형위성군을 포함. 방사청 단년 실행계획도 영상 신호처리와 소형위성군 운용을 기술발전 방향으로 제시.</div>
+        </div>
+        <div class="node">
+          <div class="when">2023.05 <a class="srclink" href="archive.html?source=SRC-078">SRC-078</a></div>
+          <div class="what">국방과학기술혁신 기본계획 2023–2037</div>
+          <div class="desc">우주기반 감시정찰을 우주 분야 <b>전략기술</b>로 분류. 6개 연구개발사업 투자계획에 425·초소형을 이름으로 명시.</div>
+        </div>
+        <div class="node">
+          <div class="when">2023–2025 · 집행</div>
+          <div class="what">연도별 시행계획</div>
+          <div class="desc">425·초소형을 연간 투자계획과 성과평가 항목에 반복 배치. 2025년 시행계획은 감시정찰위성·무인기를 투자 대상으로 예시함.
+            <a class="srclink" href="archive.html?source=SRC-033">SRC-033</a>
+            <a class="srclink" href="archive.html?source=SRC-088">SRC-088</a>
+          </div>
+        </div>
       </div>
 
-      <div class="takeaways" data-reveal>
-        <div class="tk-h">Key Takeaways <span class="ko">한눈에 보는 3줄 핵심 요약</span></div>
-        <ol>
-          <li><span class="n">01</span><div><b>정책은 ‘기술 분류’에서 ‘전략기술’로 올라갔다.</b> 2019~2033 진흥정책서의 핵심기술이 2023~2037 기본계획에서 <span class="hl">우주기반 감시정찰 전략기술</span>로 재분류됐다.</div></li>
-          <li><span class="n">02</span><div><b>사업은 9년 만에 ‘5기 체계’가 됐다.</b> 2016년 전략 수정 → 2018년 본체 계약 → 2023~2025년 발사 → 2026년 5호기 전력화. 단계마다 다른 문서가 남았다.</div></li>
-          <li><span class="n">03</span><div><b>돈은 2020년 정점(2,344.93억) 후 2026년 510.35억으로 줄었다.</b> 발사·전력화가 끝나면서 R&amp;D가 줄고, 다음 사업(군정찰위성-Ⅱ)으로 이동하는 구간이다.</div></li>
-        </ol>
-        <div class="tk-foot">모든 예산은 옆에 집계 기준(정부안·확정·집행·예산현액)을 붙였다. 성과 평가 중 공개 근거가 없는 항목은 ‘확인 불가’로 남겼다.</div>
+      <div class="grid g2 mt20">
+        <div class="card">
+          <h4 class="mt0">상위 프레임 · 국방혁신 4.0 (2022.07)</h4>
+          <p>전군 지휘관회의에서 제시한 AI·과학기술 강군 구상임. “AI 기반 핵심 첨단전력 확보”와 “국방 R&amp;D·전력증강체계 재설계”가 425·초소형 사업의 상위 논리를 이룸.
+            <a class="srclink" href="archive.html?source=SRC-227">SRC-227</a>
+            <a class="srclink" href="archive.html?source=SRC-228">SRC-228</a>
+          </p>
+        </div>
+        <div class="card">
+          <h4 class="mt0">PM 관점의 판단</h4>
+          <p>정책 문서의 변화는 예산 증액의 원인이 아니라 <b>사업 정당성의 언어</b>를 바꿈. 2016년 “국내 제작 역할 확대”에서 2026년 “체계 간 연결(군집·지상체·분석)”로 쟁점이 이동함.</p>
+        </div>
+      </div>
+
+      <div class="note warn mt14">
+        <span class="note-k">확인 불가</span>
+        국방중기계획(’27~’31)과 기본계획 부속 세부 투자표는 이 브리핑이 직접 인용한 공개 원문이 없어 연도별 목표액을 제시하지 않음.
       </div>
     </div>
   </section>
 
-  <!-- ============ 4개 숫자 ============ -->
-  <section class="section tight" style="padding-top:48px">
+  <!-- 02 획득 -->
+  <section class="section" id="acq">
     <div class="wrap">
-      <div class="stats" data-reveal>
-        <div class="stat">
-          <div class="s-l">10년 기록</div>
-          <div class="s-v acc">83<small>건</small></div>
-          <div class="s-n">2016–2026 · 사건 연도 기준</div>
-        </div>
-        <div class="stat">
-          <div class="s-l">425 예산 정점</div>
-          <div class="s-v amb">2,344.93<small>억</small></div>
-          <div class="s-n">2020년 본예산 <span class="bt conf">확정</span></div>
-        </div>
-        <div class="stat">
-          <div class="s-l">2023년 국회 감액</div>
-          <div class="s-v">−13.70<small>억</small></div>
-          <div class="s-n">정부안 917.65 → 확정 903.95</div>
-        </div>
-        <div class="stat">
-          <div class="s-l">2026년 425 본예산</div>
-          <div class="s-v vio">510.35<small>억</small></div>
-          <div class="s-n">5기 사업 마무리 구간 <span class="bt conf">확정</span></div>
-        </div>
+      <div class="sec-head">
+        <span class="sec-num">02 — ACQUISITION</span>
+        <h2>획득은 6단계, 확인된 증거는 단계마다 다름</h2>
       </div>
-    </div>
-  </section>
+      <p class="sec-desc">
+        소요결정에서 전력화까지 각 단계에 공개 기록이 있는지를 먼저 표시함. 기록이 없는 단계는 활동이 없었다는 뜻이 아니라,
+        공개자료로 확인할 수 없다는 뜻임.
+      </p>
 
-  <!-- ============ 6단계 ============ -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head" data-reveal>
-        <p class="kicker"><b>획득</b> Acquisition · 6단계</p>
-        <h2>소요결정에서 전력화까지</h2>
-        <p>각 단계에 <strong>공개 기록이 있는지</strong>를 먼저 표시한다. 기록이 없는 단계는 활동이 없었다는 뜻이 아니라, 공개자료로 확인할 수 없다는 뜻이다.</p>
-      </div>
-
-      <div class="steps" data-reveal>
-        <div class="step unk">
-          <div class="no">STEP 01</div>
-          <h5>소요결정</h5>
-          <div class="ev"><b>확인 불가</b>2014년 방추위 기본전략 의결로 간접 확인</div>
+      <div class="flow mt20">
+        <div class="step empty">
+          <div class="sn">STEP 01</div>
+          <div class="st">소요결정</div>
+          <div class="sd">확인 불가 · 2014 방추위 기본전략으로 간접 확인</div>
         </div>
         <div class="step">
-          <div class="no">STEP 02</div>
-          <h5>선행연구</h5>
-          <div class="ev"><b>2017.09</b>시제업체 공모 · 2019·2022년 SAR 본체 연구시제 계약</div>
+          <div class="sn">STEP 02</div>
+          <div class="st">선행연구</div>
+          <div class="sd">2017.09 시제 공모 · 2019·2022 SAR 본체 연구시제</div>
         </div>
-        <div class="step unk">
-          <div class="no">STEP 03</div>
-          <h5>타당성조사</h5>
-          <div class="ev"><b>확인 불가</b>결과서 공개 원문 미확보</div>
-        </div>
-        <div class="step">
-          <div class="no">STEP 04</div>
-          <h5>체계개발</h5>
-          <div class="ev"><b>2018.12</b>SAR 위성체 → 2019.06 지상체 → 2023.05 검증위성</div>
+        <div class="step empty">
+          <div class="sn">STEP 03</div>
+          <div class="st">타당성조사</div>
+          <div class="sd">확인 불가 · 결과서 공개 원문 미확보</div>
         </div>
         <div class="step">
-          <div class="no">STEP 05</div>
-          <h5>시험평가</h5>
-          <div class="ev"><b>2024.08~2026.03</b>1호기 판정 → 2·3호기 → 5호기 운용시험 종료</div>
+          <div class="sn">STEP 04</div>
+          <div class="st">체계개발</div>
+          <div class="sd">2018.12 SAR 위성체 → 2019.06 지상체 → 2023.05 검증위성</div>
         </div>
         <div class="step">
-          <div class="no">STEP 06</div>
-          <h5>전력화</h5>
-          <div class="ev"><b>2025~2026</b>2·3호기 → 4호기 → 5호기(2026.04.29)</div>
+          <div class="sn">STEP 05</div>
+          <div class="st">시험평가</div>
+          <div class="sd">2024.08 1호기 판정 → 2·3호기 → 2026.03 5호기 운용시험 종료</div>
+        </div>
+        <div class="step">
+          <div class="sn">STEP 06</div>
+          <div class="st">전력화</div>
+          <div class="sd">2025 2·3·4호기 → 2026.04.29 5호기</div>
+        </div>
+      </div>
+
+      <p class="small mt14">
+        근거 <a class="srclink" href="archive.html?source=SRC-060">SRC-060</a>
+        <a class="srclink" href="archive.html?source=SRC-061">SRC-061</a>
+        <a class="srclink" href="archive.html?source=SRC-112">SRC-112</a>
+        <a class="srclink" href="archive.html?source=SRC-062">SRC-062</a>
+        <a class="srclink" href="archive.html?source=SRC-022">SRC-022</a>
+        <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a>
+      </p>
+
+      <h3>425사업 1~5호기 · 단계별 확인 기록</h3>
+      <div id="tracker-root">
+        <p class="tl-empty">호기별 추적 표를 표시하려면 JavaScript가 필요함.</p>
+      </div>
+
+      <h3 id="micro">초소형위성체계의 경로 · 2022–2031</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <caption>검증위성에서 군집 조달까지 · 확인된 단계와 문서</caption>
+          <thead>
+            <tr><th scope="col" style="width:16%">시점</th><th scope="col" style="width:26%">단계</th><th scope="col">확인된 내용</th><th scope="col" style="width:20%">근거</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" class="nowrap">2022.12</th><td>개발사업 착수</td><td>방위사업청이 초소형위성체계 개발사업 착수를 설명</td><td><a class="srclink" href="archive.html?source=SRC-002">SRC-002</a></td></tr>
+            <tr><th scope="row" class="nowrap">2023.02</th><td>다부처 공동계획</td><td>검증위성·군집·지상체를 포함한 사업개요 공개. 2022–2030 전체 규모 1조 4,223억 원(계획)</td><td><a class="srclink" href="archive.html?source=SRC-006">SRC-006</a></td></tr>
+            <tr><th scope="row" class="nowrap">2023.05</th><td>검증위성 계약</td><td>한화시스템 SAR 검증위성 1기(679억), KAI K모델(670억) 개발 계약</td><td><a class="srclink" href="archive.html?source=SRC-011">SRC-011</a> <a class="srclink" href="archive.html?source=SRC-073">SRC-073</a></td></tr>
+            <tr><th scope="row" class="nowrap">2023.05</th><td>군지상체 계약</td><td>LIG넥스원, 임무·수집계획, 관제, 영상 수신·처리·저장·배포 담당. 공개 규모 약 991억 원</td><td><a class="srclink" href="archive.html?source=SRC-012">SRC-012</a></td></tr>
+            <tr><th scope="row" class="nowrap">2025.04</th><td>상세설계검토</td><td>설계가 요구능력을 충족하는지, 시제 제작·통합·시험 단계 준비 상태를 점검</td><td><a class="srclink" href="archive.html?source=SRC-007">SRC-007</a></td></tr>
+            <tr><th scope="row" class="nowrap">2026.09–10</th><td>군집 조달</td><td>입찰공고 TG260560CD(기한 2031.11.30) → 한화시스템 우선협상대상자 선정 공시</td><td><a class="srclink" href="archive.html?source=SRC-046">SRC-046</a> <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note mt14">
+        <span class="note-k">계약과 납품은 다름</span>
+        ‘계약 체결’은 공급 의무의 시작이고, 납품·검수·전력화는 별도 기록임. ‘우선협상대상자 선정’은 본계약이 아니며,
+        공시 금액도 확정 계약액이 아님. 기업 사보의 계약 발표는 기업 기준이며 정부 공고와 판본이 다를 수 있음.
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 예산 -->
+  <section class="section" id="budget">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03 — BUDGET</span>
+        <h2>모든 금액에 집계 기준을 붙임</h2>
+      </div>
+      <p class="sec-desc">
+        같은 해에도 정부안·국회 확정·결산 집행·예산현액이 다름. 2026년은 본예산만 확인되고 결산 지출은 수록되지 않아
+        0으로 채우지 않고 ‘미수록’으로 표시함.
+      </p>
+
+      <div class="tag-row mt14">
+        <span class="badge blue">정부안 · 국회 제출액</span>
+        <span class="badge green">확정 · 국회 의결 본예산</span>
+        <span class="badge amber">집행 · 결산 지출</span>
+        <span class="badge violet">공고·공시 · 입찰·계약 단계</span>
+        <span class="badge slate">계획 · 다년도 총액</span>
+      </div>
+
+      <h3>425사업 연도별 확정 본예산 · 결산 지출</h3>
+      <div class="chart-box">
+        <div id="budget-chart" role="img" aria-label="425사업 연도별 확정 본예산과 결산 지출 막대그래프"></div>
+        <div class="chart-legend">
+          <span><i style="background:#2563EB"></i>확정 본예산</span>
+          <span><i style="background:#93C5FD"></i>결산 지출</span>
+          <span><i style="background:#F59E0B"></i>미수록(2026)</span>
+          <span>단위: 억 원 · 방위사업청 일반회계 425사업(R&amp;D) 단독 항목</span>
+        </div>
+      </div>
+
+      <div class="tbl-wrap mt14">
+        <table class="tbl">
+          <caption>연도별 수치와 근거 · 2016–2026</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:14%">회계연도</th>
+              <th scope="col" style="width:20%">확정 본예산</th>
+              <th scope="col" style="width:20%">결산 지출</th>
+              <th scope="col">근거</th>
+            </tr>
+          </thead>
+          <tbody id="budget-table-body">
+            <tr><td colspan="4" class="dim">표를 표시하려면 JavaScript가 필요함.</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">
+          2016~2017년은 국과연 연구개발, 2018년부터는 지휘정찰 연구개발 소속 425사업(2131-310)을 사용함.
+          두 기간 모두 해당 세부사업만 집계함. 본예산 원자료 단위는 천 원, 결산 지출은 원이며 표시 금액은 원장의 억 원 환산값임.
+        </p>
+      </div>
+
+      <div class="grid g2 mt20">
+        <div class="card">
+          <div class="card-kicker">2023년 심의 · 정부안 → 확정</div>
+          <p>국회 심의에서 시설공사 착수 지연을 반영해 13.70억 원을 줄임. 정부안 917.65억 → 확정 903.95억.</p>
+          <p class="small">근거 <a class="srclink" href="archive.html?source=SRC-038">SRC-038</a>
+            <a class="srclink" href="archive.html?source=SRC-164">SRC-164</a> · 인쇄 96·313쪽</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">2025년 집행과 2026년</div>
+          <p>2025년 결산 지출 1,298.09억은 확정 본예산 1,179.32억을 웃돌았으나 예산현액 1,310.28억 안에 들어감.
+            2026년 결산은 조사원장 기준일(2026-11-05)에 수록되지 않음.</p>
+          <p class="small">근거 <a class="srclink" href="archive.html?source=SRC-037">SRC-037</a>
+            <a class="srclink" href="archive.html?source=SRC-140">SRC-140</a></p>
+        </div>
+      </div>
+
+      <h3 id="scale">사업 규모·계약액 비교</h3>
+      <p class="small">계획·공고·공시·계약은 성격이 달라 같은 축에서 크기만 가늠함. 합산하지 않음. 425 연간 예산(최대 2,344.93억)은 단위가 달라 이 그래프에서 제외함.</p>
+      <div class="hbars mt14" id="scale-bars">
+        <p class="small">막대를 표시하려면 JavaScript가 필요함.</p>
+      </div>
+
+      <div class="note rule mt14">
+        <span class="note-k">금액 비교 규칙</span>
+        ① 연간 본예산·결산은 회계연도 단위로만 비교함.
+        ② 다년도 계획규모(초소형 1조 4,223억 · 군정찰Ⅱ 1조 8,000억)는 단년도 예산과 합산하지 않음.
+        ③ 입찰 예비가격 기초금액(5,671.96억, VAT 포함)은 계약액이 아님.
+        ④ 우선협상 공시액(3,349.7억, VAT 제외)도 확정 계약액이 아니며 두 금액의 차이를 절감액으로 계산하지 않음.
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 사건 -->
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04 — TURNING POINTS</span>
+        <h2>10년을 관통한 7개 변곡점</h2>
+      </div>
+      <p class="sec-desc">전략 수정에서 발사·판정·전력화, 후속 사업 의결까지. 각 항목은 그 시점에 확인된 단계만 말함.</p>
+
+      <div class="chain mt20">
+        <div class="node">
+          <div class="when">2016.04.20 의결</div>
+          <div class="what">425사업 전략 수정</div>
+          <div class="desc">제94회 방추위가 국내 위성 제작기관 역할 확대와 탑재체 국제기술협력 방향으로 기본전략을 수정함. 국산화 실적이 아니라 역할 분담 방향의 근거임.
+            <a class="srclink" href="archive.html?source=SRC-004">SRC-004</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2018.12.04 계약</div>
+          <div class="what">SAR 위성체 시제 계약</div>
+          <div class="desc">국과연·KAI, 제작·조립·통합·시험지원 과업 계약. 같은 해 탈레스·한화의 SAR 공급 계약도 기록됨. 계약과 납품은 구분함.
+            <a class="srclink" href="archive.html?source=SRC-112">SRC-112</a>
+            <a class="srclink" href="archive.html?source=SRC-035">SRC-035</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2022.12 착수</div>
+          <div class="what">초소형위성체계 착수</div>
+          <div class="desc">방위사업청이 2022년 12월 착수를 설명했고, 2023년 2월 다부처 공동계획이 공개됨. 착수 단계이며 성능·운용 성과가 아님.
+            <a class="srclink" href="archive.html?source=SRC-002">SRC-002</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2023.12.02 발사</div>
+          <div class="what">1호기 EO/IR 발사</div>
+          <div class="desc">이후 2호기(2024.04.08), 3호기(2024.12.21) SAR 위성이 연이어 발사됨. 발사와 전력화는 별도 기록임.
+            <a class="srclink" href="archive.html?source=SRC-039">SRC-039</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2024.08.13 판정</div>
+          <div class="what">1호기 전투용 적합 판정</div>
+          <div class="desc">판정일 8월 13일, 발표일 8월 14일. 2·3호기는 2025년 6월 16일·7월 30일 개별 판정을 받음.
+            <a class="srclink" href="archive.html?source=SRC-022">SRC-022</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2025.12.22 의결</div>
+          <div class="what">군정찰위성-Ⅱ 전략 의결</div>
+          <div class="desc">제172회 방추위가 후속 사업추진기본전략을 의결함. 계획기간 2027~2035년, 약 1조 8,000억 원 규모로 제시된 의결 당시 계획이며 집행액이 아님.
+            <a class="srclink" href="archive.html?source=V3-DOC-01">V3-DOC-01</a></div>
+        </div>
+        <div class="node">
+          <div class="when">2026.10.30 선정 공시</div>
+          <div class="what">SAR 군집 우선협상 선정</div>
+          <div class="desc">한화시스템이 우선협상대상자로 선정됐고, 본계약 시 확정 내용을 별도 공시한다고 밝힘. 공시 제시액 3,349.7억(VAT 제외). 확정 계약·납품 완료가 아님.
+            <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 예산 차트 ============ -->
-  <section class="section">
+  <!-- 05 주체 -->
+  <section class="section" id="actors">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <p class="kicker"><b>예산</b> Money · 연도별 본예산과 결산</p>
-        <h2>모든 금액에 ‘집계 기준’을 붙인다</h2>
-        <p>같은 해에도 <strong>정부안·국회 확정·결산 집행·예산현액</strong>이 다르다. 2026년은 본예산만 확인되고 결산 지출은 아직 수록되지 않았다(0으로 채우지 않는다).</p>
+      <div class="sec-head">
+        <span class="sec-num">05 — ACTORS</span>
+        <h2>같은 사업, 다른 책임</h2>
       </div>
+      <p class="sec-desc">
+        2016년의 쟁점은 “국내 제작기관 역할 확대”였고, 2026년의 쟁점은 체계 간 연결(군집·지상체·분석)임.
+        주체별 역할 변화는 공개 문서로 확인되는 범위까지만 표기함.
+      </p>
 
-      <div class="chart-card" data-reveal>
-        <div class="chart-head">
-          <div>
-            <h3>425사업 연도별 본예산 <span class="bt conf">확정</span> · 결산 지출 <span class="bt out">집행</span></h3>
-            <p>방위사업청 일반회계 425사업(R&amp;D) 단독 항목. 단위 억 원.</p>
-          </div>
-          <div class="legend">
-            <span><i class="b"></i>확정 본예산</span>
-            <span><i class="o"></i>결산 지출</span>
-            <span><i class="n"></i>미수록</span>
-          </div>
-        </div>
-        <div id="budget-chart"></div>
-
-        <details class="dd" style="margin-top:10px">
-          <summary>연도별 수치와 출처 <span class="dd-note">2016–2026 · 11개 연도</span></summary>
-          <div class="dd-body">
-            <div class="tbl-wrap">
-              <table class="tbl">
-                <caption>방위사업청 일반회계 425사업 단독 본예산과 결산 지출 · 억 원</caption>
-                <thead><tr><th scope="col">회계연도</th><th scope="col">확정 본예산</th><th scope="col">결산 지출</th><th scope="col">근거</th></tr></thead>
-                <tbody id="budget-table-body"></tbody>
-              </table>
-              <p class="tbl-note">2016~2017년은 국과연 연구개발, 2018년부터는 지휘정찰 연구개발 소속 425사업(2131-310)을 사용했다. 두 기간 모두 해당 세부사업만 집계했다. 본예산 원자료 단위는 천 원, 결산 지출은 원이며 표시 금액은 원장의 억 원 환산값이다.</p>
-            </div>
-          </div>
-        </details>
+      <div class="tbl-wrap mt20">
+        <table class="tbl">
+          <caption>참여 주체별 역할과 확인 근거</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:17%">주체</th>
+              <th scope="col" style="width:27%">2016–2020 역할</th>
+              <th scope="col">2023–2026 역할 변화</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">소요군·합참</th><td>소요 제기, 시험평가 기준 설정</td><td>2·3호기 전투용 적합 판정, 5호기 운용시험 종료 판단 <a class="srclink" href="archive.html?source=SRC-069">SRC-069</a> <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td></tr>
+            <tr><th scope="row">방위사업청</th><td>사업 주관, 방추위 안건 상정(전략 수정)</td><td>군정찰위성-Ⅱ 기본전략 의결, SAR 군집 조달 공고 <a class="srclink" href="archive.html?source=SRC-004">SRC-004</a> <a class="srclink" href="archive.html?source=V3-DOC-01">V3-DOC-01</a></td></tr>
+            <tr><th scope="row">국방부</th><td>정책·국정과제 총괄</td><td>국정과제 109 분기 실적 관리(5호기 전력화 기록) <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td></tr>
+            <tr><th scope="row">국과연(ADD)</th><td>개발 주관, 시제 공모·계약 상대</td><td>SAR 군집 입찰 공고 주체, 검증위성 계약 상대 <a class="srclink" href="archive.html?source=SRC-061">SRC-061</a> <a class="srclink" href="archive.html?source=SRC-046">SRC-046</a></td></tr>
+            <tr><th scope="row">국기연(KRIT)</th><td>기술기획·소요 검토</td><td>’26–’40 국방기술기획서 발간(관측·처리 기술 방향) <a class="srclink" href="archive.html?source=SRC-044">SRC-044</a></td></tr>
+            <tr><th scope="row">업체(대기업·중소)</th><td>본체·탑재체·지상체 계약 수행</td><td>5호기 SAR 탑재체 국산화, 군집 본계약 경쟁, 소형 SAR 실증 <a class="srclink" href="archive.html?source=SRC-226">SRC-226</a> <a class="srclink" href="archive.html?source=SRC-073">SRC-073</a></td></tr>
+            <tr><th scope="row">대학·연구소</th><td>기반기술 협력</td><td>한화시스템–KAIST 인공위성연구소 초소형 SAR 협약(2022.10) <a class="srclink" href="archive.html?source=SRC-229">SRC-229</a></td></tr>
+            <tr><th scope="row">기품원 · KIDA</th><td>시험평가·정책연구 수행(기관 문서)</td><td><span class="badge amber">확인 불가</span> 두 기관의 역할 변화를 보여주는 공개 원문을 확보하지 못함</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="small mt14">‘확인 불가’는 기관의 활동 부재가 아니라, 이 브리핑이 공개 원문으로 확인하지 못한 경우를 뜻함.</p>
     </div>
   </section>
 
-  <!-- ============ 6개 영역 탭 ============ -->
-  <section class="section" id="dimensions">
+  <!-- 06 성과 -->
+  <section class="section" id="outcomes">
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <p class="kicker"><b>6개 영역</b> Six Dimensions</p>
-        <h2>요구사항이 정한 순서로 읽기</h2>
-        <p>정책 → 획득 → 예산 → 사건 → 참여 주체 → 성과·한계. 표와 근거는 탭 안에서 확인한다.</p>
+      <div class="sec-head">
+        <span class="sec-num">06 — OUTCOMES &amp; LIMITS</span>
+        <h2>성과는 ‘기록된 단계’까지만 말함</h2>
+      </div>
+      <p class="sec-desc">
+        전력화 여부·성능·운용 평가·수출·기술 이전·지연 원인 중 공개 근거가 없는 항목은 모두 ‘확인 불가’로 표시함.
+      </p>
+
+      <div class="tbl-wrap mt20">
+        <table class="tbl">
+          <caption>성과와 한계 · 공개 근거 대조</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:15%">항목</th>
+              <th scope="col" style="width:31%">확인된 기록</th>
+              <th scope="col" style="width:28%">말할 수 있는 범위</th>
+              <th scope="col">확인 불가</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">체계 확보</th><td>425 5기 발사 완료, 5호기 2026.04.29 전력화 <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td><td>“5기를 확보했다”까지</td><td>가용률·운용 성능</td></tr>
+            <tr><th scope="row">기술 자립</th><td>5호기 SAR 탑재체 조립·통합·시험 국산화(기업 발표) <a class="srclink" href="archive.html?source=SRC-226">SRC-226</a></td><td>“기업이 국산화를 발표했다”까지</td><td>국산화율 수치</td></tr>
+            <tr><th scope="row">반복 관측</th><td>초소형 검증위성 계약·상세설계, 군집 입찰·우선협상 <a class="srclink" href="archive.html?source=SRC-007">SRC-007</a> <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></td><td>“조달 단계에 진입했다”까지</td><td>발사·운용 성과, 재방문 주기 실측</td></tr>
+            <tr><th scope="row">예산 집행</th><td>연도별 확정 본예산·결산 지출(2016–2025) <a class="srclink" href="archive.html?source=SRC-036">SRC-036</a> <a class="srclink" href="archive.html?source=SRC-037">SRC-037</a></td><td>“얼마를 편성·지출했는가”까지</td><td>사업 효과와의 인과</td></tr>
+            <tr><th scope="row">운용 리스크</th><td>4호기 운용 잠정 중단 보도(2026.10.12) <a class="srclink" href="archive.html?source=SRC-042">SRC-042</a></td><td>“보도 시점의 상태”까지</td><td>원인, 복구 여부</td></tr>
+            <tr><th scope="row">산업 파급</th><td>기업의 소형 SAR 발사·영상 공개 <a class="srclink" href="archive.html?source=SRC-009">SRC-009</a> <a class="srclink" href="archive.html?source=SRC-010">SRC-010</a></td><td>“기업이 실증했다”까지</td><td>군 도입·수출 실적</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">평가 원칙: 계획서의 목표는 ‘달성’이 아니고, 발사 발표는 ‘전력화’가 아니며, 기업 발표는 ‘독립 성능평가’가 아님.</p>
       </div>
 
-      <div class="tabs" role="tablist" aria-label="분석 영역" data-tabs data-reveal>
-        <button class="tab" role="tab" data-tab="tab-policy" aria-selected="true"><span class="t-n">①</span>정책·계획</button>
-        <button class="tab" role="tab" data-tab="tab-acq" aria-selected="false"><span class="t-n">②</span>사업·획득</button>
-        <button class="tab" role="tab" data-tab="tab-budget" aria-selected="false"><span class="t-n">③</span>예산</button>
-        <button class="tab" role="tab" data-tab="tab-events" aria-selected="false"><span class="t-n">④</span>사건·변곡점</button>
-        <button class="tab" role="tab" data-tab="tab-actors" aria-selected="false"><span class="t-n">⑤</span>참여 주체</button>
-        <button class="tab" role="tab" data-tab="tab-outcomes" aria-selected="false"><span class="t-n">⑥</span>성과·한계</button>
-      </div>
-
-      <!-- ① 정책 -->
-      <div class="tabpanel" id="tab-policy" role="tabpanel">
-        <div class="section-head">
-          <h2>문서 계보: 2014 진흥정책서 → 2023 기본계획</h2>
-          <p>같은 기술이 문서마다 다른 이름과 위상을 갖는다. 2016년에는 ‘핵심기술’, 2023년에는 <strong>전략기술</strong>이다.</p>
+      <div class="grid g3 mt20">
+        <div class="card">
+          <div class="card-kicker">성과 ①</div>
+          <h4 class="mt0">정찰위성 운용국 진입</h4>
+          <p>EO/IR 1기 + SAR 4기를 보유하게 됨. SAR은 주·야간·악천후 관측이 가능해 감시 공백을 줄임.</p>
         </div>
-        <div class="steps four">
-          <div class="step">
-            <div class="no">2014.07 · 배경</div>
-            <h5>진흥정책서(안) 2014–2028</h5>
-            <div class="ev"><b>SRC-080</b>위성용 영상레이더·초소형 전술급 정찰위성 분석기술을 핵심기술로 제시</div>
-          </div>
-          <div class="step">
-            <div class="no">2019.07 · 2세대</div>
-            <h5>진흥정책서 2019–2033</h5>
-            <div class="ev"><b>SRC-077</b>정찰·소형위성군 기술 방향을 정책 문서에 반영</div>
-          </div>
-          <div class="step">
-            <div class="no">2023.05 · 3세대</div>
-            <h5>혁신 기본계획 2023–2037</h5>
-            <div class="ev"><b>SRC-078</b>우주기반 감시정찰을 전략기술로 분류</div>
-          </div>
-          <div class="step">
-            <div class="no">2023–2025 · 집행</div>
-            <h5>연도별 시행계획</h5>
-            <div class="ev"><b>SRC-033 · SRC-088</b>425·초소형을 연간 투자계획에 명시</div>
-          </div>
+        <div class="card">
+          <div class="card-kicker">성과 ②</div>
+          <h4 class="mt0">조달 구조의 분화</h4>
+          <p>정부 주도 체계개발(425)과 다부처 공동개발(초소형), 기업 실증이 병존함.</p>
         </div>
-
-        <div class="grid g2" style="margin-top:30px">
-          <div>
-            <h4 style="font-size:14px">국방혁신 4.0 — 상위 프레임 <span class="bt plain">2022.07</span></h4>
-            <p style="margin-top:8px;font-size:13px;color:var(--ink-dim);line-height:1.85">
-              2022년 7월 전군 지휘관회의에서 국방부가 제시한 AI·과학기술 강군 구상. “AI 기반 핵심 첨단전력 확보”와 “국방 R&amp;D·전력증강체계 재설계”가 425·초소형 사업의 상위 논리를 이룬다.
-              <a class="srclink" href="archive.html?source=SRC-227">SRC-227</a> <a class="srclink" href="archive.html?source=SRC-228">SRC-228</a>
-            </p>
-          </div>
-          <div>
-            <h4 style="font-size:14px">계보에서 빠진 문서 <span class="bt unc">확인 불가</span></h4>
-            <p style="margin-top:8px;font-size:13px;color:var(--ink-dim);line-height:1.85">
-              국방중기계획(’27~’31)과 국방과학기술혁신 기본계획 부속 세부 투자표는 이 브리핑이 <b style="color:var(--ink-soft)">직접 인용한 공개 원문이 없다.</b> 따라서 연도별 목표액은 제시하지 않는다. 문서가 없으면 숫자도 없다.
-              <a class="srclink" href="archive.html?source=SRC-078">SRC-078</a>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ② 획득 -->
-      <div class="tabpanel" id="tab-acq" role="tabpanel" hidden>
-        <div class="section-head">
-          <h2>1~5호기, 단계별 확인 기록</h2>
-          <p>발사·판정·전력화는 각각 다른 사건이다. ‘—’는 채택 기록에 별도 일자가 없음을 뜻하며 활동의 부재가 아니다.</p>
-        </div>
-
-        <div class="tbl-wrap">
-          <table class="tbl compact">
-            <caption>425사업 1~5호기 · 단계별 확인 기록</caption>
-            <thead><tr><th scope="col">호기</th><th scope="col">발사</th><th scope="col">시험·판정</th><th scope="col">전력화·운용</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">1호기 · EO/IR</th><td>2023.12.02 <a class="srclink" href="archive.html?source=SRC-039">SRC-039</a></td><td>2024.08.13 전투용 적합 <a class="srclink" href="archive.html?source=SRC-022">SRC-022</a></td><td>— 기록 없음</td></tr>
-              <tr><th scope="row">2호기 · SAR</th><td>2024.04.08 <a class="srclink" href="archive.html?source=SRC-066">SRC-066</a></td><td>2025.06.16 적합 <a class="srclink" href="archive.html?source=SRC-069">SRC-069</a></td><td>2025.06~07 (2·3호기 묶음) <a class="srclink" href="archive.html?source=SRC-068">SRC-068</a></td></tr>
-              <tr><th scope="row">3호기 · SAR</th><td>2024.12.21 <a class="srclink" href="archive.html?source=SRC-059">SRC-059</a></td><td>2025.07.30 적합 <a class="srclink" href="archive.html?source=SRC-069">SRC-069</a></td><td>2025.06~07 (2·3호기 묶음) <a class="srclink" href="archive.html?source=SRC-068">SRC-068</a></td></tr>
-              <tr><th scope="row">4호기 · SAR</th><td>2025.04.22 <a class="srclink" href="archive.html?source=SRC-067">SRC-067</a></td><td>— 기록 없음</td><td>2025년 전력화 <a class="srclink" href="archive.html?source=SRC-040">SRC-040</a> · 2026.10.12 중단 보도 <a class="srclink" href="archive.html?source=SRC-042">SRC-042</a></td></tr>
-              <tr><th scope="row">5호기 · SAR</th><td>2025.11.02 <a class="srclink" href="archive.html?source=SRC-001">SRC-001</a></td><td>2026.03 운용시험 종료 <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td><td>2026.04.29 <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td></tr>
-            </tbody>
-          </table>
-          <p class="tbl-note">4호기 ‘운용 중단’은 보도 시점(2026.10.12)의 상태다. 원인과 복구 여부는 확인되지 않았다.</p>
-        </div>
-
-        <details class="dd" style="margin-top:26px">
-          <summary>호기별 발사·판정·전력화 전체 대응표 <span class="dd-note">자동 생성 표</span></summary>
-          <div class="dd-body">
-            <div id="tracker-root"><noscript><p class="tl-empty">호기별 추적 표를 표시하려면 JavaScript가 필요하다.</p></noscript></div>
-          </div>
-        </details>
-
-        <div class="grid g2" style="margin-top:30px">
-          <div>
-            <h4 style="font-size:14px">초소형위성체계의 경로 <span class="bt plan">2022–2031</span></h4>
-            <ul class="checks" style="margin-top:12px">
-              <li><b>2022.12</b> 개발사업 착수 → <b>2023.02</b> 다부처 공동계획 공개 <a class="srclink" href="archive.html?source=SRC-006">SRC-006</a></li>
-              <li><b>2023.05</b> 검증위성 계약(한화 679억·KAI 670억) <a class="srclink" href="archive.html?source=SRC-011">SRC-011</a> <a class="srclink" href="archive.html?source=SRC-073">SRC-073</a></li>
-              <li><b>2025.04</b> 상세설계검토 <a class="srclink" href="archive.html?source=SRC-007">SRC-007</a></li>
-              <li><b>2026.09~10</b> SAR 군집 입찰 공고 → 우선협상 선정 <a class="srclink" href="archive.html?source=SRC-046">SRC-046</a> <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 style="font-size:14px">계약과 납품은 다르다</h4>
-            <ul class="checks" style="margin-top:12px">
-              <li>‘계약 체결’은 공급 의무의 시작이다. 납품·검수·전력화는 별도 기록이다.</li>
-              <li>‘우선협상대상자 선정’은 본계약이 아니다. 공시도 확정 계약액이 아니다.</li>
-              <li>기업 사보의 계약 발표는 기업 기준이며, 정부 계약 공고와 판본이 다를 수 있다.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- ③ 예산 -->
-      <div class="tabpanel" id="tab-budget" role="tabpanel" hidden>
-        <div class="section-head">
-          <h2>집계 기준 5종과 2023년 심의</h2>
-          <p>정부안은 국회 제출액, 확정은 국회 의결 본예산, 집행은 결산 지출, 공고·공시는 입찰·계약 단계 값, 계획은 다년도 총액이다.</p>
-        </div>
-
-        <div class="rows">
-          <div class="row k2"><div class="r-k">정부안</div><div class="r-t">정부가 국회에 제출한 금액</div></div>
-          <div class="row k2"><div class="r-k">확정</div><div class="r-t">국회가 확정한 본예산</div></div>
-          <div class="row k2"><div class="r-k">집행</div><div class="r-t">결산 기준 실제 지출</div></div>
-          <div class="row k2"><div class="r-k">공고·공시</div><div class="r-t">입찰 기초금액·우선협상 공시액</div></div>
-          <div class="row k2"><div class="r-k">계획</div><div class="r-t">다년도 계획 총액</div></div>
-        </div>
-
-        <div class="grid g2" style="margin-top:34px">
-          <div>
-            <h4 style="font-size:14px">2023년 심의: 정부안 → 확정</h4>
-            <p style="margin-top:6px;font-size:12px;color:var(--ink-mute)">국회 심의에서 시설공사 착수 지연을 반영해 13.70억 원을 줄였다. 인쇄 96쪽·313쪽 <a class="srclink" href="archive.html?source=SRC-038">SRC-038</a></p>
-            <div class="compare-3">
-              <div class="cmp"><div class="c-l">정부 제출안 <span class="bt gov">정부안</span></div><div class="c-v">917.65<small>억</small></div></div>
-              <div class="cmp cut"><div class="c-l">국회 확정 <span class="bt conf">확정</span></div><div class="c-v">903.95<small>억</small></div></div>
-              <div class="cmp"><div class="c-l">감액</div><div class="c-v" style="color:var(--rose)">13.70<small>억</small></div></div>
-            </div>
-            <div class="note" style="margin-top:20px">
-              <span class="i">NOTE</span>
-              <div>2025년 지출 1,298.09억 <span class="bt out">집행</span>은 본예산 1,179.32억 <span class="bt conf">확정</span>을 웃돌았지만, 예산현액 <b>1,310.28억</b> 안에 들었다. <a class="srclink" href="archive.html?source=SRC-037">SRC-037</a></div>
-            </div>
-            <div class="note" style="margin-top:6px">
-              <span class="i">NOTE</span>
-              <div>2026년 결산 조사원장 기준일(2026-11-05)에는 해당 연도 결산 지출이 수록되지 않았다. <b>0으로 대체하지 않는다.</b></div>
-            </div>
-          </div>
-
-          <div>
-            <h4 style="font-size:14px">사업 규모 · 계약액 비교</h4>
-            <p style="margin-top:6px;font-size:12px;color:var(--ink-mute)">계획·공고·공시·계약은 성격이 달라 같은 축에서 크기만 가늠한다. 합산 금지.</p>
-            <div id="scale-bars" style="margin-top:14px"></div>
-            <p class="tbl-note">425 연간 예산(최대 2,344.93억)은 축의 단위가 달라 이 그래프에 넣지 않았다.</p>
-          </div>
-        </div>
-
-        <div class="note" style="margin-top:30px">
-          <span class="i">RULE</span>
-          <div><b>금액 비교 규칙.</b> ① 연간 본예산·결산은 회계연도 단위로만 비교한다. ② 다년도 계획규모(초소형 1조 4,223억·군정찰Ⅱ 1조 8,000억)는 단년도 예산과 합산하지 않는다. ③ 입찰 예비가격 기초금액(5,671.96억, VAT 포함)은 계약액이 아니다. ④ 우선협상 공시액(3,349.7억, VAT 제외)도 확정 계약액이 아니며 두 금액의 차이를 절감액으로 계산하지 않는다.</div>
-        </div>
-      </div>
-
-      <!-- ④ 사건 -->
-      <div class="tabpanel" id="tab-events" role="tabpanel" hidden>
-        <div class="section-head">
-          <h2>10년을 관통한 7개의 변곡점</h2>
-          <p>전략 수정에서 발사·판정·전력화, 후속 사업 의결까지. 각 항목은 <strong>그 시점에 확인된 단계</strong>만 말한다.</p>
-        </div>
-
-        <div class="rows">
-          <div class="row k">
-            <div class="r-k">2016.04.20 <span class="bt plain">의결</span></div>
-            <div class="r-t"><b>425사업 전략 수정</b> — 제94회 방추위가 국내 위성 제작기관 역할 확대와 탑재체 국제기술협력 방향으로 기본전략을 수정했다. 국산화 실적이 아니라 <b>역할 분담 방향</b>의 근거다. <a class="srclink" href="archive.html?source=SRC-004">SRC-004</a></div>
-            <div class="r-m">방추위</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2018.12.04 <span class="bt plain">계약</span></div>
-            <div class="r-t"><b>SAR 위성체 시제 계약</b> — 제작·조립·통합·시험지원 과업 계약. 같은 해 탈레스·한화의 SAR 공급 계약도 함께 기록된다. 계약과 납품은 구분한다. <a class="srclink" href="archive.html?source=SRC-112">SRC-112</a> <a class="srclink" href="archive.html?source=SRC-035">SRC-035</a></div>
-            <div class="r-m">계약</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2022.12 <span class="bt plain">착수</span></div>
-            <div class="r-t"><b>초소형위성체계 착수</b> — 방위사업청이 2022년 12월 착수를 설명했고, 2023년 2월 다부처 공동계획이 공개됐다. 착수 단계이며 성능·운용 성과가 아니다. <a class="srclink" href="archive.html?source=SRC-002">SRC-002</a></div>
-            <div class="r-m">착수</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2023.12.02 <span class="bt plain">발사</span></div>
-            <div class="r-t"><b>1호기 EO/IR 발사</b> — 이후 2호기(2024.04.08), 3호기(2024.12.21) SAR 위성이 연이어 발사됐다. 발사와 전력화는 별도 기록이다. <a class="srclink" href="archive.html?source=SRC-039">SRC-039</a></div>
-            <div class="r-m">발사</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2024.08.13 <span class="bt plain">판정</span></div>
-            <div class="r-t"><b>1호기 전투용 적합 판정</b> — 판정일 8월 13일, 발표일 8월 14일. 2·3호기는 2025년 6월 16일·7월 30일 개별 판정을 받았다. <a class="srclink" href="archive.html?source=SRC-022">SRC-022</a></div>
-            <div class="r-m">판정</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2025.12.22 <span class="bt plain">의결</span></div>
-            <div class="r-t"><b>군정찰위성-Ⅱ 전략 의결</b> — 제172회 방추위가 후속 사업추진기본전략을 의결했다. 계획기간 2027~2035년, 약 1조 8,000억 원. 의결 당시 계획이며 집행액이 아니다. <a class="srclink" href="archive.html?source=V3-DOC-01">V3-DOC-01</a></div>
-            <div class="r-m">의결</div>
-          </div>
-          <div class="row k">
-            <div class="r-k">2026.10.30 <span class="bt plain">선정 공시</span></div>
-            <div class="r-t"><b>SAR 군집 우선협상 선정</b> — 한화시스템이 우선협상대상자로 선정됐고, 본계약 시 확정 내용을 별도 공시한다고 밝혔다. 공시 제시액 3,349.7억(VAT 제외). 확정 계약·납품 완료가 아니다. <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></div>
-            <div class="r-m">공시</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ⑤ 참여 주체 -->
-      <div class="tabpanel" id="tab-actors" role="tabpanel" hidden>
-        <div class="section-head">
-          <h2>같은 사업, 다른 책임</h2>
-          <p>2016년에는 “국내 제작기관 역할 확대”가 쟁점이었고, 2026년에는 <strong>체계 간 연결(군집·지상체·분석)</strong>이 쟁점이다.</p>
-        </div>
-
-        <div class="tbl-wrap">
-          <table class="tbl compact">
-            <caption>참여 주체별 역할과 확인 근거</caption>
-            <thead><tr><th scope="col">주체</th><th scope="col">2016–2020 역할</th><th scope="col">2023–2026 역할 변화</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">소요군·합참</th><td>소요 제기, 시험평가 기준 설정</td><td>2·3호기 전투용 적합 판정, 5호기 운용시험 종료 판단 <a class="srclink" href="archive.html?source=SRC-069">SRC-069</a> <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td></tr>
-              <tr><th scope="row">방위사업청</th><td>사업 주관, 방추위 안건 상정(전략 수정)</td><td>군정찰위성-Ⅱ 기본전략 의결, SAR 군집 조달 공고 <a class="srclink" href="archive.html?source=SRC-004">SRC-004</a> <a class="srclink" href="archive.html?source=V3-DOC-01">V3-DOC-01</a></td></tr>
-              <tr><th scope="row">국방부</th><td>정책·국정과제 총괄</td><td>국정과제 109의 분기 실적 관리(5호기 전력화 기록) <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td></tr>
-              <tr><th scope="row">국과연(ADD)</th><td>개발 주관, 시제 공모·계약 상대</td><td>SAR 군집 입찰 공고 주체, 검증위성 계약 상대 <a class="srclink" href="archive.html?source=SRC-061">SRC-061</a> <a class="srclink" href="archive.html?source=SRC-046">SRC-046</a></td></tr>
-              <tr><th scope="row">국기연(KRIT)</th><td>기술기획·소요 검토</td><td>’26–’40 국방기술기획서 발간(관측·처리 기술 방향) <a class="srclink" href="archive.html?source=SRC-044">SRC-044</a></td></tr>
-              <tr><th scope="row">업체(대기업·중소)</th><td>본체·탑재체·지상체 계약 수행</td><td>5호기 SAR 탑재체 국산화, 군집 본계약 경쟁, 소형 SAR 실증 <a class="srclink" href="archive.html?source=SRC-226">SRC-226</a> <a class="srclink" href="archive.html?source=SRC-073">SRC-073</a></td></tr>
-              <tr><th scope="row">대학·연구소</th><td>기반기술 협력(2016년 전략의 국내 기술 활용)</td><td>KAIST 인공위성연구소와 초소형 SAR 협력 협약(2022) <a class="srclink" href="archive.html?source=SRC-229">SRC-229</a></td></tr>
-              <tr><th scope="row">기품원 · KIDA</th><td>시험평가·정책연구 수행(기관 문서)</td><td><span class="bt unc">확인 불가</span> 두 기관의 역할 변화를 보여주는 공개 원문을 확보하지 못했다</td></tr>
-            </tbody>
-          </table>
-          <p class="tbl-note">‘확인 불가’는 기관이 활동하지 않았다는 뜻이 아니라, 이 사이트가 공개 원문으로 확인하지 못했다는 뜻이다.</p>
-        </div>
-      </div>
-
-      <!-- ⑥ 성과·한계 -->
-      <div class="tabpanel" id="tab-outcomes" role="tabpanel" hidden>
-        <div class="section-head">
-          <h2>성과는 ‘기록된 단계’까지만 말한다</h2>
-          <p>전력화 여부·성능·운용 평가·수출·기술 이전·지연 원인 중 공개 근거가 없는 항목은 모두 <strong>‘확인 불가’</strong>로 표시했다.</p>
-        </div>
-
-        <div class="tbl-wrap">
-          <table class="tbl compact">
-            <caption>성과와 한계 · 공개 근거 대조</caption>
-            <thead><tr><th scope="col">항목</th><th scope="col">확인된 기록</th><th scope="col">말할 수 있는 범위</th><th scope="col">확인 불가</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">체계 확보</th><td>425 5기 발사 완료, 5호기 2026.04.29 전력화 <a class="srclink" href="archive.html?source=SRC-041">SRC-041</a></td><td>“5기를 확보했다”까지</td><td><span class="bt unc">가용률·운용 성능</span></td></tr>
-              <tr><th scope="row">기술 자립</th><td>5호기 SAR 탑재체 조립·통합·시험 국산화(기업 발표) <a class="srclink" href="archive.html?source=SRC-226">SRC-226</a></td><td>“기업이 국산화를 발표했다”까지</td><td><span class="bt unc">국산화율 수치</span></td></tr>
-              <tr><th scope="row">반복 관측</th><td>초소형 검증위성 계약·상세설계, 군집 입찰·우선협상 <a class="srclink" href="archive.html?source=SRC-007">SRC-007</a> <a class="srclink" href="archive.html?source=SRC-047">SRC-047</a></td><td>“조달 단계에 진입했다”까지</td><td><span class="bt unc">발사·운용 성과</span> <span class="bt unc">재방문 주기 실측</span></td></tr>
-              <tr><th scope="row">예산 집행</th><td>연도별 확정 본예산·결산 지출(2016~2025) <a class="srclink" href="archive.html?source=SRC-036">SRC-036</a> <a class="srclink" href="archive.html?source=SRC-037">SRC-037</a></td><td>“얼마를 편성·지출했는가”까지</td><td><span class="bt unc">사업 효과와의 인과</span></td></tr>
-              <tr><th scope="row">운용 리스크</th><td>4호기 운용 잠정 중단 보도(2026.10.12) <a class="srclink" href="archive.html?source=SRC-042">SRC-042</a></td><td>“보도 시점의 상태”까지</td><td><span class="bt unc">원인</span> <span class="bt unc">복구 여부</span></td></tr>
-              <tr><th scope="row">산업 파급</th><td>기업의 소형 SAR 발사·영상 공개 <a class="srclink" href="archive.html?source=SRC-009">SRC-009</a> <a class="srclink" href="archive.html?source=SRC-010">SRC-010</a></td><td>“기업이 실증했다”까지</td><td><span class="bt unc">군 도입·수출 실적</span></td></tr>
-            </tbody>
-          </table>
-          <p class="tbl-note">평가 원칙: 계획서의 목표는 ‘달성’이 아니고, 발사 발표는 ‘전력화’가 아니며, 기업 발표는 ‘독립 성능평가’가 아니다.</p>
-        </div>
-
-        <div class="grid g3" style="margin-top:30px">
-          <div>
-            <span class="badge plain">성과 ①</span>
-            <h4 style="margin-top:10px;font-size:14px">정찰위성 운용국 진입</h4>
-            <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.8">EO/IR 1기 + SAR 4기를 보유하게 됐다. SAR은 주·야간·악천후 관측이 가능해 감시 공백을 줄인다.</p>
-          </div>
-          <div>
-            <span class="badge plain">성과 ②</span>
-            <h4 style="margin-top:10px;font-size:14px">조달 구조의 분화</h4>
-            <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.8">정부 주도 체계개발(425)과 다부처 공동개발(초소형), 기업 실증이 병존한다.</p>
-          </div>
-          <div>
-            <span class="badge plain">한계 ①</span>
-            <h4 style="margin-top:10px;font-size:14px">성능 검증의 공백</h4>
-            <p style="margin-top:8px;font-size:12.5px;color:var(--ink-dim);line-height:1.8">해상도·재방문·판독 정확도의 공개 수치가 없다. “세계 최고” 같은 기업 표현을 성능 근거로 쓸 수 없다.</p>
-          </div>
+        <div class="card">
+          <div class="card-kicker">한계 ①</div>
+          <h4 class="mt0">성능 검증의 공백</h4>
+          <p>해상도·재방문·판독 정확도의 공개 수치가 없음. “세계 최고” 같은 기업 표현을 성능 근거로 쓸 수 없음.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ 타임라인 ============ -->
-  <section class="section" id="timeline">
+  <!-- 07 기록 -->
+  <section class="section" id="records">
     <div class="wrap">
-      <details class="dd">
-        <summary>83건 전체 타임라인 · 색인 <span class="dd-note">필터 · 검색 · 표 보기</span></summary>
-        <div class="dd-body">
-          <div class="section-head">
-            <h2>연도별 기록, 사업군·영역으로 걸러 보기</h2>
-            <p>카드를 눌러 근거 위치와 판단 한계를 확인한다. 빈 칸은 기록의 부재이며 활동의 부재가 아니다.</p>
-          </div>
+      <div class="sec-head">
+        <span class="sec-num">07 — RECORDS</span>
+        <h2>83건 전체 기록 탐색</h2>
+      </div>
+      <p class="sec-desc">
+        사업군·분석 영역·연도·키워드로 걸러 봄. 카드를 눌러 근거 위치와 판단 한계를 확인함.
+        기록의 빈 칸은 기록의 부재이며 활동의 부재가 아님.
+      </p>
 
-          <div class="filters">
-            <div class="filter-group" role="group" aria-label="사업군 필터">
-              <span class="filter-label">사업군</span>
-              <button class="fbtn" data-group="all" aria-pressed="true">전체</button>
-              <button class="fbtn" data-group="G1" aria-pressed="false">군 정찰위성</button>
-              <button class="fbtn" data-group="G2" aria-pressed="false">초소형위성체계</button>
-              <button class="fbtn" data-group="G3" aria-pressed="false">SAR 연구·기업</button>
-              <button class="fbtn" data-group="G4" aria-pressed="false">상용영상·해외</button>
-              <button class="fbtn" data-group="ALL" aria-pressed="false">분야 공통</button>
-            </div>
-            <div class="filter-group" role="group" aria-label="분석 영역 필터">
-              <span class="filter-label">영역</span>
-              <button class="fbtn" data-area="0" aria-pressed="true">전체</button>
-              <button class="fbtn" data-area="1" aria-pressed="false">정책·계획</button>
-              <button class="fbtn" data-area="2" aria-pressed="false">사업·획득</button>
-              <button class="fbtn" data-area="3" aria-pressed="false">예산</button>
-              <button class="fbtn" data-area="4" aria-pressed="false">사건·변곡점</button>
-              <button class="fbtn" data-area="5" aria-pressed="false">참여 주체</button>
-              <button class="fbtn" data-area="6" aria-pressed="false">성과·한계</button>
-            </div>
-            <div class="filter-group">
-              <label class="filter-label" for="year-filter">연도</label>
-              <select class="fbtn" id="year-filter">
-                <option value="0">전체 연도</option>
-              </select>
-            </div>
-            <div class="search">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-              <input type="search" id="kw" placeholder="키워드 · 사업·체계 · 근거 ID" aria-label="기록 검색">
-            </div>
-            <div class="filter-group" style="margin-left:auto">
-              <button class="fbtn" id="view-cards" aria-pressed="true">타임라인</button>
-              <button class="fbtn" id="view-table" aria-pressed="false">표로 보기</button>
-              <button class="fbtn" id="reset-filters">초기화</button>
-            </div>
-          </div>
-
-          <p class="result-count" id="count" aria-live="polite">기록을 불러오는 중…</p>
-
-          <div id="tl-root"><noscript><p class="tl-empty">타임라인을 표시하려면 JavaScript가 필요하다. 전체 목록은 <a href="archive.html">출처·자료실</a>에서 볼 수 있다.</p></noscript></div>
-
-          <div id="table-root" hidden>
-            <div class="tbl-wrap">
-              <table class="tbl">
-                <caption>과거 10년 전체 기록 · 필터 적용 결과</caption>
-                <thead><tr><th scope="col">연도</th><th scope="col">사업군 · 사업·체계</th><th scope="col">유형</th><th scope="col">기록</th><th scope="col">근거</th></tr></thead>
-                <tbody id="table-body"></tbody>
-              </table>
-            </div>
-          </div>
+      <div class="filters mt20">
+        <div class="frow">
+          <span class="lab">사업군</span>
+          <button class="fbtn" type="button" data-group="all" aria-pressed="true">전체</button>
+          <button class="fbtn" type="button" data-group="G1" aria-pressed="false">군 정찰위성</button>
+          <button class="fbtn" type="button" data-group="G2" aria-pressed="false">초소형위성체계</button>
+          <button class="fbtn" type="button" data-group="G3" aria-pressed="false">SAR 연구·기업</button>
+          <button class="fbtn" type="button" data-group="G4" aria-pressed="false">상용영상·해외</button>
+          <button class="fbtn" type="button" data-group="ALL" aria-pressed="false">분야 공통</button>
         </div>
-      </details>
-
-      <details class="dd">
-        <summary>83건 전체 기록 색인 <span class="dd-note">연도 · 사업 · 키워드</span></summary>
-        <div class="dd-body">
-          <div class="filters">
-            <div class="search" style="max-width:360px">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-              <input type="search" id="kw2" placeholder="제목 · 내용 · 출처 ID 검색" aria-label="전체 기록 검색">
-            </div>
-            <div class="filter-group" role="group" aria-label="전체 기록 사업군">
-              <span class="filter-label">사업군</span>
-              <button class="fbtn" data-group2="all" aria-pressed="true">전체</button>
-              <button class="fbtn" data-group2="G1" aria-pressed="false">군 정찰위성</button>
-              <button class="fbtn" data-group2="G2" aria-pressed="false">초소형</button>
-              <button class="fbtn" data-group2="G3" aria-pressed="false">SAR 연구</button>
-              <button class="fbtn" data-group2="G4" aria-pressed="false">상용영상</button>
-              <button class="fbtn" data-group2="ALL" aria-pressed="false">공통</button>
-            </div>
-            <div class="filter-group">
-              <label class="filter-label" for="year2">연도</label>
-              <select class="fbtn" id="year2"><option value="0">전체 연도</option></select>
-            </div>
-            <div class="filter-group">
-              <label class="filter-label" for="proj2">사업·체계</label>
-              <select class="fbtn" id="proj2"><option value="">전체 사업·체계</option></select>
-            </div>
-            <button class="fbtn" id="reset2">초기화</button>
-          </div>
-          <p class="result-count" id="count2" aria-live="polite"></p>
-          <div class="tbl-wrap">
-            <table class="tbl">
-              <caption>과거 10년 전체 기록 · 사건 연도와 회계연도 구분</caption>
-              <thead><tr><th scope="col">연도</th><th scope="col">사업군 · 사업·체계</th><th scope="col">유형</th><th scope="col">요약</th><th scope="col">근거</th></tr></thead>
-              <tbody id="records-body"></tbody>
-            </table>
-          </div>
-          <div class="note info" style="margin-top:22px">
-            <span class="i">NOTE</span>
-            <div><b>읽는 규칙.</b> 기록 연도는 사건·적용연도이고 예산은 회계연도다. 문헌 발행연도와 다를 수 있다. 예: H001의 2016년은 적용 맥락이며 문헌 발행일은 2014-07-30이다. H030은 2022년 12월 24일 국회 의결이고 금액은 2023 회계연도에 연결된다.</div>
-          </div>
+        <div class="frow">
+          <span class="lab">영역</span>
+          <button class="fbtn" type="button" data-area="0" aria-pressed="true">전체</button>
+          <button class="fbtn" type="button" data-area="1" aria-pressed="false">정책·계획</button>
+          <button class="fbtn" type="button" data-area="2" aria-pressed="false">사업·획득</button>
+          <button class="fbtn" type="button" data-area="3" aria-pressed="false">예산</button>
+          <button class="fbtn" type="button" data-area="4" aria-pressed="false">사건·변곡점</button>
+          <button class="fbtn" type="button" data-area="5" aria-pressed="false">참여 주체</button>
+          <button class="fbtn" type="button" data-area="6" aria-pressed="false">성과·한계</button>
         </div>
-      </details>
+        <div class="frow">
+          <span class="lab">연도</span>
+          <select id="year-filter" aria-label="연도 선택">
+            <option value="0">전체 연도</option>
+          </select>
+          <div class="search-wrap">
+            <input id="kw" type="search" placeholder="키워드 검색 — 사업·유형·요약·출처 ID" aria-label="기록 키워드 검색">
+          </div>
+          <button class="fbtn ghost" type="button" id="reset-filters" aria-pressed="false">필터 초기화</button>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <p class="count" id="count">기록을 불러오는 중…</p>
+        <div class="view-toggle" role="group" aria-label="보기 방식">
+          <button class="fbtn" type="button" id="view-cards" aria-pressed="true">타임라인</button>
+          <button class="fbtn" type="button" id="view-table" aria-pressed="false">표로 보기</button>
+        </div>
+      </div>
+
+      <div id="tl-root"></div>
+
+      <div class="tbl-wrap" id="table-root" hidden>
+        <table class="tbl">
+          <caption>과거 10년 전체 기록 · 필터 적용 결과</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:8%">연도</th>
+              <th scope="col" style="width:20%">사업군 · 사업·체계</th>
+              <th scope="col" style="width:17%">유형</th>
+              <th scope="col">기록</th>
+              <th scope="col" style="width:16%">근거</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <tr><td colspan="5" class="dim">기록을 표시하려면 JavaScript가 필요함. 전체 출처 목록은 <a href="archive.html">출처·자료실</a>에서 확인할 수 있음.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note rule mt14">
+        <span class="note-k">읽는 규칙</span>
+        기록 연도는 사건·적용연도이고 예산은 회계연도임. 문헌 발행연도와 다를 수 있음.
+        예: H001의 2016년은 적용 맥락이며 문헌 발행일은 2014-07-30이고, H030은 2022년 12월 24일 국회 의결이며 금액은 2023 회계연도에 연결됨.
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer>
   <div class="wrap">
-    <div class="foot">
-      <div>
-        <div class="f-brand">
-          <span class="mark" aria-hidden="true"></span>
-          <div><b>우주기반 감시정찰</b><span>SPACE ISR BRIEFING · 2016–2036</span></div>
-        </div>
-        <div class="f-meta" style="margin-top:14px">공개 문헌과 공개 원문을 인용한 연구 브리핑. 기관의 공식 입장이 아닌 팀의 정리·제언을 포함한다.</div>
-      </div>
-      <nav class="f-nav" aria-label="바닥 메뉴">
-        <a href="index.html">개요</a>
-        <a href="history.html">과거 10년</a>
-        <a href="future.html">미래 ISR</a>
-        <a href="methodology.html">방법론·AI</a>
-        <a href="archive.html">출처·자료실</a>
-      </nav>
+    <div class="fbrand">
+      <span style="width:20px;height:20px;border-radius:5px;background:linear-gradient(145deg,#1E3A8A,#2563EB);display:inline-block"></span>
+      우주기반 감시정찰 브리핑 · 2016–2036
     </div>
-    <p class="f-disclaimer">원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 공개 출처 91건. 계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않는다.</p>
+    <p>공개 문헌과 공개 원문만 인용한 연구 브리핑임. 기관의 공식 입장이 아니며, 팀의 정리·제언을 포함함.</p>
+    <nav class="fnav" aria-label="바닥 메뉴">
+      <a href="index.html">개요</a>
+      <a href="history.html">과거 10년</a>
+      <a href="future.html">미래 10년</a>
+      <a href="methodology.html">방법론·AI</a>
+      <a href="archive.html">출처·자료실</a>
+    </nav>
+    <p>원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 공개 출처 91건(내부·비공개 0건).
+    계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않음.</p>
   </div>
 </footer>
 
