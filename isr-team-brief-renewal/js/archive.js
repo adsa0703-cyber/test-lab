@@ -1,4 +1,4 @@
-/* 출처·자료실 — 검색, 필터, 상세 패널, 확인 범위 */
+/* 출처·자료실 — 검색, 필터(분류·기관·연도·사업), 상세 패널, 확인 범위 */
 (function () {
   'use strict';
   var S = window.ISR_SOURCES || [];
@@ -6,9 +6,19 @@
   var esc = window.ISR.esc;
   if (!S.length) return;
 
-  var state = { q: '', inst: '', year: '', proj: '', access: '' };
+  var state = { q: '', inst: '', year: '', proj: '', kind: '' };
   var grid = document.getElementById('list');
   var countEl = document.getElementById('count');
+
+  /* ---------- 지표 ---------- */
+  var statTotal = document.getElementById('stat-total');
+  var statKind = document.getElementById('stat-kind');
+  var statInst = document.getElementById('stat-inst');
+  var statReview = document.getElementById('stat-review');
+  if (statTotal) statTotal.textContent = S.length;
+  if (statKind) statKind.textContent = new Set(S.map(function (s) { return s.kind; })).size;
+  if (statInst) statInst.textContent = new Set(S.map(function (s) { return s.institution; })).size;
+  if (statReview) statReview.textContent = R.length;
 
   /* ---------- 필터 옵션 ---------- */
   function fillSelect(sel, values, label) {
@@ -27,18 +37,22 @@
   var projs = Array.from(new Set([].concat.apply([], S.map(function (s) { return s.projects || []; })))).sort(function (a, b) {
     return a.localeCompare(b, 'ko');
   });
+  var kinds = Array.from(new Set(S.map(function (s) { return s.kind; }))).sort(function (a, b) {
+    return a.localeCompare(b, 'ko');
+  });
   fillSelect(document.getElementById('f-inst'), insts);
   fillSelect(document.getElementById('f-year'), yrs, '년');
   fillSelect(document.getElementById('f-proj'), projs);
+  fillSelect(document.getElementById('f-kind'), kinds);
 
   /* ---------- 목록 ---------- */
   function match(s) {
     if (state.inst && s.institution !== state.inst) return false;
+    if (state.kind && s.kind !== state.kind) return false;
     if (state.year && (s.date || '').indexOf(state.year) < 0) return false;
     if (state.proj && (s.projects || []).indexOf(state.proj) < 0) return false;
-    if (state.access && s.access !== state.access) return false;
     if (state.q) {
-      var hay = [s.id, s.title, s.institution, s.kind, s.date, s.summary, s.locator, (s.projects || []).join(' ')]
+      var hay = [s.id, s.title, s.institution, s.kind, s.kind_raw || '', s.date, s.summary, s.locator, (s.projects || []).join(' ')]
         .join(' ').toLowerCase();
       if (hay.indexOf(state.q.toLowerCase()) < 0) return false;
     }
@@ -49,23 +63,22 @@
     var rows = S.filter(match);
     if (countEl) {
       countEl.innerHTML = '<b>' + rows.length + '</b>건 표시 중 · 전체 ' + S.length + '건' +
-        (state.access === 'internal' ? ' · 내부 근거' : state.access === 'public' ? ' · 공개 문헌' : '');
+        (state.kind ? ' · 분류: ' + esc(state.kind) : '') +
+        (state.proj ? ' · ' + esc(state.proj) : '');
     }
     if (!rows.length) {
       grid.innerHTML = '<p class="tl-empty">조건에 맞는 자료가 없다. 필터를 초기화하거나 키워드를 바꿔 보라.</p>';
       return;
     }
     grid.innerHTML = rows.map(function (s) {
-      var internal = s.access === 'internal';
-      return '<article class="src-card' + (internal ? ' internal' : '') + '" tabindex="0" role="button" data-id="' + esc(s.id) + '" aria-label="' + esc(s.id + ' ' + s.title + ' 상세 열기') + '">' +
+      return '<article class="src-card" tabindex="0" role="button" data-id="' + esc(s.id) + '" aria-label="' + esc(s.id + ' ' + s.title + ' 상세 열기') + '">' +
         '<div class="sc-top"><span class="sc-id">' + esc(s.id) + '</span>' +
-        '<span class="badge ' + (internal ? 'amber' : 'plain') + '">' + esc(s.kind) + '</span></div>' +
+        '<span class="badge plain">' + esc(s.kind) + '</span></div>' +
         '<h4>' + esc(s.title) + '</h4>' +
         '<div class="sc-inst">' + esc(s.institution) + '</div>' +
         '<p class="sc-sum">' + esc(s.summary) + '</p>' +
         '<div class="sc-foot"><span class="sc-date">' + esc(s.date) + '</span>' +
-        '<span class="badge ' + (internal ? 'amber' : 'cyan') + '" style="font-size:9.5px">' +
-        (internal ? '내부 근거' : '공개') + '</span></div>' +
+        '<span class="badge cyan" style="font-size:9.5px">원문 링크</span></div>' +
         '</article>';
     }).join('');
 
@@ -102,12 +115,11 @@
     var s = S.filter(function (x) { return x.id === id; })[0];
     if (!s || !modal) return;
     lastFocus = document.activeElement;
-    var internal = s.access === 'internal';
     mbody.innerHTML =
       '<div class="sc-top" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' +
-      '<span class="badge ' + (internal ? 'amber' : 'cyan') + '">' + esc(s.id) + '</span>' +
+      '<span class="badge cyan">' + esc(s.id) + '</span>' +
       '<span class="badge plain">' + esc(s.kind) + '</span>' +
-      '<span class="badge ' + (internal ? 'amber' : 'emerald') + '">' + (internal ? '내부 근거' : '공개 문헌') + '</span>' +
+      '<span class="badge emerald">공개 자료</span>' +
       '</div>' +
       '<h3 id="m-title">' + esc(s.title) + '</h3>' +
       '<p class="m-inst">' + esc(s.institution) + ' · ' + esc(s.date) + '</p>' +
@@ -116,6 +128,7 @@
       block('인용 위치', s.locator) +
       block('판단 한계', s.limits) +
       block('확인 상태', s.status) +
+      (s.kind_raw && s.kind_raw !== s.kind ? block('자료 형식', s.kind_raw) : '') +
       (s.uses ? block('본문 사용', usesLabel(s.uses)) : '') +
       (s.projects && s.projects.length ? '<div class="m-block"><div class="m-k">사업·분야</div><p>' + s.projects.map(function (p) { return '<span class="badge plain" style="margin-right:5px">' + esc(p) + '</span>'; }).join('') + '</p></div>' : '') +
       '</div>' +
@@ -168,32 +181,20 @@
     clearTimeout(qt);
     qt = setTimeout(function () { state.q = q.value.trim(); draw(); }, 120);
   });
-  ['f-inst', 'f-year', 'f-proj'].forEach(function (id) {
+  ['f-inst', 'f-year', 'f-proj', 'f-kind'].forEach(function (id) {
     var el = document.getElementById(id);
     if (!el) return;
     el.addEventListener('change', function () {
-      state[id === 'f-inst' ? 'inst' : id === 'f-year' ? 'year' : 'proj'] = el.value;
-      draw();
-    });
-  });
-  document.querySelectorAll('.fbtn[data-access]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      state.access = b.getAttribute('data-access');
-      document.querySelectorAll('.fbtn[data-access]').forEach(function (x) {
-        x.setAttribute('aria-pressed', String(x === b));
-      });
+      state[id === 'f-inst' ? 'inst' : id === 'f-year' ? 'year' : id === 'f-proj' ? 'proj' : 'kind'] = el.value;
       draw();
     });
   });
   var reset = document.getElementById('reset');
   if (reset) reset.addEventListener('click', function () {
-    state = { q: '', inst: '', year: '', proj: '', access: '' };
+    state = { q: '', inst: '', year: '', proj: '', kind: '' };
     if (q) q.value = '';
-    ['f-inst', 'f-year', 'f-proj'].forEach(function (id) {
+    ['f-inst', 'f-year', 'f-proj', 'f-kind'].forEach(function (id) {
       var el = document.getElementById(id); if (el) el.value = '';
-    });
-    document.querySelectorAll('.fbtn[data-access]').forEach(function (x) {
-      x.setAttribute('aria-pressed', String(x.getAttribute('data-access') === ''));
     });
     draw();
   });
@@ -210,7 +211,7 @@
         return (r.key + ' ' + r.title + ' ' + r.level + ' ' + r.detail).toLowerCase().indexOf(qv.toLowerCase()) >= 0;
       });
       root.innerHTML = '<div class="tbl-wrap"><table class="tbl" style="min-width:820px">' +
-        '<caption>기존 v3의 문헌별 원문 확인 범위 · ' + rows.length + '건</caption>' +
+        '<caption>문헌별 원문 확인 범위 · ' + rows.length + '건</caption>' +
         '<thead><tr><th scope="col" style="width:22%">검토 ID·문헌</th><th scope="col" style="width:28%">확인 수준·원인</th><th scope="col">해당 대목과 판단 한계</th></tr></thead><tbody>' +
         rows.map(function (r) {
           var lines = String(r.detail).split('\n');
@@ -220,7 +221,7 @@
               return i === 0 ? '<span style="color:var(--ink-soft)">' + esc(l) + '</span>' : '<br>' + esc(l);
             }).join('') + '</td></tr>';
         }).join('') + '</tbody></table>' +
-        '<p class="tbl-note">직접 본문·직접 원표는 해당 대목을 확인한 기록, ‘v2 기록 내용 확인’은 보관 기록을 읽은 상태, ‘열람 실패·시간 초과’는 원문 접근이 제한된 원인이다.</p></div>';
+        '<p class="tbl-note">직접 본문·직접 원표는 해당 대목을 확인한 기록, ‘기존 대조기록 확인’은 이전 판본의 대조 결과를 읽은 상태, ‘열람 실패·시간 초과·403’은 원문 접근이 제한된 원인이다.</p></div>';
     }
     render('');
     var qv = document.getElementById('qv'), t;
