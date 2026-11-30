@@ -19,9 +19,15 @@
         toggle.focus();
       }
     });
+    document.querySelectorAll('.nav a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        header.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
   }
 
-  /* ---------- 별 필드 ---------- */
+  /* ---------- 별 필드 (아주 옅게) ---------- */
   var canvas = document.getElementById('starfield');
   if (canvas && !reduceMotion) {
     var ctx = canvas.getContext('2d');
@@ -40,17 +46,16 @@
     }
 
     function build() {
-      var count = Math.min(230, Math.round((w * h) / 9000));
+      var count = Math.min(90, Math.round((w * h) / 26000));
       stars = [];
       for (var i = 0; i < count; i++) {
         stars.push({
           x: Math.random() * w,
           y: Math.random() * h,
-          r: Math.random() * 1.25 + 0.25,
-          a: Math.random() * 0.55 + 0.18,
-          d: Math.random() * 0.6 + 0.15,
-          p: Math.random() * Math.PI * 2,
-          hue: Math.random()
+          r: Math.random() * 1.0 + 0.2,
+          a: Math.random() * 0.3 + 0.08,
+          d: Math.random() * 0.5 + 0.1,
+          p: Math.random() * Math.PI * 2
         });
       }
     }
@@ -61,14 +66,10 @@
       ctx.clearRect(0, 0, w, h);
       for (var i = 0; i < stars.length; i++) {
         var s = stars[i];
-        var tw = 0.72 + 0.28 * Math.sin(t * s.d + s.p);
-        var px = s.x + pointer.x * s.d * 12;
-        var py = s.y + pointer.y * s.d * 12;
+        var tw = 0.7 + 0.3 * Math.sin(t * s.d + s.p);
         ctx.beginPath();
-        ctx.arc(px, py, s.r, 0, Math.PI * 2);
-        ctx.fillStyle = s.hue > 0.82
-          ? 'rgba(255,214,160,' + (s.a * tw) + ')'
-          : (s.hue > 0.62 ? 'rgba(168,236,255,' + (s.a * tw) + ')' : 'rgba(226,238,255,' + (s.a * tw) + ')');
+        ctx.arc(s.x + pointer.x * s.d * 10, s.y + pointer.y * s.d * 10, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(214,230,250,' + (s.a * tw) + ')';
         ctx.fill();
       }
       requestAnimationFrame(draw);
@@ -84,12 +85,93 @@
     requestAnimationFrame(draw);
   }
 
+  /* ---------- 탭 ---------- */
+  function initTabs() {
+    var bars = document.querySelectorAll('[data-tabs]');
+    Array.prototype.forEach.call(bars, function (bar) {
+      var tabs = Array.prototype.slice.call(bar.querySelectorAll('.tab'));
+      if (!tabs.length) return;
+
+      function show(name, focus) {
+        var found = false;
+        tabs.forEach(function (t) {
+          var on = t.getAttribute('data-tab') === name;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          if (on) found = true;
+          if (on && focus) t.focus();
+        });
+        if (!found) return false;
+        tabs.forEach(function (t) {
+          var panel = document.getElementById(t.getAttribute('data-tab'));
+          if (panel) panel.hidden = t.getAttribute('data-tab') !== name;
+        });
+        return true;
+      }
+
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () {
+          show(t.getAttribute('data-tab'), false);
+          try {
+            history.replaceState(null, '', '#' + t.getAttribute('data-tab'));
+          } catch (e) { }
+        });
+        t.addEventListener('keydown', function (e) {
+          var next = null;
+          if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+          if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+          if (e.key === 'Home') next = tabs[0];
+          if (e.key === 'End') next = tabs[tabs.length - 1];
+          if (next) {
+            e.preventDefault();
+            show(next.getAttribute('data-tab'), true);
+          }
+        });
+      });
+
+      var hash = (location.hash || '').replace('#', '');
+      var start = tabs[0].getAttribute('data-tab');
+      tabs.forEach(function (t) { if (t.getAttribute('data-tab') === hash) start = hash; });
+      show(start, false);
+    });
+  }
+  initTabs();
+
+  /* 다른 페이지에서 #탭아이디 로 들어온 경우 */
+  window.addEventListener('hashchange', function () {
+    var hash = (location.hash || '').replace('#', '');
+    if (!hash) return;
+    var panel = document.getElementById(hash);
+    if (!panel) return;
+    var bar = panel.closest ? panel.closest('[data-tabs]') : null;
+    if (!bar) return;
+    var tab = bar.querySelector('.tab[data-tab="' + hash + '"]');
+    if (tab && !tab.closest('.tabpanel')) tab.click();
+  });
+
+  /* ---------- 접기 열면 지연 렌더(차트 폭) 보정 ---------- */
+  document.querySelectorAll('details').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      window.dispatchEvent(new Event('resize'));
+      var fills = d.querySelectorAll('.hbar-fill');
+      Array.prototype.forEach.call(fills, function (f) {
+        if (f.getAttribute('data-w')) f.style.width = f.getAttribute('data-w') + '%';
+      });
+    });
+  });
+
   /* ---------- 스크롤 등장 ---------- */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
   if (revealEls.length) {
     if (reduceMotion) {
       revealEls.forEach(function (el) { el.classList.add('in'); });
     } else {
+      revealEls.forEach(function (el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(10px)';
+        el.style.transition = 'opacity .5s ease, transform .5s ease';
+      });
       var pending = revealEls.slice();
       var ticking = false;
       var check = function () {
@@ -97,7 +179,9 @@
         var vh = window.innerHeight || 800;
         pending = pending.filter(function (el) {
           var r = el.getBoundingClientRect();
-          if (r.top < vh * 0.92 && r.bottom > -60) {
+          if (r.top < vh * 0.94 && r.bottom > -40) {
+            el.style.opacity = '';
+            el.style.transform = '';
             el.classList.add('in');
             return false;
           }
@@ -109,55 +193,10 @@
       };
       window.addEventListener('scroll', schedule, { passive: true });
       window.addEventListener('resize', schedule);
-      window.addEventListener('hashchange', function () {
-        setTimeout(check, 80); setTimeout(check, 450);
-      });
       check();
-      setTimeout(check, 600);
-      setTimeout(check, 1500);
+      setTimeout(check, 500);
+      setTimeout(check, 1200);
     }
-  }
-
-  /* ---------- 하위 내비 현재 위치 ---------- */
-  var subLinks = Array.prototype.slice.call(document.querySelectorAll('.subnav a[href^="#"]'));
-  if (subLinks.length && 'IntersectionObserver' in window) {
-    var targets = subLinks.map(function (a) {
-      return document.getElementById(a.getAttribute('href').slice(1));
-    }).filter(Boolean);
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        subLinks.forEach(function (a) {
-          a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id);
-        });
-      });
-    }, { rootMargin: '-30% 0px -55% 0px' });
-    targets.forEach(function (t) { spy.observe(t); });
-  }
-
-  /* ---------- 숫자 카운트업 ---------- */
-  var counters = document.querySelectorAll('[data-count]');
-  if (counters.length && !reduceMotion && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        var el = en.target;
-        var target = parseFloat(el.getAttribute('data-count'));
-        var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
-        var start = performance.now();
-        var dur = 900;
-        function step(now) {
-          var p = Math.min(1, (now - start) / dur);
-          var e = 1 - Math.pow(1 - p, 3);
-          var v = target * e;
-          el.textContent = v.toLocaleString('ko-KR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-          if (p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-        cio.unobserve(el);
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function (c) { cio.observe(c); });
   }
 
   /* ---------- 공용 도우미 ---------- */

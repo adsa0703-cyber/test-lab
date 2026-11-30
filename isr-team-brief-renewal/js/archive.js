@@ -71,18 +71,15 @@
       return;
     }
     grid.innerHTML = rows.map(function (s) {
-      return '<article class="src-card" tabindex="0" role="button" data-id="' + esc(s.id) + '" aria-label="' + esc(s.id + ' ' + s.title + ' 상세 열기') + '">' +
-        '<div class="sc-top"><span class="sc-id">' + esc(s.id) + '</span>' +
-        '<span class="badge plain">' + esc(s.kind) + '</span></div>' +
-        '<h4>' + esc(s.title) + '</h4>' +
-        '<div class="sc-inst">' + esc(s.institution) + '</div>' +
-        '<p class="sc-sum">' + esc(s.summary) + '</p>' +
-        '<div class="sc-foot"><span class="sc-date">' + esc(s.date) + '</span>' +
-        '<span class="badge cyan" style="font-size:9.5px">원문 링크</span></div>' +
+      return '<article class="src-row" tabindex="0" role="button" data-id="' + esc(s.id) + '" aria-label="' + esc(s.id + ' ' + s.title + ' 상세 열기') + '">' +
+        '<span class="id">' + esc(s.id) + '</span>' +
+        '<span class="t">' + esc(s.title) + '<small>' + esc(s.summary) + '</small></span>' +
+        '<span class="inst">' + esc(s.institution) + ' · ' + esc(s.kind) + '</span>' +
+        '<span class="date">' + esc(s.date) + '</span>' +
         '</article>';
     }).join('');
 
-    grid.querySelectorAll('.src-card').forEach(function (c) {
+    grid.querySelectorAll('.src-row').forEach(function (c) {
       c.addEventListener('click', function () { open(c.getAttribute('data-id')); });
       c.addEventListener('keydown', function (e) {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c.getAttribute('data-id')); }
