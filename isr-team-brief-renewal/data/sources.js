@@ -1668,5 +1668,23 @@ window.ISR_SOURCES = [
   "access": "public",
   "limits": "협약 단계이며 계약·개발 성과가 아니다. 대학·연구소의 역할 범위는 이 발표 범위에서만 확인된다.",
   "uses": "3-5"
+ },
+ {
+  "id": "SRC-230",
+  "title": "HawkEye 360 Awarded NRO Commercial RF Capability Augmentation Contract",
+  "institution": "HawkEye 360 / NRO",
+  "date": "2026-08-18",
+  "kind": "기업 발표",
+  "kind_raw": "기업 계약 발표",
+  "projects": [
+   "해외·상용 ISR"
+  ],
+  "summary": "미 국가정찰국(NRO)이 2026년 8월 HawkEye 360과 상용 RF(전파·신호정보) 역량 증강 본계약(CRFCA)을 체결해 상용 RF 위성군 데이터를 작전 지원 단계로 전환함.",
+  "locator": "보도자료 1~3문단과 CRFCA 프로그램 설명 문단",
+  "url": "https://investors.he360.com/news-events/press-releases/detail/234/hawkeye-360-awarded-nro-commercial-rf-capability-augmentation-contract",
+  "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
+  "access": "public",
+  "limits": "기업 발표다. 계약 금액·기간·위성 수는 공개되지 않았고, 한국 사업과의 직접 연관은 확인되지 않는다. ELINT·COMINT 등 세부 수집 유형 구분도 이 발표에는 없다.",
+  "uses": "4-3"
  }
 ];
