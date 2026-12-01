@@ -965,6 +965,10 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   .callouts { grid-template-columns: 1fr; }
   .section { scroll-margin-top: 104px; }
 }
+@media (max-width: 480px) {
+  .anchorbar .wrap { gap: 4px; padding: 8px 12px; }
+  .anchorbar a { padding: 5px 9px; font-size: 12px; }
+}
 
 /* =====================================================================
    FUTURE — 2026-12-01 6영역 시각화 개편 부속 스타일
