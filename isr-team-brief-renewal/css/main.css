@@ -46,6 +46,10 @@
 
 * { box-sizing: border-box; }
 
+/* 이미지·도형이 컨테이너 폭을 넘지 않도록 */
+img, svg, video, canvas, iframe { max-width: 100%; }
+img { height: auto; }
+
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
@@ -56,6 +60,8 @@ body {
   font-size: 15.5px;
   line-height: 1.78;
   letter-spacing: -.005em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -159,6 +165,14 @@ h3:first-child, h4:first-child { margin-top: 0; }
 .g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* 그리드 자식이 내용 폭보다 작아질 수 있게 해 모바일 오른쪽 잘림을 막음 */
+.grid > *, .compare > *, .stats > *, .flow > *, .units > *, .linkcards > *,
+.steps > *, .micro > *, .roles > *, .sum2 > *, .contrast > *, .proc > *, .scen > *,
+.recs > *, .trendstrip > *, .firms > *, .pipe > *, .callouts > * { min-width: 0; }
+.card, .step-card, .micro-step, .role-card, .sum-box, .ccard, .proc-card, .scen-card,
+.trend, .firm, .rec, .callout, .compare > article { overflow-wrap: break-word; }
+.card-head, .card-title { min-width: 0; }
 
 .card {
   background: var(--surface); border: 1px solid var(--line);
@@ -600,14 +614,14 @@ footer .fnav { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 12p
 footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
 
 /* ------------------------------ responsive ---------------------------- */
-@media (max-width: 1040px) {
+@media (max-width: 1040px), (max-width: 1200px) and (pointer: coarse) {
   .linkcards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hbar-row { grid-template-columns: 210px 1fr 92px; }
   .src-row { grid-template-columns: 76px minmax(0, 1fr) 170px; }
   .src-row .date { grid-column: 3; text-align: right; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 900px), (max-width: 1200px) and (pointer: coarse) {
   body { font-size: 15px; }
   .nav {
     position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch;
@@ -640,7 +654,7 @@ footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
   .gantt-head, .gantt-row { grid-template-columns: 150px 1fr; }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 640px), (max-width: 760px) and (pointer: coarse) {
   .wrap { padding: 0 16px; }
   .g2, .g3, .g4 { grid-template-columns: 1fr; }
   .linkcards { grid-template-columns: 1fr; }
@@ -649,6 +663,14 @@ footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
   .flow { grid-template-columns: 1fr; }
   .verdict { flex-direction: column; gap: 6px; }
   .pagehead h1 { font-size: 25px; }
+  /* 필터 바: 검색·선택 상자가 화면 폭을 넘지 않게 */
+  .filters { padding: 14px 12px; }
+  .frow { min-width: 0; }
+  .frow > * { min-width: 0; max-width: 100%; }
+  .frow .lab { min-width: 0; }
+  .search-wrap { flex: 1 1 100%; }
+  .search-wrap input { width: 100%; }
+  .filters select, .filters input { max-width: 100%; }
   .hbar-row { grid-template-columns: 1fr 76px; }
   .modal { padding: 12px; }
   .modal .panel { padding: 22px 18px; max-height: 90vh; }
@@ -926,10 +948,10 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .ccard li .srclink { margin-left: 2px; }
 
 /* ---------------------------- history responsive ---------------------- */
-@media (max-width: 1040px) {
+@media (max-width: 1040px), (max-width: 1200px) and (pointer: coarse) {
   .callouts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 900px) {
+@media (max-width: 900px), (max-width: 1200px) and (pointer: coarse) {
   .anchorbar { top: 62px; }
   .anchorbar .wrap { padding: 8px 16px; }
   .steps, .micro, .roles, .contrast, .sum2 { grid-template-columns: 1fr; }
@@ -938,7 +960,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   .htl { height: 520px; }
   .takeaway { flex-direction: column; gap: 6px; }
 }
-@media (max-width: 640px) {
+@media (max-width: 640px), (max-width: 760px) and (pointer: coarse) {
   .callouts { grid-template-columns: 1fr; }
   .section { scroll-margin-top: 104px; }
 }
@@ -1092,18 +1114,18 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .tbl.compact th, .tbl.compact td { padding: 9px 11px; font-size: 12.5px; line-height: 1.6; }
 
 /* ------------------------------- responsive --------------------------- */
-@media (max-width: 1040px) {
+@media (max-width: 1040px), (max-width: 1200px) and (pointer: coarse) {
   .trendstrip { grid-template-columns: 1fr; }
   .firms { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 900px) {
+@media (max-width: 900px), (max-width: 1200px) and (pointer: coarse) {
   .proc, .recs, .scen { grid-template-columns: 1fr; }
   .pipe { grid-template-columns: 1fr; gap: 18px; }
   .pipe .stage::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -13px; transform: translateX(-50%); }
   .firms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .firm .f-claim { margin-top: 10px; }
 }
-@media (max-width: 640px) {
+@media (max-width: 640px), (max-width: 760px) and (pointer: coarse) {
   .firms { grid-template-columns: 1fr; }
   .proc-b .row { grid-template-columns: 34px 1fr; }
   .scen-b .r { grid-template-columns: 38px 1fr; }
