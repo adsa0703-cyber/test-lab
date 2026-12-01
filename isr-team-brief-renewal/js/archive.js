@@ -111,8 +111,8 @@
   function usesLabel(u) {
     return String(u).split(/[,·]/).map(function (x) {
       var t = x.trim();
-      if (/^3-/.test(t)) return '과거 10년 ' + t;
-      if (/^4-/.test(t)) return '미래 ISR ' + t;
+      if (/^3-/.test(t)) return 'ISR History ' + t;
+      if (/^4-/.test(t)) return 'Future ISR ' + t;
       if (/^5-/.test(t)) return '방법론·AI ' + t;
       if (/^6-/.test(t)) return '출처·자료실 ' + t;
       return t;
