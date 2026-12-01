@@ -1139,7 +1139,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 /* =====================================================================
    HISTORY v2 — 2026-12-01 장표형 섹션 구분 · 쉬운 말 도해
    목적: 01~06 각 영역을 서로 다른 PPT 장표처럼 보이게 구분하고,
-   10초 요약·계단 도해·용어 풀이·역할 연결도 등 쉬운 말 시각화를 더함.
+   10초 요약·계단 도해·역할 연결도 등 시각화를 더함.
    데이터(수치·날짜·출처 ID·확인 불가 경계)는 손대지 않음.
    ===================================================================== */
 
@@ -1234,23 +1234,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .stair-card p { margin: 0 0 9px; font-size: 12.8px; line-height: 1.68; color: var(--ink-2); }
 .stair-card p:last-of-type { margin-bottom: 6px; }
 .stair-card .srclist { margin-top: 0; }
-.plain {
-  margin: 8px 0 9px; padding: 8px 10px; border: 1px dashed var(--sx-line); border-radius: 8px;
-  background: #FBFAFF; font-size: 11.8px; line-height: 1.6; color: var(--ink-3);
-}
-.plain span { display: inline-block; margin-right: 5px; font-weight: 800; color: var(--sx); }
-
-/* 용어 풀이 */
-.glossary {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 16px 0 0;
-}
-.glossary > div {
-  background: #FFFFFF; border: 1px solid var(--line); border-left: 3px solid var(--sx-line);
-  border-radius: 8px; padding: 10px 12px; min-width: 0;
-}
-.glossary dt { font-size: 11.5px; font-weight: 800; color: var(--sx); margin-bottom: 3px; letter-spacing: -.01em; }
-.glossary dd { margin: 0; font-size: 11.8px; line-height: 1.55; color: var(--ink-2); }
-
 /* -------------------------- 02 획득 · 쉬운 말 ------------------------- */
 .flow .step .st { margin: 3px 0 2px; }
 .flow .sp {
@@ -1259,11 +1242,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 }
 .flow .sp::before { content: "= "; color: var(--ink-4); font-weight: 700; }
 .flow .step.empty .sp { color: var(--ink-3); }
-
-.terms { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
-.term { background: #FFFFFF; border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; min-width: 0; }
-.term b { display: block; font-size: 11.5px; font-weight: 800; color: var(--sx); margin-bottom: 2px; letter-spacing: -.01em; }
-.term span { display: block; font-size: 11.3px; line-height: 1.5; color: var(--ink-2); }
 
 /* --------------------------- 03 예산 · 도해 --------------------------- */
 .plan-actual { display: grid; grid-template-columns: 1fr auto 1fr; align-items: stretch; gap: 10px; margin-top: 16px; }
@@ -1363,8 +1341,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 
 /* ------------------------------ 반응형 ------------------------------- */
 @media (max-width: 1040px) {
-  .terms { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .glossary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flowd { grid-template-columns: 1fr 62px 1fr 62px 1fr; }
 }
 @media (max-width: 900px) {
@@ -1377,7 +1353,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   .stair.lv1 { margin-left: 0; }
   .stair.lv2 { margin-left: 10px; }
   .stair.lv3 { margin-left: 20px; }
-  .terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flowd { grid-template-columns: 1fr; gap: 0; }
   .fd-link { padding: 7px 0; }
   .fd-link i { transform: rotate(90deg); }
@@ -1387,8 +1362,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   .pa-eq { padding: 2px 0; }
 }
 @media (max-width: 640px) {
-  .terms { grid-template-columns: 1fr; }
-  .glossary { grid-template-columns: 1fr; }
   .tldr p { font-size: 13.6px; }
   .slide-tag em { display: none; }
   .ccard .cc-cnt { margin-left: 0; }
@@ -1413,7 +1386,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 /* =====================================================================
    SLIDE v2 — 개요·미래 10년·방법론·자료실 공통 장표 틀 (2026-12-01)
    과거 10년에 적용한 장표형 구분(교차 배경 · 상단 액센트 바 · 번호 배지 ·
-   큰 번호 워터마크 · 10초 핵심 요약 · 말뜻 풀이)을 같은 규칙으로 확장.
+   큰 번호 워터마크 · 10초 핵심 요약)을 같은 규칙으로 확장.
    데이터(수치·날짜·출처 ID·확인 불가 경계)는 손대지 않음.
    ===================================================================== */
 
@@ -1425,12 +1398,6 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .sx-teal   { --sx: #047857; --sx-soft: #ECFDF5; --sx-line: #A7F3D0; --sx-deep: #064E3B; }
 .sx-navy   { --sx: #1E3A8A; --sx-soft: #EEF2FF; --sx-line: #C7D2FE; --sx-deep: #172554; }
 
-/* ---------------------- 말뜻 칩 묶음(2·3개) -------------------------- */
-.glossary.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.glossary.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.glossary.tight { gap: 8px; margin-top: 12px; }
-.glossary > div > dd b { color: var(--sx-deep); font-weight: 700; }
-
 /* ------------------- 흐름 도해 3단계 + 단계별 쉬운 말 ------------------ */
 .flow.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pipe .stage .s-plain {
@@ -1440,16 +1407,10 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .pipe .stage .s-plain::before { content: "= "; color: var(--ink-4); font-weight: 700; }
 .pipe .stage.bottleneck .s-plain { color: #92400E; }
 
-/* -------------------- 제언 카드 · 획득 방식 카드 안 말뜻 ----------------- */
-.rec .plain, .proc-b .plain { margin: 9px 0 0; }
-.proc-b .plain { border-radius: 7px; background: var(--sx-soft); border-style: solid; border-color: var(--sx-line); }
-
 /* ------------------------------- 장표 여백 ---------------------------- */
 .slide .takeaway { margin-top: 14px; }
 .slide .sec-desc { max-width: 880px; }
-.slide .glossary + .tbl-wrap, .slide .plain + .tbl-wrap { margin-top: 14px; }
 
 @media (max-width: 900px) {
-  .glossary.two, .glossary.three { grid-template-columns: 1fr; }
   .flow.three { grid-template-columns: 1fr; }
 }
