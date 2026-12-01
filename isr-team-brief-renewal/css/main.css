@@ -1409,3 +1409,47 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   .m-only { display: inline; }
   .chart-note { flex-wrap: wrap; }
 }
+
+/* =====================================================================
+   SLIDE v2 — 개요·미래 10년·방법론·자료실 공통 장표 틀 (2026-12-01)
+   과거 10년에 적용한 장표형 구분(교차 배경 · 상단 액센트 바 · 번호 배지 ·
+   큰 번호 워터마크 · 10초 핵심 요약 · 말뜻 풀이)을 같은 규칙으로 확장.
+   데이터(수치·날짜·출처 ID·확인 불가 경계)는 손대지 않음.
+   ===================================================================== */
+
+/* --------------------------- 장표 강조색 ---------------------------- */
+.sx-cobalt { --sx: #2563EB; --sx-soft: #EFF6FF; --sx-line: #DBEAFE; --sx-deep: #1E3A8A; }
+.sx-violet { --sx: #6D28D9; --sx-soft: #F5F3FF; --sx-line: #DDD6FE; --sx-deep: #4C1D95; }
+.sx-amber  { --sx: #B45309; --sx-soft: #FFFBEB; --sx-line: #FDE68A; --sx-deep: #7C2D12; }
+.sx-rose   { --sx: #BE123C; --sx-soft: #FFF1F2; --sx-line: #FECDD3; --sx-deep: #881337; }
+.sx-teal   { --sx: #047857; --sx-soft: #ECFDF5; --sx-line: #A7F3D0; --sx-deep: #064E3B; }
+.sx-navy   { --sx: #1E3A8A; --sx-soft: #EEF2FF; --sx-line: #C7D2FE; --sx-deep: #172554; }
+
+/* ---------------------- 말뜻 칩 묶음(2·3개) -------------------------- */
+.glossary.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.glossary.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.glossary.tight { gap: 8px; margin-top: 12px; }
+.glossary > div > dd b { color: var(--sx-deep); font-weight: 700; }
+
+/* ------------------- 흐름 도해 3단계 + 단계별 쉬운 말 ------------------ */
+.flow.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pipe .stage .s-plain {
+  margin: 7px 0 0; font-size: 10.9px; font-weight: 700; line-height: 1.45;
+  color: var(--sx); letter-spacing: -.01em;
+}
+.pipe .stage .s-plain::before { content: "= "; color: var(--ink-4); font-weight: 700; }
+.pipe .stage.bottleneck .s-plain { color: #92400E; }
+
+/* -------------------- 제언 카드 · 획득 방식 카드 안 말뜻 ----------------- */
+.rec .plain, .proc-b .plain { margin: 9px 0 0; }
+.proc-b .plain { border-radius: 7px; background: var(--sx-soft); border-style: solid; border-color: var(--sx-line); }
+
+/* ------------------------------- 장표 여백 ---------------------------- */
+.slide .takeaway { margin-top: 14px; }
+.slide .sec-desc { max-width: 880px; }
+.slide .glossary + .tbl-wrap, .slide .plain + .tbl-wrap { margin-top: 14px; }
+
+@media (max-width: 900px) {
+  .glossary.two, .glossary.three { grid-template-columns: 1fr; }
+  .flow.three { grid-template-columns: 1fr; }
+}

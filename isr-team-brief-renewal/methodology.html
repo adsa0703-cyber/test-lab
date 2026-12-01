@@ -6,7 +6,7 @@
 <title>AI 활용·검증 방법론 · 우주기반 감시정찰 — 역할 분담과 교차 검증</title>
 <meta name="description" content="AI 활용 4단계 워크플로우, 산출물에서 찾아 고친 오류 7건, 6단계 교차 검증 루틴, 인간-AI 역할 분담.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261201l">
+<link rel="stylesheet" href="css/main.css?v=20261201n">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -57,11 +57,16 @@
   </nav>
 
   <!-- 01 작업 흐름 -->
-  <section class="section" id="workflow">
+  <section class="section slide s-a sx-cobalt" id="workflow">
+    <span class="slide-wm" aria-hidden="true">01</span>
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num">01 — WORKFLOW</span>
+      <div class="slide-head">
+        <div class="slide-tag"><b>01</b><span>작업 흐름</span><em>WORKFLOW</em></div>
         <h2>AI 활용 4단계 워크플로우: 자료 수집부터 최종 검수까지</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>AI가 <b>모으고·정리하고·그리는</b> 일을 하고, <b>무엇을 쓸지 정하는 판단</b>은 사람이 함.</p>
+        </div>
       </div>
       <p class="sec-desc">검색·원문 열람·코드 작성·화면 확인 도구를 한 흐름으로 묶고, 단계마다 사람의 판단을 끼워 넣음.</p>
 
@@ -69,21 +74,25 @@
         <div class="step">
           <div class="sn">01 · 자료</div>
           <div class="st">수집·선별</div>
+          <div class="sp">공개된 것만 골라 담기</div>
           <div class="sd">검색으로 후보를 모으고 기관·발표일·문서 종류를 확인해 공개 원문만 남김. 내부·비공개 자료는 제외</div>
         </div>
         <div class="step">
           <div class="sn">02 · 구조</div>
           <div class="st">요구사항 ↔ 화면</div>
+          <div class="sp">빠진 항목 먼저 찾기</div>
           <div class="sd">과제 안내서의 6개 분석 항목과 5개 페이지를 표로 대응시킴. 빠진 항목을 먼저 찾음</div>
         </div>
         <div class="step">
           <div class="sn">03 · 시각화</div>
           <div class="st">표·도해·타임라인</div>
+          <div class="sp">숫자를 그림으로 바꾸기</div>
           <div class="sd">문장을 지표·비교·단계 흐름으로 바꿈. 숫자는 집계 기준과 함께만 표시</div>
         </div>
         <div class="step">
           <div class="sn">04 · 검증</div>
           <div class="st">원문 대조·링크·화면</div>
+          <div class="sp">틀린 것 잡아내기</div>
           <div class="sd">검색 결과와 원문을 대조하고 URL 상태와 브라우저 렌더를 확인. 틀린 것은 기록과 함께 수정</div>
         </div>
       </div>
@@ -107,13 +116,37 @@
   </section>
 
   <!-- 02 오류 교정 -->
-  <section class="section" id="errors">
+  <section class="section slide s-b sx-amber" id="errors">
+    <span class="slide-wm" aria-hidden="true">02</span>
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num">02 — ERROR CORRECTION</span>
+      <div class="slide-head">
+        <div class="slide-tag"><b>02</b><span>오류 교정</span><em>ERROR CORRECTION</em></div>
         <h2>AI 산출물 오류 교정 7건: 수치·시점·출처 불일치 차단</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>7건 모두 <b>AI가 쓴 문장을 원문과 맞춰 보는 과정</b>에서 나왔고, 원인은 비슷한 <b>네 갈래</b>였음.</p>
+        </div>
       </div>
       <p class="sec-desc">7건 모두 산출물을 원문과 대조하는 과정에서 나옴. 항목을 눌러 수정 전·후를 확인.</p>
+
+      <dl class="glossary">
+        <div>
+          <dt>요약만 보고 씀</dt>
+          <dd>원문 대신 검색 요약이나 기억으로 쓴 문장이 원문과 달랐음</dd>
+        </div>
+        <div>
+          <dt>집계 기준 섞임</dt>
+          <dd>같은 해 예산이라도 ‘정부안’과 ‘국회 확정’은 다른 숫자임</dd>
+        </div>
+        <div>
+          <dt>원문 자체의 오기</dt>
+          <dd>인용한 사이트에 적힌 날짜가 틀려 있던 경우</dd>
+        </div>
+        <div>
+          <dt>링크 상태 미확인</dt>
+          <dd>열리지 않는 주소도 ‘확인 완료’로 적던 습관</dd>
+        </div>
+      </dl>
 
       <div class="grid mt20" style="gap:8px">
 
@@ -201,21 +234,26 @@
   </section>
 
   <!-- 03 검증 루틴 -->
-  <section class="section" id="verification">
+  <section class="section slide s-a sx-teal" id="verification">
+    <span class="slide-wm" aria-hidden="true">03</span>
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num">03 — VERIFICATION</span>
+      <div class="slide-head">
+        <div class="slide-tag"><b>03</b><span>검증 루틴</span><em>VERIFICATION</em></div>
         <h2>6단계 교차 검증 루틴: 원문 대조 기반 사실 확인</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>한 번 보고 끝내지 않고 <b>링크 → 원문 → 교차 → 기준 → 화면 → 기록</b> 6단계를 순서대로 통과시킴.</p>
+        </div>
       </div>
       <p class="sec-desc">한 번의 확인으로 끝내지 않음. 링크 → 원문 → 교차 → 태그 → 화면 → 기록 순서로 통과시킴.</p>
 
       <div class="flow mt20">
-        <div class="step"><div class="sn">STEP 01</div><div class="st">링크 상태</div><div class="sd">URL 응답 코드 확인 · 200/403/404 구분</div></div>
-        <div class="step"><div class="sn">STEP 02</div><div class="st">원문 대조</div><div class="sd">인용 문장이 실제 페이지·PDF에 있는지 확인</div></div>
-        <div class="step"><div class="sn">STEP 03</div><div class="st">교차 확인</div><div class="sd">수치·날짜는 2개 이상 출처로 비교</div></div>
-        <div class="step"><div class="sn">STEP 04</div><div class="st">집계 기준</div><div class="sd">모든 금액에 정부안·확정·집행·계획 태그</div></div>
-        <div class="step"><div class="sn">STEP 05</div><div class="st">화면 확인</div><div class="sd">브라우저로 5개 페이지 렌더·링크 동작 확인</div></div>
-        <div class="step"><div class="sn">STEP 06</div><div class="st">기록</div><div class="sd">확인 수준·한계를 자료실에 남김(46건)</div></div>
+        <div class="step"><div class="sn">STEP 01</div><div class="st">링크 상태</div><div class="sp">주소가 살아 있는지</div><div class="sd">URL 응답 코드 확인 · 200/403/404 구분</div></div>
+        <div class="step"><div class="sn">STEP 02</div><div class="st">원문 대조</div><div class="sp">그 문장이 그 문서에 있는지</div><div class="sd">인용 문장이 실제 페이지·PDF에 있는지 확인</div></div>
+        <div class="step"><div class="sn">STEP 03</div><div class="st">교차 확인</div><div class="sp">다른 자료와 숫자가 맞는지</div><div class="sd">수치·날짜는 2개 이상 출처로 비교</div></div>
+        <div class="step"><div class="sn">STEP 04</div><div class="st">집계 기준</div><div class="sp">금액에 기준을 붙였는지</div><div class="sd">모든 금액에 정부안·확정·집행·계획 태그</div></div>
+        <div class="step"><div class="sn">STEP 05</div><div class="st">화면 확인</div><div class="sp">화면에서 깨지지 않는지</div><div class="sd">브라우저로 5개 페이지 렌더·링크 동작 확인</div></div>
+        <div class="step"><div class="sn">STEP 06</div><div class="st">기록</div><div class="sp">확인한 범위를 남겼는지</div><div class="sd">확인 수준·한계를 자료실에 남김(46건)</div></div>
       </div>
 
       <div class="note rule mt20">
@@ -251,13 +289,41 @@
   </section>
 
   <!-- 04 역할 분담 -->
-  <section class="section" id="roles">
+  <section class="section slide s-b sx-violet" id="roles">
+    <span class="slide-wm" aria-hidden="true">04</span>
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num">04 — ROLES</span>
+      <div class="slide-head">
+        <div class="slide-tag"><b>04</b><span>역할 분담</span><em>ROLES</em></div>
         <h2>인간-AI 역할 분담: 생성·정리는 AI, 판단·책임은 사람</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>AI는 <b>초안·정리·검증 보조</b>, 사람은 <b>문제 설정·판단·최종 책임</b>. AI가 만든 문장도 채택 여부는 사람이 정함.</p>
+        </div>
       </div>
       <p class="sec-desc">팀은 문제 설정·자료 판단·발표 구성을 맡고, AI는 초안·구조화·검증 보조를 맡음.</p>
+
+      <div class="flowd mt20">
+        <div class="fd-node">
+          <span class="fd-ico">①</span>
+          <b>사람 · 팀</b>
+          <em>기획 · 판단</em>
+          <p>무엇을 분석할지, 어떤 자료를 쓸지, 어떤 문장을 채택할지 정함</p>
+        </div>
+        <div class="fd-link"><i>⇄</i><small>요구·질문</small></div>
+        <div class="fd-node">
+          <span class="fd-ico">②</span>
+          <b>AI 정리</b>
+          <em>수집 · 생성</em>
+          <p>검색·구조화, HTML/CSS/JS 작성, 표·도해, 원문 대조 보조</p>
+        </div>
+        <div class="fd-link"><i>⇄</i><small>초안·검증 결과</small></div>
+        <div class="fd-node">
+          <span class="fd-ico">③</span>
+          <b>사람 · 최종 검수</b>
+          <em>승인 · 책임</em>
+          <p>모든 수치·날짜·인용의 채택 여부와 ‘확인 불가’ 판정</p>
+        </div>
+      </div>
 
       <div class="tbl-wrap mt20">
         <table class="tbl">
