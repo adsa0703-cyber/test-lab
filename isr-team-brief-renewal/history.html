@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>과거 10년 · 우주기반 감시정찰 — 2016–2026 추진 이력</title>
-<meta name="description" content="2016–2026년 우주기반 감시정찰 10년 기록. 정책·획득·예산·사건·참여 주체·성과한계 6개 영역, 425사업 1~5호기 단계 추적, 연도별 예산 차트와 83건 기록 탐색.">
+<meta name="description" content="2016–2026년 우주기반 감시정찰 10년 기록. 정책·획득·예산·사건·참여 주체·성과한계 6개 영역, 425사업 1~5호기 단계 추적, 연도별 예산 차트.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/main.css?v=20261201j">
 </head>
@@ -60,7 +60,6 @@
       <a href="#events"><b>④</b> 타임라인</a>
       <a href="#actors"><b>⑤</b> 주체</a>
       <a href="#outcomes"><b>⑥</b> 성과·한계</a>
-      <a class="last" href="#records"><b>83</b> 전체 기록</a>
     </div>
   </nav>
 
@@ -560,86 +559,6 @@
     </div>
   </section>
 
-  <!-- 07 기록 -->
-  <section class="section" id="records">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-num">07 — RECORDS</span>
-        <h2>83건 전체 기록 탐색</h2>
-      </div>
-      <p class="sec-desc">사업군·영역·연도·키워드로 걸러 봄. 카드를 눌러 근거 위치와 판단 한계를 확인함.</p>
-
-      <details class="panel" id="records-panel">
-        <summary>전체 공개 기록 83건 탐색·필터링 펼치기 <small>사업군 · 분석 영역 · 연도 · 키워드</small></summary>
-        <div class="panel-body">
-          <div class="filters">
-            <div class="frow">
-              <span class="lab">사업군</span>
-              <button class="fbtn" type="button" data-group="all" aria-pressed="true">전체</button>
-              <button class="fbtn" type="button" data-group="G1" aria-pressed="false">군 정찰위성</button>
-              <button class="fbtn" type="button" data-group="G2" aria-pressed="false">초소형위성체계</button>
-              <button class="fbtn" type="button" data-group="G3" aria-pressed="false">SAR 연구·기업</button>
-              <button class="fbtn" type="button" data-group="G4" aria-pressed="false">상용영상·해외</button>
-              <button class="fbtn" type="button" data-group="ALL" aria-pressed="false">분야 공통</button>
-            </div>
-            <div class="frow">
-              <span class="lab">영역</span>
-              <button class="fbtn" type="button" data-area="0" aria-pressed="true">전체</button>
-              <button class="fbtn" type="button" data-area="1" aria-pressed="false">정책·계획</button>
-              <button class="fbtn" type="button" data-area="2" aria-pressed="false">사업·획득</button>
-              <button class="fbtn" type="button" data-area="3" aria-pressed="false">예산</button>
-              <button class="fbtn" type="button" data-area="4" aria-pressed="false">사건·변곡점</button>
-              <button class="fbtn" type="button" data-area="5" aria-pressed="false">참여 주체</button>
-              <button class="fbtn" type="button" data-area="6" aria-pressed="false">성과·한계</button>
-            </div>
-            <div class="frow">
-              <span class="lab">연도</span>
-              <select id="year-filter" aria-label="연도 선택">
-                <option value="0">전체 연도</option>
-              </select>
-              <div class="search-wrap">
-                <input id="kw" type="search" placeholder="키워드 검색 — 사업·유형·요약·출처 ID" aria-label="기록 키워드 검색">
-              </div>
-              <button class="fbtn ghost" type="button" id="reset-filters" aria-pressed="false">필터 초기화</button>
-            </div>
-          </div>
-
-          <div class="toolbar">
-            <p class="count" id="count">기록을 불러오는 중…</p>
-            <div class="view-toggle" role="group" aria-label="보기 방식">
-              <button class="fbtn" type="button" id="view-cards" aria-pressed="true">타임라인</button>
-              <button class="fbtn" type="button" id="view-table" aria-pressed="false">표로 보기</button>
-            </div>
-          </div>
-
-          <div id="tl-root"></div>
-
-          <div class="tbl-wrap" id="table-root" hidden>
-            <table class="tbl">
-              <caption>과거 10년 전체 기록 · 필터 적용 결과</caption>
-              <thead>
-                <tr>
-                  <th scope="col" style="width:8%">연도</th>
-                  <th scope="col" style="width:20%">사업군 · 사업·체계</th>
-                  <th scope="col" style="width:17%">유형</th>
-                  <th scope="col">기록</th>
-                  <th scope="col" style="width:16%">근거</th>
-                </tr>
-              </thead>
-              <tbody id="table-body">
-                <tr><td colspan="5" class="dim">기록을 표시하려면 JavaScript가 필요함. 전체 출처 목록은 <a href="archive.html">출처·자료실</a>에서 확인할 수 있음.</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p class="small mt14">
-            읽는 규칙 · 기록 연도는 사건·적용연도이고 예산은 회계연도임. 문헌 발행연도와 다를 수 있음(예: H001의 2016년은 적용 맥락이며 문헌 발행일은 2014-07-30).
-          </p>
-        </div>
-      </details>
-    </div>
-  </section>
-
 </main>
 
 <footer>
@@ -663,6 +582,6 @@
 
 <script src="data/history.js"></script>
 <script src="js/site.js"></script>
-<script src="js/history.js?v=20261201f"></script>
+<script src="js/history.js?v=20261201k"></script>
 </body>
 </html>
