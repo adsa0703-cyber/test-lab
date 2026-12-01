@@ -28,6 +28,32 @@
     });
   }
 
+  /* ---------- 화면 테마 전환 (라이트/다크) ---------- */
+  (function theme() {
+    var root = document.documentElement;
+    var btn = document.getElementById('theme-toggle');
+
+    function current() { return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+
+    function sync(mode) {
+      root.setAttribute('data-theme', mode);
+      if (!btn) return;
+      var dark = mode === 'dark';
+      btn.setAttribute('aria-pressed', String(dark));
+      btn.setAttribute('aria-label', dark ? '화면 테마 전환: 라이트 모드로 보기' : '화면 테마 전환: 다크 모드로 보기');
+      btn.setAttribute('title', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+    }
+
+    sync(current());
+    if (!btn) return;
+
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      sync(next);
+      try { localStorage.setItem('isr-theme', next); } catch (e) { /* 저장이 막힌 환경에서는 이번 화면만 전환 */ }
+    });
+  })();
+
   /* ---------- 공용 도우미 ---------- */
   window.ISR = window.ISR || {};
 

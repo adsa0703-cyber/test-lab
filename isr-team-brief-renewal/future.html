@@ -6,7 +6,10 @@
 <title>Future ISR · 우주기반 감시정찰 — 2026–2036 로드맵, 제도 전환, 유럽·민간 ISR</title>
 <meta name="description" content="2026–2036년 우주기반 감시정찰 전망. 군정찰위성-Ⅱ·SAR 군집·425 지상체 로드맵, 직접 소유·구독·혼합 조달 비교, 유럽 주요국(독일·프랑스·이탈리아)과 EU·NATO, 민간 ISR 5개 사업자, 4단계 처리 파이프라인 병목, 2036년 두 시나리오와 정책 제언 3건.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261202b">
+<link rel="stylesheet" href="css/main.css?v=20261202t">
+<script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
+(function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -23,14 +26,21 @@
       <span>우주기반 감시정찰</span>
       <em>2016–2036 브리핑</em>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
-    <nav class="nav" id="nav" aria-label="주요 페이지">
-      <a href="index.html">개요</a>
-      <a href="history.html">ISR History</a>
-      <a href="future.html" aria-current="page">Future ISR</a>
-      <a href="methodology.html">방법론·AI</a>
-      <a href="archive.html">출처·자료실</a>
-    </nav>
+    <div class="topbar-tools">
+      <nav class="nav" id="nav" aria-label="주요 페이지">
+        <a href="index.html">개요</a>
+        <a href="history.html">ISR History</a>
+        <a href="future.html" aria-current="page">Future ISR</a>
+        <a href="methodology.html">방법론·AI</a>
+        <a href="archive.html">출처·자료실</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="화면 테마 전환: 다크 모드로 보기" aria-pressed="false" title="화면 테마 전환 (라이트/다크)">
+        <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.7A8.6 8.6 0 1 1 9.3 3.6a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"/></svg>
+        <span class="tt-label"><span class="tt-to-dark">다크</span><span class="tt-to-light">라이트</span></span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+    </div>
   </div>
 </header>
 
@@ -623,8 +633,15 @@
       <div class="scen mt20">
         <article class="scen-card">
           <div class="scen-h">
-            <span class="sk">시나리오 A</span>
-            <h3>자체 정밀·군집 중심</h3>
+            <div class="scen-top">
+              <span class="card-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.6" r="5.9"/><path d="M6.5 10.4h11M6.5 14.8h11M12 6.7v11.8"/><ellipse cx="12" cy="12.6" rx="10.4" ry="3.9" transform="rotate(-18 12 12.6)"/><circle cx="12" cy="3.5" r="1.5"/><circle cx="3.1" cy="15.6" r="1.15"/><circle cx="20.9" cy="9.6" r="1.15"/></svg>
+              </span>
+              <div class="scen-ttl">
+                <span class="sk">시나리오 A</span>
+                <h3>자체 정밀·군집 중심</h3>
+              </div>
+            </div>
             <p class="st">425·군정찰Ⅱ 정밀 체계 + 초소형 SAR 군집을 자체 보유로 확장</p>
           </div>
           <div class="scen-b">
@@ -638,8 +655,15 @@
 
         <article class="scen-card b">
           <div class="scen-h">
-            <span class="sk">시나리오 B</span>
-            <h3>국가+상용 하이브리드</h3>
+            <div class="scen-top">
+              <span class="card-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="12" r="6.2"/><circle cx="15.8" cy="12" r="4.8" stroke-dasharray="2 2.4"/><circle cx="9.2" cy="12" r="1.6"/><circle cx="19.9" cy="9.1" r="1.2"/><circle cx="4.6" cy="16.9" r="1"/></svg>
+              </span>
+              <div class="scen-ttl">
+                <span class="sk">시나리오 B</span>
+                <h3>국가+상용 하이브리드</h3>
+              </div>
+            </div>
             <p class="st">자체 정밀 체계는 유지하고 상용 SAR·EO 접근권을 계약으로 결합한 가상 군집</p>
           </div>
           <div class="scen-b">
@@ -681,7 +705,10 @@
       <div class="recs mt20">
         <article class="rec">
           <span class="rec-n">01</span>
-          <div class="card-kicker">2027년 시행계획</div>
+          <span class="card-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="5.4" y="3.3" width="12.4" height="17.4" rx="1.7"/><path d="M8.4 8.1h6.4M8.4 11.8h6.4M8.4 15.5h3.4"/><circle cx="16.6" cy="17.6" r="3" fill="var(--sx-soft)"/><path d="m15.3 17.6 1 1.1 1.7-2"/></svg>
+            </span>
+            <div class="card-kicker">2027년 시행계획</div>
           <h4>단계별 증빙 기록</h4>
           <p><b>문제</b> 발사·시험·전력화·후속 상태를 함께 쓰면 확인한 단계와 시점이 흐려짐.</p>
           <p><b>조치</b> 성과 기록에 호기·단계·사건일·발표일·원문 위치·마지막 확인일을 분리해 기재.</p>
@@ -690,7 +717,10 @@
         </article>
         <article class="rec">
           <span class="rec-n">02</span>
-          <div class="card-kicker">2028~ 차기 기본계획</div>
+          <span class="card-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6v16.2M7.4 19.8h9.2M4.4 7.4h15.2"/><path d="M4.4 7.4 2 12.7h4.8z"/><path d="M19.6 7.4 17.2 12.7H22z"/><circle cx="12" cy="7.4" r="1.15"/></svg>
+            </span>
+            <div class="card-kicker">2028~ 차기 기본계획</div>
           <h4>자체·상용 공동평가</h4>
           <p><b>문제</b> 취득 방식과 재열람·공유 조건에 따라 비교할 수 있는 범위가 달라짐.</p>
           <p><b>조치</b> 동일 공개영상 과제에 자체·상용 자료를 함께 적용해 비교하는 항목을 기본계획에 포함.</p>
@@ -699,7 +729,10 @@
         </article>
         <article class="rec">
           <span class="rec-n">03</span>
-          <div class="card-kicker">2027–2028년</div>
+          <span class="card-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M9.7 2.9v5.6L4.5 18a1.7 1.7 0 0 0 1.5 2.6h12a1.7 1.7 0 0 0 1.5-2.6L14.3 8.5V2.9"/><path d="M8.5 2.9h7"/><path d="M7.2 14.3h9.6"/><path d="M12 15.6v3.4M10.3 17.3h3.4"/></svg>
+            </span>
+            <div class="card-kicker">2027–2028년</div>
           <h4>혼합 조달 시범</h4>
           <p><b>문제</b> 자체 군집만으로는 재방문 공백을, 상용만으로는 우선공급·지속성을 보장하기 어려움.</p>
           <p><b>조치</b> 상용 SAR·EO 구독·태스킹 시범 + 4개 계약 조항(우선공급 시간·재사용 권리·공급 중단 대체·데이터 국내 처리).</p>
@@ -780,6 +813,6 @@
   </div>
 </footer>
 
-<script src="js/site.js"></script>
+<script src="js/site.js?v=20261202t"></script>
 </body>
 </html>

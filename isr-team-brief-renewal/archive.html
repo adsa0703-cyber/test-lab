@@ -6,7 +6,10 @@
 <title>출처·자료실 · 우주기반 감시정찰 — 공개자료 92건</title>
 <meta name="description" content="우주기반 감시정찰 브리핑의 공개 출처 92건. 정부 문서·공고·기업 공시·국회 자료·해외 기관 원문을 분류·기관·연도·사업으로 검색·필터하고 상세를 확인.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261202b">
+<link rel="stylesheet" href="css/main.css?v=20261202t">
+<script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
+(function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -23,14 +26,21 @@
       <span>우주기반 감시정찰</span>
       <em>2016–2036 브리핑</em>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
-    <nav class="nav" id="nav" aria-label="주요 페이지">
-      <a href="index.html">개요</a>
-      <a href="history.html">ISR History</a>
-      <a href="future.html">Future ISR</a>
-      <a href="methodology.html">방법론·AI</a>
-      <a href="archive.html" aria-current="page">출처·자료실</a>
-    </nav>
+    <div class="topbar-tools">
+      <nav class="nav" id="nav" aria-label="주요 페이지">
+        <a href="index.html">개요</a>
+        <a href="history.html">ISR History</a>
+        <a href="future.html">Future ISR</a>
+        <a href="methodology.html">방법론·AI</a>
+        <a href="archive.html" aria-current="page">출처·자료실</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="화면 테마 전환: 다크 모드로 보기" aria-pressed="false" title="화면 테마 전환 (라이트/다크)">
+        <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.7A8.6 8.6 0 1 1 9.3 3.6a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"/></svg>
+        <span class="tt-label"><span class="tt-to-dark">다크</span><span class="tt-to-light">라이트</span></span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+    </div>
   </div>
 </header>
 
@@ -229,7 +239,7 @@
 
 <script src="data/sources.js"></script>
 <script src="data/reviews.js"></script>
-<script src="js/site.js"></script>
+<script src="js/site.js?v=20261202t"></script>
 <script src="js/archive.js?v=20261202a"></script>
 </body>
 </html>
