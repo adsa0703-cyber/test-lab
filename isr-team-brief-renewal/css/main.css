@@ -1012,13 +1012,12 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .firm .f-claim .badge { font-size: 9.5px; padding: 1px 5px; }
 
 /* --------------------------- processing pipeline ---------------------- */
-.pipe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pipe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .pipe .stage {
   position: relative; background: var(--surface); border: 1px solid var(--line);
-  border-radius: var(--radius); padding: 16px 15px 14px; margin-right: 24px;
+  border-radius: var(--radius); padding: 16px 15px 14px;
   box-shadow: var(--shadow-sm);
 }
-.pipe .stage:last-child { margin-right: 0; }
 .pipe .stage::after {
   content: "→"; position: absolute; right: -19px; top: 50%; transform: translateY(-50%);
   color: var(--line-strong); font-weight: 800; font-size: 15px; line-height: 1;
@@ -1099,8 +1098,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 }
 @media (max-width: 900px) {
   .proc, .recs, .scen { grid-template-columns: 1fr; }
-  .pipe { grid-template-columns: 1fr; }
-  .pipe .stage { margin-right: 0; margin-bottom: 16px; }
+  .pipe { grid-template-columns: 1fr; gap: 18px; }
   .pipe .stage::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -13px; transform: translateX(-50%); }
   .firms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .firm .f-claim { margin-top: 10px; }
