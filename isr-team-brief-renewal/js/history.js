@@ -91,8 +91,8 @@
     var detailEl = document.getElementById('budget-detail');
     var data = D.budget;
 
-    var W = 900, H = 350;
-    var m = { t: 26, r: 16, b: 40, l: 52 };
+    var W = 900, H = 400;
+    var m = { t: 96, r: 16, b: 40, l: 52 };
     var pw = W - m.l - m.r;
     var ph = H - m.t - m.b;
     var maxY = 2500;
@@ -102,7 +102,7 @@
     function y(v) { return m.t + ph - (v / maxY) * ph; }
     function fmt(v) { return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
 
-    var s = '<svg class="chart-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="425사업 2016년부터 2026년까지 연도별 확정 본예산과 결산 지출 막대그래프. 막대를 선택하면 해당 연도의 수치를 표시함.">';
+    var s = '<svg class="chart-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="425사업 2016년부터 2026년까지 연도별 확정 본예산과 결산 지출 막대그래프. 2020년 2,344.93억으로 정점, 2026년 510.35억으로 절반 이하. 막대를 선택하면 해당 연도의 수치를 표시함.">';
 
     for (var t = 0; t <= maxY; t += 500) {
       s += '<line class="grid-line' + (t === 0 ? ' base' : '') + '" x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + y(t) + '" y2="' + y(t) + '"/>';
@@ -130,6 +130,27 @@
       s += '</g>';
     });
     s += '<text class="axis-label" x="' + (W - m.r) + '" y="' + (m.t + ph + 33) + '" text-anchor="end">연도(20xx) · 원장 기준 2026-11-05</text>';
+
+    /* --- 핵심 2개년 콜아웃 (2020 정점 · 2026 축소) --- */
+    function callout(year, text, boxW, align, cls) {
+      var i = -1;
+      data.forEach(function (d, k) { if (d.year === year) i = k; });
+      if (i < 0) return '';
+      var cx = m.l + gw * i + gw / 2;
+      var barTop = y(data[i].budget);
+      var bx = align === 'right' ? (W - m.r - boxW) : (cx - boxW / 2);
+      var by = 46, bh = 26;
+      var tx = bx + boxW / 2;
+      var out = '<g class="co">';
+      out += '<line class="co-lead" x1="' + cx + '" y1="' + (by + bh + 2) + '" x2="' + cx + '" y2="' + (barTop - 5) + '"/>';
+      out += '<rect class="co-box ' + cls + '" x="' + bx + '" y="' + by + '" width="' + boxW + '" height="' + bh + '" rx="13"/>';
+      out += '<text class="co-txt" x="' + tx + '" y="' + (by + 17) + '" text-anchor="middle">' + text + '</text>';
+      out += '<circle class="co-dot ' + cls + '" cx="' + cx + '" cy="' + barTop + '" r="3.2"/>';
+      out += '</g>';
+      return out;
+    }
+    s += callout(2020, '2020년 정점 · 2,344.93억', 178, 'center', '');
+    s += callout(2026, '2026년 510.35억 · 절반 이하', 178, 'right', 'co-2');
     s += '</svg>';
     host.innerHTML = s;
 
