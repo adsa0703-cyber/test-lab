@@ -747,7 +747,9 @@ footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
 .anchorbar a.last b { color: #93C5FD; }
 .anchorbar a.last:hover { background: #1E293B; border-color: #1E293B; color: #fff; }
 
-.section { scroll-margin-top: 112px; }
+.section { scroll-margin-top: 124px; }
+/* 초소형 3단 블록은 장표(section)가 아니라 자체 앵커를 갖는다 */
+.micro { scroll-margin-top: 132px; }
 
 /* ------------------------------ step cards ---------------------------- */
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
