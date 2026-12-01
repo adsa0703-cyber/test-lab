@@ -16,9 +16,11 @@
     if (!el) return;
     el.innerHTML = value + (unit ? '<em>' + unit + '</em>' : '');
   }
+  function orgsOf(s) { return (s.org && s.org.length) ? s.org : [s.institution]; }
+  var allOrgs = Array.from(new Set([].concat.apply([], S.map(orgsOf))));
   setStat('stat-total', S.length, '');
   setStat('stat-kind', new Set(S.map(function (s) { return s.kind; })).size, '종');
-  setStat('stat-inst', new Set(S.map(function (s) { return s.institution; })).size, '곳');
+  setStat('stat-inst', allOrgs.length, '곳');
   setStat('stat-review', R.length, '건');
 
   /* ---------- 필터 옵션 ---------- */
@@ -36,7 +38,7 @@
     return m ? m[0] : '';
   }
 
-  var insts = Array.from(new Set(S.map(function (s) { return s.institution; }))).sort(function (a, b) {
+  var insts = allOrgs.slice().sort(function (a, b) {
     return a.localeCompare(b, 'ko');
   });
   var yrs = Array.from(new Set(S.map(function (s) { return ymd(s.date); }).filter(Boolean))).sort().reverse();
@@ -62,9 +64,10 @@
 
   /* ---------- 목록 ---------- */
   function match(s) {
-    if (state.inst && s.institution !== state.inst) return false;
+    if (state.inst && orgsOf(s).indexOf(state.inst) < 0) return false;
     if (state.kind && s.kind !== state.kind) return false;
-    if (state.year && (s.date || '').indexOf(state.year) < 0) return false;
+    /* 연도는 문서의 대표 연도(맨 앞 연도)로만 비교 — '2021–2027 (2026-12-01 확인)'이 2026으로 잡히지 않게 */
+    if (state.year && ymd(s.date) !== state.year) return false;
     if (state.proj && (s.projects || []).indexOf(state.proj) < 0) return false;
     if (state.q) {
       var hay = [s.id, s.title, s.institution, s.kind, s.kind_raw || '', s.date, s.summary, s.locator,
@@ -108,15 +111,33 @@
   var mbody = document.getElementById('modal-body');
   var lastFocus = null;
 
-  function usesLabel(u) {
-    return String(u).split(/[,·]/).map(function (x) {
+  /* 옛 판본의 영역 코드(3-1~4-5)를 현재 페이지·장표 이름과 링크로 바꾼다 */
+  var USE_MAP = {
+    '2-3': ['개요 ② 체계 구조', 'index.html#structure'],
+    '2-4': ['개요 ② 체계 구조', 'index.html#structure'],
+    '3 History': ['ISR History 전체', 'history.html'],
+    '3-1': ['ISR History ① 정책', 'history.html#policy'],
+    '3-2': ['ISR History ② 획득', 'history.html#acq'],
+    '3-3': ['ISR History ③ 예산', 'history.html#budget'],
+    '3-4': ['ISR History ④ 타임라인', 'history.html#events'],
+    '3-5': ['ISR History ⑤ 주체', 'history.html#actors'],
+    '3-6': ['ISR History ⑥ 성과·한계', 'history.html#outcomes'],
+    '4-1': ['Future ISR ① 로드맵', 'future.html#plan'],
+    '4-2': ['Future ISR ② 제도·조달', 'future.html#institution'],
+    '4-3': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
+    '4-4': ['Future ISR ④ 기술 병목', 'future.html#tech'],
+    '4-5': ['Future ISR ⑤ 시나리오', 'future.html#scenarios']
+  };
+  function usesHtml(u) {
+    var seen = {}, out = [];
+    String(u).split(/[,·]/).forEach(function (x) {
       var t = x.trim();
-      if (/^3-/.test(t)) return 'ISR History ' + t;
-      if (/^4-/.test(t)) return 'Future ISR ' + t;
-      if (/^5-/.test(t)) return '방법론·AI ' + t;
-      if (/^6-/.test(t)) return '출처·자료실 ' + t;
-      return t;
-    }).join(' · ');
+      var m = USE_MAP[t];
+      if (!m || seen[m[0]]) return;
+      seen[m[0]] = 1;
+      out.push('<a class="use-link" href="' + m[1] + '">' + esc(m[0]) + '</a>');
+    });
+    return out.join(' ');
   }
   function block(label, text) {
     if (!text) return '';
@@ -141,7 +162,7 @@
         block('판단 한계', s.limits) +
         block('확인 상태', s.status) +
         (s.kind_raw && s.kind_raw !== s.kind ? block('자료 형식', s.kind_raw) : '') +
-        (s.uses ? block('본문 사용', usesLabel(s.uses)) : '') +
+        (s.uses && usesHtml(s.uses) ? '<div class="m-block"><div class="m-k">본문 사용</div><p>' + usesHtml(s.uses) + '</p></div>' : '') +
         ((s.projects && s.projects.length)
           ? '<div class="m-block"><div class="m-k">사업·분야</div><p>' +
             s.projects.map(function (p) { return '<span class="badge" style="margin:0 5px 4px 0">' + esc(p) + '</span>'; }).join('') +
@@ -237,8 +258,12 @@
         '<thead><tr><th scope="col" style="width:24%">검토 ID · 문헌</th><th scope="col" style="width:28%">확인 수준·원인</th><th scope="col">해당 대목과 판단 한계</th></tr></thead><tbody>' +
         rows.map(function (r) {
           var lines = String(r.detail).split('\n');
+          var sm = /SRC-\d{3}/.exec(String(r.key));
+          var keyHtml = sm
+            ? '<a class="srclink rev-link" href="archive.html?source=' + sm[0] + '" data-id="' + sm[0] + '" title="해당 출처 상세 열기">' + esc(r.key) + '</a>'
+            : '<span class="mono" style="font-size:10.5px;color:var(--accent-dark)">' + esc(r.key) + '</span>';
           return '<tr>' +
-            '<th scope="row"><span class="mono" style="font-size:10.5px;color:var(--accent-dark)">' + esc(r.key) + '</span><br>' +
+            '<th scope="row">' + keyHtml + '<br>' +
             '<span style="font-weight:600;color:var(--ink);font-size:12.5px">' + esc(r.title) + '</span></th>' +
             '<td style="font-size:12px">' + esc(r.level) + '</td>' +
             '<td style="font-size:12px">' + lines.map(function (l, i) {
@@ -246,7 +271,13 @@
             }).join('') + '</td>' +
             '</tr>';
         }).join('') + '</tbody></table>' +
-        '<p class="tbl-note">직접 본문·직접 원표는 해당 대목을 확인한 기록, ‘기존 대조기록 확인’은 이전 판본의 대조 결과를 읽은 상태, ‘열람 실패·시간 초과·403’은 원문 접근이 제한된 원인임.</p></div>';
+        '<p class="tbl-note">직접 본문·직접 원표는 해당 대목을 확인한 기록, ‘기존 대조기록 확인’은 이전 판본의 대조 결과를 읽은 상태, ‘열람 실패·시간 초과·403’은 원문 접근이 제한된 원인임. 출처 번호가 붙은 검토 ID는 누르면 해당 출처 상세가 열림.</p></div>';
+      root.querySelectorAll('a.rev-link').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          open(a.getAttribute('data-id'));
+        });
+      });
     }
     render('');
     var qv = document.getElementById('qv'), t;

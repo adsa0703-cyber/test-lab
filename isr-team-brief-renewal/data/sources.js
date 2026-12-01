@@ -4,6 +4,10 @@ window.ISR_SOURCES = [
   "id": "SRC-059",
   "title": "우리 군 정찰위성 3호기 발사 성공",
   "institution": "국방부·방위사업청",
+  "org": [
+   "국방부",
+   "방위사업청"
+  ],
   "date": "2024-12-21",
   "kind": "정부 문서",
   "projects": [
@@ -22,6 +26,9 @@ window.ISR_SOURCES = [
   "id": "SRC-060",
   "title": "제80회 방위사업추진위원회 개최 결과",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2014-06-11",
   "kind": "정부 문서",
   "projects": [
@@ -40,6 +47,9 @@ window.ISR_SOURCES = [
   "id": "SRC-061",
   "title": "시제업체 선정을 위한 제안서 공모문(425사업)",
   "institution": "국방과학연구소·NTIS",
+  "org": [
+   "국방과학연구소"
+  ],
   "date": "2017-09-12",
   "kind": "공고·입찰",
   "projects": [
@@ -58,6 +68,9 @@ window.ISR_SOURCES = [
   "id": "SRC-062",
   "title": "단일판매·공급계약 체결(425 지상체)",
   "institution": "쎄트렉아이·한국거래소",
+  "org": [
+   "쎄트렉아이"
+  ],
   "date": "2019-06-03",
   "kind": "기업 공시",
   "projects": [
@@ -76,6 +89,9 @@ window.ISR_SOURCES = [
   "id": "SRC-063",
   "title": "[기재정정] 단일판매ㆍ공급계약체결(425 지상체)",
   "institution": "쎄트렉아이",
+  "org": [
+   "쎄트렉아이"
+  ],
   "date": "2026-03-20",
   "kind": "기업 공시",
   "projects": [
@@ -94,6 +110,10 @@ window.ISR_SOURCES = [
   "id": "SRC-066",
   "title": "우리 군 정찰위성 2호기 발사 성공",
   "institution": "국방부·방위사업청",
+  "org": [
+   "국방부",
+   "방위사업청"
+  ],
   "date": "2024-04-08",
   "kind": "정부 문서",
   "projects": [
@@ -112,6 +132,10 @@ window.ISR_SOURCES = [
   "id": "SRC-067",
   "title": "우리 군 정찰위성 4호기 발사 성공",
   "institution": "국방부·방위사업청",
+  "org": [
+   "국방부",
+   "방위사업청"
+  ],
   "date": "2025-04-22",
   "kind": "정부 문서",
   "projects": [
@@ -130,6 +154,9 @@ window.ISR_SOURCES = [
   "id": "SRC-073",
   "title": "KAI-ADD, 초소형위성 체계개발사업 계약 체결",
   "institution": "한국항공우주산업(KAI)",
+  "org": [
+   "한국항공우주산업(KAI)"
+  ],
   "date": "2023-06",
   "kind": "기업 발표",
   "projects": [
@@ -148,6 +175,9 @@ window.ISR_SOURCES = [
   "id": "SRC-033",
   "title": "2023년도 국방과학기술혁신 시행계획(안)",
   "institution": "방위사업청·국가과학기술자문회의",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2023-05-30",
   "kind": "정부 문서",
   "projects": [
@@ -168,6 +198,9 @@ window.ISR_SOURCES = [
   "id": "SRC-004",
   "title": "제94회 방위사업추진위원회 개최결과",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2016-04-20",
   "kind": "정부 문서",
   "projects": [
@@ -186,6 +219,9 @@ window.ISR_SOURCES = [
   "id": "SRC-035",
   "title": "Korean radar satellite constellation development contracts",
   "institution": "Thales Alenia Space",
+  "org": [
+   "Thales Alenia Space"
+  ],
   "date": "2018-12-05",
   "kind": "기업 발표",
   "projects": [
@@ -204,6 +240,9 @@ window.ISR_SOURCES = [
   "id": "SRC-008",
   "title": "단일판매·공급계약 체결 정정 — 소형/경량 SAR 위성군 본체 개발 연구 시제",
   "institution": "쎄트렉아이·한국거래소",
+  "org": [
+   "쎄트렉아이"
+  ],
   "date": "2022-05-09",
   "kind": "기업 공시",
   "projects": [
@@ -222,6 +261,9 @@ window.ISR_SOURCES = [
   "id": "SRC-038",
   "title": "2023년도 예산안 심의결과",
   "institution": "국회예산정책처",
+  "org": [
+   "국회예산정책처"
+  ],
   "date": "2023-01",
   "kind": "국회·감사",
   "projects": [
@@ -240,6 +282,9 @@ window.ISR_SOURCES = [
   "id": "SRC-039",
   "title": "우리 군 첫 정찰위성 발사 성공!",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2023-12-14",
   "kind": "정부 문서",
   "projects": [
@@ -258,6 +303,9 @@ window.ISR_SOURCES = [
   "id": "SRC-040",
   "title": "2025년 자체평가 결과보고서(주요정책 부문)",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2026-01",
   "kind": "정부 문서",
   "projects": [
@@ -276,6 +324,10 @@ window.ISR_SOURCES = [
   "id": "SRC-041",
   "title": "국정과제 109 국방 환경 변화에 대비한 정예 군사력 건설",
   "institution": "국방부·국무조정실",
+  "org": [
+   "국방부",
+   "국무조정실"
+  ],
   "date": "2026년 1·2분기",
   "kind": "정부 문서",
   "projects": [
@@ -294,6 +346,9 @@ window.ISR_SOURCES = [
   "id": "SRC-042",
   "title": "[단독] 북한 감시 군정찰위성 4호기…다섯 달째 ‘운용 중단’",
   "institution": "MBC",
+  "org": [
+   "MBC"
+  ],
   "date": "2026-10-12",
   "kind": "언론 보도",
   "projects": [
@@ -312,6 +367,9 @@ window.ISR_SOURCES = [
   "id": "SRC-022",
   "title": "킬체인의 눈, 본격 임무 시작!",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2024-08-14",
   "kind": "정부 문서",
   "projects": [
@@ -330,6 +388,9 @@ window.ISR_SOURCES = [
   "id": "SRC-044",
   "title": "’26–’40 국방기술기획서 일반본",
   "institution": "국방기술진흥연구소",
+  "org": [
+   "국방기술진흥연구소"
+  ],
   "date": "2026-07-29 (기관 공개 게시일)",
   "kind": "정부 문서",
   "projects": [
@@ -348,6 +409,9 @@ window.ISR_SOURCES = [
   "id": "SRC-046",
   "title": "초소형위성체계 SAR군집위성 개발 물품제작 입찰공고 TG260560CD",
   "institution": "국방과학연구소·나라장터",
+  "org": [
+   "국방과학연구소"
+  ],
   "date": "2026-09-03 (공고에 적힌 입찰 개시일)",
   "kind": "공고·입찰",
   "projects": [
@@ -366,6 +430,9 @@ window.ISR_SOURCES = [
   "id": "SRC-047",
   "title": "투자판단 관련 주요경영사항 — 초소형위성체계 SAR 군집위성 개발 우선협상대상자 선정",
   "institution": "한화시스템·금융감독원 DART",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2026-10-30",
   "kind": "기업 공시",
   "projects": [
@@ -374,7 +441,7 @@ window.ISR_SOURCES = [
   "summary": "한화시스템은 국과연 발주 SAR 군집위성 개발사업의 우선협상대상자로 선정됐다고 공시했다. 향후 본계약 체결 시 확정 내용을 별도 공시할 예정이라고 적었다.",
   "locator": "접수 20261030801362, 본문 1~4항, 특히 4항 본계약 공시 예고",
   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030801362",
-  "status": "기존 v2 공시기록 확인 · DART 뷰어 본문을 열지 못함",
+  "status": "기존 판본의 공시 기록 확인 · DART 뷰어 본문은 열지 못함",
   "access": "public",
   "limits": "2026-11-07 확인 범위에서 후속 본계약 원문을 확보하지 못했다. 우선협상 단계로 표기하고 제시 금액은 확정 계약액으로 쓰지 않는다.",
   "uses": "4-1",
@@ -384,6 +451,9 @@ window.ISR_SOURCES = [
   "id": "SRC-048",
   "title": "국방첨단전력사업에 관한 법률안, 의안번호 2220937",
   "institution": "대한민국 국회·법제처 국민참여입법센터",
+  "org": [
+   "국회"
+  ],
   "date": "2026-08-31 (발의)",
   "kind": "국회·감사",
   "projects": [
@@ -402,6 +472,9 @@ window.ISR_SOURCES = [
   "id": "SRC-049",
   "title": "NRO announces largest award of commercial imagery contracts",
   "institution": "미국 국가정찰국(NRO)",
+  "org": [
+   "미국 국가정찰국(NRO)"
+  ],
   "date": "2022-05-25",
   "kind": "해외 자료",
   "projects": [
@@ -410,7 +483,7 @@ window.ISR_SOURCES = [
   "summary": "NRO가 EOCL 사업에서 BlackSky·Maxar·Planet과 상용 광학영상 계약을 체결했다. 이용허락과 계약의 유연성을 사용자 간 영상 공유 조건으로 설명했다.",
   "locator": "보도자료 05-22 1쪽, 계약대상 첫 문단 및 이용허락·공유 문단",
   "url": "https://www.nro.gov/Portals/65/documents/news/press/2022/press_release_05-22.pdf",
-  "status": "기존 v2 기록 확인 · NRO PDF 403",
+  "status": "기존 판본의 기록 확인 · NRO PDF 403(자동 요청 차단)",
   "access": "public",
   "limits": "계약 사례는 광학영상에 관한 것이다. 국내 우선공급권·비용·SAR 성능은 별도 근거가 필요하다.",
   "uses": "4-3",
@@ -420,6 +493,9 @@ window.ISR_SOURCES = [
   "id": "SRC-050",
   "title": "Hanwha unveils cutting-edge Space AI Solution for the first time overseas",
   "institution": "한화시스템·한화그룹",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2026-09-10 (발표)",
   "kind": "기업 발표",
   "projects": [
@@ -438,6 +514,9 @@ window.ISR_SOURCES = [
   "id": "SRC-051",
   "title": "DIU, Global Fishing Watch and USCG Get Results Against Illegal Fishing",
   "institution": "미국 국방혁신단(DIU)",
+  "org": [
+   "미국 국방혁신단(DIU)"
+  ],
   "date": "2023-08-03 (페이지 게시)",
   "kind": "해외 자료",
   "projects": [
@@ -457,6 +536,9 @@ window.ISR_SOURCES = [
   "id": "SRC-011",
   "title": "한화시스템, ‘초소형위성체계개발 사업’ 계약",
   "institution": "한화시스템",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2023-05-18",
   "kind": "기업 발표",
   "projects": [
@@ -475,6 +557,9 @@ window.ISR_SOURCES = [
   "id": "SRC-074",
   "title": "위성군 정비·운영사업 계약 내용 공표",
   "institution": "일본 방위성",
+  "org": [
+   "일본 방위성"
+  ],
   "date": "2026-02-20",
   "kind": "해외 자료",
   "projects": [
@@ -493,6 +578,9 @@ window.ISR_SOURCES = [
   "id": "SRC-001",
   "title": "425 5호기 발사",
   "institution": "방사청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2025-11-02",
   "kind": "정부 문서",
   "projects": [
@@ -511,6 +599,9 @@ window.ISR_SOURCES = [
   "id": "SRC-006",
   "title": "초소형위성체계 사업개요",
   "institution": "방사청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2023-02-09",
   "kind": "정부 문서",
   "projects": [
@@ -529,6 +620,9 @@ window.ISR_SOURCES = [
   "id": "SRC-012",
   "title": "초소형위성체계 군지상체 계약",
   "institution": "LIG Defense&Aerospace",
+  "org": [
+   "LIG넥스원"
+  ],
   "date": "2023-05-24",
   "kind": "기업 발표",
   "projects": [
@@ -547,6 +641,9 @@ window.ISR_SOURCES = [
   "id": "SRC-013",
   "title": "VLEO UHR SAR 위성 목업 공개",
   "institution": "한화시스템",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2025-10-20",
   "kind": "기업 발표",
   "projects": [
@@ -565,12 +662,15 @@ window.ISR_SOURCES = [
   "id": "SRC-036",
   "title": "세출/지출 세부사업 예산편성현황(총액)",
   "institution": "열린재정",
+  "org": [
+   "열린재정"
+  ],
   "date": "회계연도별",
   "kind": "정부 문서",
   "projects": [
    "425사업"
   ],
-  "summary": "열린재정 편성표에서 방위사업청 425 세부사업의 회계연도별 정부안과 국회 확정액을 구분한다. v3는 원장에 기재된 행과 단위를 확인했으며 원표의 전 연도를 재검증하지 않았다.",
+  "summary": "열린재정 편성표에서 방위사업청 425 세부사업의 회계연도별 정부안과 국회 확정액을 구분한다. 등록 기록에 기재된 행과 단위를 확인했으며 원표의 전 연도를 다시 검증하지는 않았다.",
   "locator": "공개 SHEET, 2016~2026 각 회계연도·총지출·세부사업명 425 검색 결과 각 1행, 정부안금액·국회확정금액(천원)",
   "url": "https://www.openfiscaldata.go.kr/op/ko/sd/UOPKOSDA01?odtId=5Y5A50K2L4CW2IRKI2J0F2C8T",
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
@@ -583,12 +683,15 @@ window.ISR_SOURCES = [
   "id": "SRC-037",
   "title": "사업별결산세출지출현황",
   "institution": "열린재정",
+  "org": [
+   "열린재정"
+  ],
   "date": "회계연도별",
   "kind": "정부 문서",
   "projects": [
    "425사업"
   ],
-  "summary": "조사원장이 인용한 2023년 425사업 행에는 예산현액 90,711,975,000원과 지출 90,230,687,590원이 기재돼 있다. v3에서 확인한 범위는 원장과 기존 문헌 카드다.",
+  "summary": "조사 기록이 인용한 2023년 425사업 행에는 예산현액 90,711,975,000원과 지출 90,230,687,590원이 기재돼 있다. 확인한 범위는 등록 기록과 기존 문헌 카드다.",
   "locator": "공개 SHEET 방위사업청 일반회계 425사업(R&D) / 세출예산현액·지출금액(원). 2016~2025년 연도순 원표 행번호: 2325, 2721, 2165, 2192, 2256, 2296, 2374, 2399, 2418, 2462",
   "url": "https://www.openfiscaldata.go.kr/op/ko/sd/UOPKOSDA01?odtId=OWBQ568MV182UHWWC545SQFF2",
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
@@ -601,6 +704,9 @@ window.ISR_SOURCES = [
   "id": "SRC-002",
   "title": "425사업 1호기 및 상호보완 운용",
   "institution": "방사청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2023-12-26",
   "kind": "정부 문서",
   "projects": [
@@ -619,6 +725,9 @@ window.ISR_SOURCES = [
   "id": "SRC-007",
   "title": "초소형위성체계 상세설계검토",
   "institution": "방사청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2025-04-04",
   "kind": "정부 문서",
   "projects": [
@@ -637,12 +746,15 @@ window.ISR_SOURCES = [
   "id": "SRC-054",
   "title": "How LEO satellites are becoming essential infrastructure",
   "institution": "한화그룹",
+  "org": [
+   "한화그룹"
+  ],
   "date": "2026-05-13",
   "kind": "기업 발표",
   "projects": [
    "위성·센서·처리 기술"
   ],
-  "summary": "회사의 기술 설명은 초저궤도 레이더 기술의 개발 방향을 제시한다. 기술 수치는 기업의 개발 목표 범위로 한정하며 v3 화면에서는 생략한다.",
+  "summary": "회사의 기술 설명은 초저궤도 레이더 기술의 개발 방향을 제시한다. 기술 수치는 기업의 개발 목표 범위로 한정하며 화면에는 싣지 않는다.",
   "locator": "VLEO와 SAR를 설명하는 ‘advancing SAR resolution along a defined roadmap’ 문단",
   "url": "https://www.hanwha.com/newsroom/news/feature-stories/why-low-earth-orbit-satellites-are-becoming-essential-infrastructure.do",
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
@@ -655,6 +767,9 @@ window.ISR_SOURCES = [
   "id": "SRC-068",
   "title": "2025년도 정부업무평가 결과",
   "institution": "정부업무평가위원회·국무조정실",
+  "org": [
+   "국무조정실"
+  ],
   "date": "2026-01-27",
   "kind": "정부 문서",
   "projects": [
@@ -673,6 +788,9 @@ window.ISR_SOURCES = [
   "id": "SRC-069",
   "title": "군 정찰위성 2·3호기 ‘전투용 적합’ 판정",
   "institution": "국방홍보원 국방일보",
+  "org": [
+   "국방홍보원 국방일보"
+  ],
   "date": "2025-08-05",
   "kind": "언론 보도",
   "projects": [
@@ -691,6 +809,9 @@ window.ISR_SOURCES = [
   "id": "SRC-070",
   "title": "2018년도 425사업(R&D) 사업설명자료(2131-310)",
   "institution": "방위사업청·열린재정",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2018 회계연도 국회 확정본",
   "kind": "정부 문서",
   "projects": [
@@ -709,6 +830,9 @@ window.ISR_SOURCES = [
   "id": "SRC-071",
   "title": "2017회계연도 국방위원회 소관 결산 예비심사보고서",
   "institution": "국회 국방위원회",
+  "org": [
+   "국회"
+  ],
   "date": "2018-08-23",
   "kind": "국회·감사",
   "projects": [
@@ -727,6 +851,9 @@ window.ISR_SOURCES = [
   "id": "SRC-077",
   "title": "2019~2033 국방과학기술진흥정책서",
   "institution": "국방부 전력정책과",
+  "org": [
+   "국방부"
+  ],
   "date": "2019-07",
   "kind": "정부 문서",
   "projects": [
@@ -735,9 +862,9 @@ window.ISR_SOURCES = [
   "summary": "2019~2033 정책서는 지상·해양·공중·우주에서 얻는 정보를 감시정찰 기술 분야 안에서 다뤘다. 당시 분류와 다음 기본계획을 비교하는 데 사용한다.",
   "locator": "29~30, 47, 52~53쪽",
   "url": "https://policy.nl.go.kr/search/searchDetail.do?rec_key=SH2_PLC20200250337",
-  "status": "자료실 원장의 문헌 분류와 쪽수까지 확인. v3에서 원기관 PDF를 다시 열지 않음.",
+  "status": "자료실 등록 기록의 문헌 분류와 쪽수까지 확인함. 원기관 PDF는 다시 열지 않음.",
   "access": "public",
-  "limits": "자료실 원장의 문헌 분류와 쪽수까지 확인. v3에서 원기관 PDF를 다시 열지 않음.",
+  "limits": "자료실 등록 기록의 문헌 분류와 쪽수까지 확인함. 원기관 PDF는 다시 열지 않음.",
   "uses": "3-1",
   "kind_raw": "장기 기술정책"
  },
@@ -745,6 +872,9 @@ window.ISR_SOURCES = [
   "id": "SRC-078",
   "title": "2023~2037 국방과학기술혁신 기본계획",
   "institution": "국방부 전력정책과",
+  "org": [
+   "국방부"
+  ],
   "date": "2023-05",
   "kind": "정부 문서",
   "projects": [
@@ -753,9 +883,9 @@ window.ISR_SOURCES = [
   "summary": "2023~2037 기본계획의 국방부 발간본은 우주기반 감시정찰을 우주 분야 전략기술 ⑩으로 분류한다. 인쇄 46쪽 표 13과 82쪽 부록 1을 참조한다.",
   "locator": "46쪽 표 13, 82쪽 부록 1, 90~91쪽 부록 2",
   "url": "https://dl.nanet.go.kr/view/callViewer.do?controlNo=MONO12023000030622&orgId=dl&linkSysId=NADL",
-  "status": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별. v3에서 자료실 원장 대조.",
+  "status": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
   "access": "public",
-  "limits": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별. v3에서 자료실 원장 대조.",
+  "limits": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
   "uses": "3-1",
   "kind_raw": "정부 기본계획 발간본"
  },
@@ -763,6 +893,9 @@ window.ISR_SOURCES = [
   "id": "SRC-112",
   "title": "단일판매ㆍ공급계약 체결(425사업 SAR위성체)",
   "institution": "한국항공우주산업 / 한국거래소",
+  "org": [
+   "한국항공우주산업(KAI)"
+  ],
   "date": "2018-12-05",
   "kind": "기업 공시",
   "projects": [
@@ -771,9 +904,9 @@ window.ISR_SOURCES = [
   "summary": "2018년 공시에서 국과연과 KAI의 SAR 위성체 시제 계약일은 12월 4일이다. 공시 9항 나는 11월 30일 EO/IR 위성 본체 계약을 별도로 명시한다.",
   "locator": "표 1·3·5·6·7항 및 9항 가·나",
   "url": "https://kind.krx.co.kr/external/2018/12/05/000041/20181130000722/91370.htm",
-  "status": "기존 조사원장 05:S044와 계약·발행일 대조. 2018년 KRX 공시 URL은 v3 미응답.",
+  "status": "기존 조사 기록 05:S044와 계약·발행일을 대조함. 2018년 KRX 공시 URL은 응답 없음.",
   "access": "public",
-  "limits": "v3는 원장과 PPT를 확인. KRX 당시 공시 본문 재요청은 미응답. 후속 정정공시 SRC-034와 판본 구별.",
+  "limits": "등록 기록과 발표자료를 확인함. KRX 당시 공시 본문 재요청은 응답 없음. 후속 정정공시 SRC-034와 판본 구별.",
   "uses": "3-2·3-5",
   "kind_raw": "기업 계약 공시"
  },
@@ -781,6 +914,9 @@ window.ISR_SOURCES = [
   "id": "SRC-101",
   "title": "제110회 방위사업추진위원회 개최 결과",
   "institution": "방위사업청·정책브리핑",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2018-04-09",
   "kind": "정부 문서",
   "projects": [
@@ -799,6 +935,9 @@ window.ISR_SOURCES = [
   "id": "SRC-140",
   "title": "2026년도 예산안 심의결과",
   "institution": "국회예산정책처",
+  "org": [
+   "국회예산정책처"
+  ],
   "date": "2025-12",
   "kind": "정부 문서",
   "projects": [
@@ -817,6 +956,9 @@ window.ISR_SOURCES = [
   "id": "V3-DOC-01",
   "title": "제172회 방위사업추진위원회 결과",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2025-12-22",
   "kind": "정부 문서",
   "projects": [
@@ -835,6 +977,9 @@ window.ISR_SOURCES = [
   "id": "SRC-087",
   "title": "2024년 국방과학기술혁신 시행계획(안)",
   "institution": "방위사업청·국가과학기술자문회의",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2024",
   "kind": "정부 문서",
   "projects": [
@@ -844,7 +989,7 @@ window.ISR_SOURCES = [
   "summary": "2024 시행계획은 독자적 감시정찰 연구개발의 예시로 425사업과 초소형위성체계를 함께 기록한다.",
   "locator": "인쇄 3쪽 성과평가·12쪽 §1.1·24쪽 세부과제별 추진일정",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=1137",
-  "status": "기존 조사원장·03B 편집 원고 대조. 기관 첨부 본문은 이번에 재열람하지 않음.",
+  "status": "기존 조사 기록·03B 편집 원고와 대조함. 기관 첨부 본문은 이번에 다시 열지 않음.",
   "access": "public",
   "limits": "연도별 투자 방향을 보여 준다. 개별 사업의 예산 배분과 완료 실적을 뜻하지 않는다.",
   "uses": "3-1",
@@ -854,6 +999,9 @@ window.ISR_SOURCES = [
   "id": "SRC-080",
   "title": "2014~2028 국방과학기술진흥정책서(안)",
   "institution": "국방부",
+  "org": [
+   "국방부"
+  ],
   "date": "2014-07-30",
   "kind": "정부 문서",
   "projects": [
@@ -862,16 +1010,19 @@ window.ISR_SOURCES = [
   "summary": "2016년 적용 중인 선행 국방과학기술진흥정책서가 위성용 영상레이더와 초소형 전술급 정찰위성 분석기술을 제시했다.",
   "locator": "본문 46쪽 8대 무기체계 분야별 전략아이템 표, 51쪽 북한위협 대응형 R&D, 부록-38 전자광학 기술 설명",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=907",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-055",
   "title": "2020년 국방과학기술진흥 실행계획(안)",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2020-05-07",
   "kind": "정부 문서",
   "projects": [
@@ -880,16 +1031,19 @@ window.ISR_SOURCES = [
   "summary": "핵심전력 30개 목록에서 군 정찰위성과 초소형 위성체계를 별도 항목으로 두고 기술확보 로드맵 구체화를 계획했다.",
   "locator": "본문 1쪽 근거, 7쪽 2019 성과, 20쪽 §2-3 합참 30개 핵심전력 표, 37쪽 추진과제 담당",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=1013",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-085",
   "title": "2021년 국방과학기술진흥 실행계획(안)",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2021-02-02",
   "kind": "정부 문서",
   "projects": [
@@ -898,16 +1052,19 @@ window.ISR_SOURCES = [
   "summary": "군 정찰위성과 초소형 위성체계를 구분하고 주요 구성품과 관련 핵심기술 분석을 계획했다.",
   "locator": "본문 27쪽 §2-3 합참 30개 핵심전력 표, 47쪽 추진과제별 일정·담당 표",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=707",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-086",
   "title": "2022년 국방과학기술혁신 시행계획(안)",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2022-03-29",
   "kind": "정부 문서",
   "projects": [
@@ -916,16 +1073,19 @@ window.ISR_SOURCES = [
   "summary": "차기 정찰위성 핵심 구성품 국내개발과 감시·정찰 위성 기술 투자 확대를 계획에 제시했다.",
   "locator": "본문 1쪽 법적 근거, 30쪽 자력 우주진출을 위한 우주 원천기술 확보, 31쪽 우주방위사업발전 마스터 플랜 이행계획 표",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=478",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-088",
   "title": "2025년 국방과학기술혁신 시행계획(안)",
   "institution": "방위사업청 / 국가과학기술자문회의 심의회의 운영위원회",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2025-03-28",
   "kind": "정부 문서",
   "projects": [
@@ -934,16 +1094,19 @@ window.ISR_SOURCES = [
   "summary": "2025년 시행계획은 감시정찰위성과 무인기를 투자 대상으로 예시했다. 전년의 SAR 위성 발사는 성과평가에 따로 실었다.",
   "locator": "표지·별지 27-3 및 27-9(2024년 성과평가), 27-13 §1.1, 27-25 추진일정",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=1199",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-105",
   "title": "425 대북 정찰위성 ‘문재인 정부 임기내 전력화하고 비밀로 추진’",
   "institution": "경향신문(방위사업청 발표 당일 취재)",
+  "org": [
+   "경향신문"
+  ],
   "date": "2017-08-25",
   "kind": "언론 보도",
   "projects": [
@@ -952,16 +1115,19 @@ window.ISR_SOURCES = [
   "summary": "제104회 방추위에서 추진전략 2차 수정과 체계개발기본계획 의결이 보고됐다.",
   "locator": "첫 두 문단 및 ‘이날 회의에선’ 단락",
   "url": "https://www.khan.co.kr/article/201708251718001",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-065",
   "title": "글로벌호크 영상정보판독체계 내달 인수…대북정보 강화",
   "institution": "연합뉴스 / 국회 국방위원회 국정감사 취재",
+  "org": [
+   "연합뉴스"
+  ],
   "date": "2020-10-20",
   "kind": "언론 보도",
   "projects": [
@@ -970,16 +1136,19 @@ window.ISR_SOURCES = [
   "summary": "국감 업무보고를 인용한 보도는 당시 SAR 위성의 상세설계와 EO/IR 위성의 구성품 제작·시험 진행을 구분했다.",
   "locator": "425사업 설명 뒤 ‘현재 상세설계 중인 SAR 위성’·‘위성 구성품 제작 및 시험 중인 EO/IR 위성’ 문단",
   "url": "https://www.yna.co.kr/view/AKR20201020055651504",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-056",
   "title": "[군 정찰위성 1호 발사] 한국형 3축체계 역량 강화…우주강국 도약",
   "institution": "국방홍보원 국방일보",
+  "org": [
+   "국방홍보원 국방일보"
+  ],
   "date": "2023-12-03",
   "kind": "언론 보도",
   "projects": [
@@ -988,16 +1157,19 @@ window.ISR_SOURCES = [
   "summary": "1호기 EO/IR 위성 조립준비검토회의가 열렸다고 후속 개발이력 보도가 기록했다.",
   "locator": "‘이날 우주로 쏘아 올려진 EO/IR위성은’ 문단",
   "url": "https://kookbang.dema.mil.kr/newsWeb/20231204/17/ATCE_CTGR_0010010000/view.do",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-125",
   "title": "2022년도 방위사업청 성과관리 시행계획",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2022-03",
   "kind": "정부 문서",
   "projects": [
@@ -1006,16 +1178,20 @@ window.ISR_SOURCES = [
   "summary": "방사청 성과관리 시행계획이 SAR 위성의 구성품 제작·조립시험 진행을 당시 현황으로 기록했다.",
   "locator": "Ⅰ-3-① 주요내용 및 추진계획, ‘정찰위성’의 SAR위성 문단",
   "url": "https://evaluation.go.kr/upload2/atch/eval/20230307133957258.pdf",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-126",
   "title": "우리 군 최초 정찰위성 발사 성공, 우주감시정찰 능력 확보로 킬체인 역량 강화",
   "institution": "국방부·방위사업청",
+  "org": [
+   "국방부",
+   "방위사업청"
+  ],
   "date": "2023-12-02",
   "kind": "정부 문서",
   "projects": [
@@ -1024,16 +1200,19 @@ window.ISR_SOURCES = [
   "summary": "1호기 EO/IR 정찰위성 발사가 공식 발표됐다.",
   "locator": "PDF 1쪽 본문 1~3문단; 2쪽 참여기관 문단",
   "url": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?bbsSeq=326&docSeq=18346&menuSeq=3069",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-127",
   "title": "국정과제 추진현황 — 국정과제 104. 북핵·미사일 위협 대응 능력의 획기적 보강",
   "institution": "국방부(추진 주관) / 정부업무평가포털",
+  "org": [
+   "국방부"
+  ],
   "date": "발행일 미표기",
   "kind": "정부 문서",
   "projects": [
@@ -1042,16 +1221,19 @@ window.ISR_SOURCES = [
   "summary": "군 정찰위성 2단계 지상체 개발시험평가 완료가 국정과제 추진현황에 기록됐다.",
   "locator": "인쇄 4쪽, 실천과제 104-5, 2023·2024년 각 분기",
   "url": "https://www.evaluation.go.kr/upload2/atch/eva/eva104.pdf",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-009",
   "title": "소형 SAR 위성 발사",
   "institution": "한화시스템",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2023-12-04",
   "kind": "기업 발표",
   "projects": [
@@ -1060,16 +1242,19 @@ window.ISR_SOURCES = [
   "summary": "한화시스템은 자체 개발한 소형 SAR 위성을 발사했다고 발표했다.",
   "locator": "건별 원문 위치는 과거·미래 기록의 인용 대목 참조",
   "url": "https://www.hanwhasystems.com/kr/prcenter/newsView.do?bbidx=602",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-010",
   "title": "소형 SAR 위성 촬영영상 공개",
   "institution": "한화시스템(국문) / 한화그룹(영문)",
+  "org": [
+   "한화시스템"
+  ],
   "date": "국문 2024-04-18 / 영문 2024-04-26",
   "kind": "기업 발표",
   "projects": [
@@ -1078,16 +1263,19 @@ window.ISR_SOURCES = [
   "summary": "한화시스템은 전년도에 발사한 자체 소형 SAR 위성의 시험운용 후 촬영 영상을 공개했다.",
   "locator": "영문 보도자료2024-04-26, 본문 중 이미지 공개일·발사일·시험운용 설명",
   "url": "https://www.hanwhasystems.com/kr/prcenter/newsView.do?bbidx=625",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-164",
   "title": "2023년도 예산안에 대한 수정안",
   "institution": "대한민국 국회 본회의",
+  "org": [
+   "국회"
+  ],
   "date": "2022-12-24",
   "kind": "국회·감사",
   "projects": [
@@ -1096,16 +1284,19 @@ window.ISR_SOURCES = [
   "summary": "국회 본회의의 2023년도 예산안 수정안은 425사업의 정부안을 감액해 의결했다.",
   "locator": "인쇄 27쪽 / 방위사업청 일반회계 / 425사업(R&D) 정부안 및 감액 (PDF 30면)",
   "url": "https://likms.assembly.go.kr/filegate/servlet/FileGate?bookId=669FDDA7-4A24-DEA8-A5CA-C6832521672B&type=1",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
   "uses": "3 History",
-  "kind_raw": "기존 보유 문헌"
+  "kind_raw": "공개 문헌"
  },
  {
   "id": "SRC-084",
   "title": "2019년 국방과학기술진흥 실행계획(안)",
   "institution": "방위사업청",
+  "org": [
+   "방위사업청"
+  ],
   "date": "2019-08-26",
   "kind": "정부 문서",
   "projects": [
@@ -1114,16 +1305,20 @@ window.ISR_SOURCES = [
   "summary": "군 정찰위성 사업 지원을 위한 국과연 연구자 4명의 항우연 파견이 다음 해 시행계획의 전년도 실적에 실렸다.",
   "locator": "본문 1쪽 기준 계획 구분, 12쪽 2018 인력교류, 25쪽 2020 예산요구 방향, 부록 54·56~57쪽",
   "url": "https://www.pacst.go.kr/jsp/council/councilArchiveView.jsp?archive_id=981",
-  "status": "v1 원장 등록 내역 확인. 당회 외부 원문 재검증 없음",
+  "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "파견을 명시한 대목에는 425사업 번호가 없다. 기관 간 인력교류의 사례로 한정한다.",
   "uses": "3 History",
-  "kind_raw": "기존 보유 정책 문헌"
+  "kind_raw": "정책 문헌"
  },
  {
   "id": "SRC-201",
   "title": "EU 우주 안보·방위 전략 — 첫 공동 커뮤니케이션",
   "institution": "유럽집행위원회·EU 외교안보 고위대표부",
+  "org": [
+   "유럽집행위원회",
+   "유럽연합(EU)"
+  ],
   "date": "2023-03-10",
   "kind": "해외 자료",
   "projects": [
@@ -1143,6 +1338,9 @@ window.ISR_SOURCES = [
   "id": "SRC-202",
   "title": "EU 우주 안보·방위 전략 전문(JOIN(2023) 9 final)",
   "institution": "유럽연합 EUR-Lex",
+  "org": [
+   "유럽연합(EU)"
+  ],
   "date": "2023-03-10",
   "kind": "해외 자료",
   "projects": [
@@ -1162,6 +1360,9 @@ window.ISR_SOURCES = [
   "id": "SRC-203",
   "title": "유럽방위기금(EDF) — 2021~2027년 약 73억 유로",
   "institution": "유럽집행위원회 국방산업·우주총국",
+  "org": [
+   "유럽집행위원회"
+  ],
   "date": "2021–2027 (2026-12-01 확인)",
   "kind": "해외 자료",
   "projects": [
@@ -1181,6 +1382,9 @@ window.ISR_SOURCES = [
   "id": "SRC-204",
   "title": "EU 우주프로그램(2021~2027) 총예산 148.8억 유로",
   "institution": "유럽집행위원회",
+  "org": [
+   "유럽집행위원회"
+  ],
   "date": "2021–2027 (2026-12-01 확인)",
   "kind": "해외 자료",
   "projects": [
@@ -1200,6 +1404,9 @@ window.ISR_SOURCES = [
   "id": "SRC-205",
   "title": "NATO 우주 접근 — APSS·가상 군집 'Aquila' 현황",
   "institution": "NATO",
+  "org": [
+   "NATO"
+  ],
   "date": "2026-11-05 (페이지 갱신)",
   "kind": "해외 자료",
   "projects": [
@@ -1219,6 +1426,9 @@ window.ISR_SOURCES = [
   "id": "SRC-206",
   "title": "APSS 팩트시트 — 데이터 중심 이니셔티브와 초기 출연",
   "institution": "NATO",
+  "org": [
+   "NATO"
+  ],
   "date": "2023-02-15",
   "kind": "해외 자료",
   "projects": [
@@ -1238,6 +1448,9 @@ window.ISR_SOURCES = [
   "id": "SRC-207",
   "title": "NCIA 우주 사업 — APSS 가상 군집 설명",
   "institution": "NATO 통신정보국(NCIA)",
+  "org": [
+   "NATO"
+  ],
   "date": "상시 페이지 (2026-12-01 확인)",
   "kind": "해외 자료",
   "projects": [
@@ -1257,6 +1470,9 @@ window.ISR_SOURCES = [
   "id": "SRC-208",
   "title": "Planet, NATO APSS 첫 공개 계약 — SkySat 영상 공급",
   "institution": "SpaceNews",
+  "org": [
+   "SpaceNews"
+  ],
   "date": "2024-08-19",
   "kind": "해외 자료",
   "projects": [
@@ -1277,6 +1493,9 @@ window.ISR_SOURCES = [
   "id": "SRC-209",
   "title": "독일 SARah 위성군 — SAR-Lupe 대체 3기",
   "institution": "eoPortal",
+  "org": [
+   "eoPortal"
+  ],
   "date": "2025-04-12 (페이지 갱신)",
   "kind": "해외 자료",
   "projects": [
@@ -1296,6 +1515,9 @@ window.ISR_SOURCES = [
   "id": "SRC-210",
   "title": "독일 SARah 2·3호기 안테나 전개 회복",
   "institution": "heise online",
+  "org": [
+   "heise online"
+  ],
   "date": "2025-05-24",
   "kind": "해외 자료",
   "projects": [
@@ -1315,6 +1537,9 @@ window.ISR_SOURCES = [
   "id": "SRC-211",
   "title": "프랑스 CSO 광학 정찰위성 3기 체계",
   "institution": "프랑스 국립우주연구센터(CNES)",
+  "org": [
+   "프랑스 국립우주연구센터(CNES)"
+  ],
   "date": "2025-06-26 (페이지 갱신)",
   "kind": "해외 자료",
   "projects": [
@@ -1334,6 +1559,9 @@ window.ISR_SOURCES = [
   "id": "SRC-212",
   "title": "CSO-3 발사 — 아리안 6 첫 상업 비행",
   "institution": "Arianespace",
+  "org": [
+   "Arianespace"
+  ],
   "date": "2025-03-06",
   "kind": "해외 자료",
   "projects": [
@@ -1353,6 +1581,9 @@ window.ISR_SOURCES = [
   "id": "SRC-213",
   "title": "이탈리아 COSMO-SkyMed 1·2세대 SAR 체계",
   "institution": "이탈리아우주국(ASI)",
+  "org": [
+   "이탈리아우주국(ASI)"
+  ],
   "date": "상시 페이지 (2026-12-01 확인)",
   "kind": "해외 자료",
   "projects": [
@@ -1372,6 +1603,9 @@ window.ISR_SOURCES = [
   "id": "SRC-214",
   "title": "ICEYE 4세대 SAR 위성 — 최대 16cm 해상도",
   "institution": "ICEYE",
+  "org": [
+   "ICEYE"
+  ],
   "date": "2025-09-09",
   "kind": "기업 발표",
   "projects": [
@@ -1391,6 +1625,9 @@ window.ISR_SOURCES = [
   "id": "SRC-215",
   "title": "ICEYE, 2025년 11월까지 SAR 위성 62기 발사",
   "institution": "ICEYE",
+  "org": [
+   "ICEYE"
+  ],
   "date": "2025-11-29",
   "kind": "기업 발표",
   "projects": [
@@ -1410,6 +1647,9 @@ window.ISR_SOURCES = [
   "id": "SRC-216",
   "title": "미 NRO, 상용 레이더 영상 3사 계약 연장",
   "institution": "Breaking Defense",
+  "org": [
+   "Breaking Defense"
+  ],
   "date": "2025-12-04",
   "kind": "해외 자료",
   "projects": [
@@ -1429,6 +1669,9 @@ window.ISR_SOURCES = [
   "id": "SRC-217",
   "title": "Planet Labs FY2025 연차보고서(10-K) — 위성군·서비스 구조",
   "institution": "Planet Labs PBC · 미 증권거래위원회(SEC)",
+  "org": [
+   "Planet Labs"
+  ],
   "date": "2025-01-31 (회계연도 종료)",
   "kind": "기업 공시",
   "projects": [
@@ -1448,6 +1691,9 @@ window.ISR_SOURCES = [
   "id": "SRC-218",
   "title": "Maxar(현 Vantor) WorldView Legion 6기 완성",
   "institution": "Vantor(Maxar Intelligence)",
+  "org": [
+   "Vantor(맥사르)"
+  ],
   "date": "2025-02-04",
   "kind": "기업 발표",
   "projects": [
@@ -1467,6 +1713,9 @@ window.ISR_SOURCES = [
   "id": "SRC-219",
   "title": "BlackSky Gen-3 5호기 — 35cm급 영상과 AI 분석",
   "institution": "BlackSky",
+  "org": [
+   "BlackSky"
+  ],
   "date": "2026-09-14",
   "kind": "기업 발표",
   "projects": [
@@ -1486,6 +1735,9 @@ window.ISR_SOURCES = [
   "id": "SRC-220",
   "title": "NATO DIANA — 민간 딥테크 챌린지·액셀러레이터",
   "institution": "NATO",
+  "org": [
+   "NATO"
+  ],
   "date": "2026-11-25 (페이지 갱신)",
   "kind": "해외 자료",
   "projects": [
@@ -1505,6 +1757,9 @@ window.ISR_SOURCES = [
   "id": "SRC-221",
   "title": "미 국방부 Replicator 이니셔티브 — 배경과 현황(CRS)",
   "institution": "미 의회조사국(CRS)",
+  "org": [
+   "미 의회조사국(CRS)"
+  ],
   "date": "2026-01-21",
   "kind": "해외 자료",
   "projects": [
@@ -1524,6 +1779,9 @@ window.ISR_SOURCES = [
   "id": "SRC-222",
   "title": "영국 전략국방검토(SDR) 2025 — 우주·ISR 우선순위",
   "institution": "영국 국방부",
+  "org": [
+   "영국 국방부"
+  ],
   "date": "2025-06",
   "kind": "해외 자료",
   "projects": [
@@ -1543,6 +1801,9 @@ window.ISR_SOURCES = [
   "id": "SRC-223",
   "title": "영국 ISTARI 위성군과 우주능력 — RUSI 워크숍 정리",
   "institution": "영국왕립합동군사연구소(RUSI)",
+  "org": [
+   "영국왕립합동군사연구소(RUSI)"
+  ],
   "date": "2025-09-29",
   "kind": "해외 자료",
   "projects": [
@@ -1562,6 +1823,9 @@ window.ISR_SOURCES = [
   "id": "SRC-224",
   "title": "우크라이나 국방부–라인메탈–ICEYE, SAR 데이터 계약",
   "institution": "우크라이나 국방부",
+  "org": [
+   "우크라이나 국방부"
+  ],
   "date": "2024-11-12",
   "kind": "해외 자료",
   "projects": [
@@ -1581,6 +1845,9 @@ window.ISR_SOURCES = [
   "id": "SRC-225",
   "title": "이스라엘 Ofek-13 SAR 정찰위성 발사",
   "institution": "이스라엘 국방부",
+  "org": [
+   "이스라엘 국방부"
+  ],
   "date": "2023-03-29",
   "kind": "해외 자료",
   "projects": [
@@ -1599,6 +1866,9 @@ window.ISR_SOURCES = [
   "id": "SRC-226",
   "title": "한화시스템, 425 5호기 SAR 탑재체 공급 — 국산화 확대",
   "institution": "한화시스템",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2025-11-03",
   "kind": "기업 발표",
   "projects": [
@@ -1618,6 +1888,9 @@ window.ISR_SOURCES = [
   "id": "SRC-227",
   "title": "국방혁신 4.0 — AI 과학기술 강군 육성 개념",
   "institution": "국방부",
+  "org": [
+   "국방부"
+  ],
   "date": "상시 페이지 (2026-12-01 확인)",
   "kind": "정부 문서",
   "projects": [
@@ -1636,6 +1909,9 @@ window.ISR_SOURCES = [
   "id": "SRC-228",
   "title": "국방혁신 4.0 발표 — 전군 지휘관회의 보고",
   "institution": "연합뉴스",
+  "org": [
+   "연합뉴스"
+  ],
   "date": "2022-07-06",
   "kind": "언론 보도",
   "projects": [
@@ -1654,6 +1930,9 @@ window.ISR_SOURCES = [
   "id": "SRC-229",
   "title": "한화시스템–KAIST 인공위성연구소, 초소형 SAR 위성 협력 협약",
   "institution": "한화시스템",
+  "org": [
+   "한화시스템"
+  ],
   "date": "2022-10-24",
   "kind": "기업 발표",
   "kind_raw": "기업 협약 발표",
@@ -1673,6 +1952,10 @@ window.ISR_SOURCES = [
   "id": "SRC-230",
   "title": "HawkEye 360 Awarded NRO Commercial RF Capability Augmentation Contract",
   "institution": "HawkEye 360 / NRO",
+  "org": [
+   "HawkEye 360",
+   "미국 국가정찰국(NRO)"
+  ],
   "date": "2026-08-18",
   "kind": "기업 발표",
   "kind_raw": "기업 계약 발표",

@@ -102,7 +102,7 @@
     function y(v) { return m.t + ph - (v / maxY) * ph; }
     function fmt(v) { return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
 
-    var s = '<svg class="chart-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="425사업 2016년부터 2026년까지 연도별 확정 본예산과 결산 지출 막대그래프. 2020년 2,344.93억으로 정점, 2026년 510.35억으로 절반 이하. 막대를 선택하면 해당 연도의 수치를 표시함.">';
+    var s = '<svg class="chart-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="2016년부터 2026년까지 연도별 확정 본예산과 결산 지출 막대그래프. 2016~2017년은 국과연 연구개발 예산, 2018년부터 425사업. 2020년 2,344.93억으로 정점, 2026년 510.35억으로 절반 이하. 막대를 선택하면 해당 연도의 수치를 표시함.">';
 
     for (var t = 0; t <= maxY; t += 500) {
       s += '<line class="grid-line' + (t === 0 ? ' base' : '') + '" x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + y(t) + '" y2="' + y(t) + '"/>';
@@ -129,7 +129,7 @@
       s += '<text class="axis-text" x="' + cx + '" y="' + (m.t + ph + 17) + '" text-anchor="middle" style="font-size:10.5px">' + String(d.year).slice(2) + '</text>';
       s += '</g>';
     });
-    s += '<text class="axis-label" x="' + (W - m.r) + '" y="' + (m.t + ph + 33) + '" text-anchor="end">연도(20xx) · 원장 기준 2026-11-05</text>';
+    s += '<text class="axis-label" x="' + (W - m.r) + '" y="' + (m.t + ph + 33) + '" text-anchor="end">연도(20xx) · 원장 기준 2026-11-05 · 2016–17은 국과연 R&amp;D</text>';
 
     /* --- 핵심 2개년 콜아웃 (2020 정점 · 2026 축소) --- */
     function callout(year, text, boxW, align, cls) {
@@ -155,6 +155,8 @@
     host.innerHTML = s;
 
     var notes = {
+      2016: { t: '2016–2017년은 국과연 연구개발 예산이며 425사업(2131-310) 집계가 아님', src: ['SRC-036'] },
+      2017: { t: '2016–2017년은 국과연 연구개발 예산이며 425사업(2131-310) 집계가 아님', src: ['SRC-036'] },
       2023: { t: '국회 심의에서 시설공사 착수 지연을 반영해 13.70억 원을 줄임 · 정부안 917.65억 → 확정 903.95억', src: ['SRC-038', 'SRC-164'] },
       2025: { t: '결산 지출이 확정 본예산을 웃돌았으나 예산현액 1,310.28억 안에 들어감', src: ['SRC-037'] },
       2026: { t: '본예산만 확인되며 결산은 원장 기준일(2026-11-05)에 수록되지 않음', src: ['SRC-036', 'SRC-140'] }
