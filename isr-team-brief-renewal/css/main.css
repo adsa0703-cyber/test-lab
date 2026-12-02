@@ -1572,6 +1572,7 @@ a.use-link:hover { background: var(--accent-line); text-decoration: none; }
 .orb { display: block; width: 100%; max-width: 470px; height: auto; }
 
 /* 궤도 위성 — 타원 경로(animateMotion)를 따라 이동 ---------------------- */
+.sat-425 > g { filter: drop-shadow(0 0 4px rgba(3, 10, 22, .85)); }
 .sat-wings { filter: drop-shadow(0 0 3px rgba(96, 165, 250, .35)); }
 .sat-bus { filter: drop-shadow(0 1px 2px rgba(2, 8, 20, .65)); }
 .sat-blink, .micro-blink { animation: satBlink 2.8s ease-in-out infinite; }
