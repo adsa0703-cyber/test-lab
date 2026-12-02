@@ -6,7 +6,7 @@
 <title>개요 · 우주기반 감시정찰(ISR) 브리핑 — 425사업과 초소형위성체계</title>
 <meta name="description" content="425사업 1~5호기 전력화와 초소형위성체계, 군정찰위성-Ⅱ, 유럽·민간 상용 ISR 전환까지 2016–2036년 우주기반 감시정찰 흐름을 공개자료 92건으로 정리한 브리핑.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261202t">
+<link rel="stylesheet" href="css/main.css?v=20261202u">
 <script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
 (function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
 </script>
@@ -64,7 +64,7 @@
       </div>
 
       <div class="hero-visual">
-        <svg class="orb" viewBox="0 0 560 560" role="img" aria-label="지구 궤도 위에 425사업 EO/IR·SAR 위성과 초소형 군집위성이 도는 모습을 나타낸 개념 도해">
+        <svg class="orb" viewBox="0 0 560 560" role="img" aria-label="지구 궤도 위를 도는 425사업 EO/IR·SAR 위성과 초소형 군집위성, 지상체 교신을 나타낸 개념 도해">
           <defs>
             <radialGradient id="gGlobe" cx="36%" cy="28%" r="82%">
               <stop offset="0%" stop-color="#1E4E8F"/>
@@ -86,72 +86,159 @@
               <stop offset="45%" stop-color="#93C5FD" stop-opacity=".78"/>
               <stop offset="100%" stop-color="#60A5FA" stop-opacity=".12"/>
             </linearGradient>
+            <linearGradient id="gOrbitMicro" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#34D399" stop-opacity=".10"/>
+              <stop offset="45%" stop-color="#6EE7B7" stop-opacity=".60"/>
+              <stop offset="100%" stop-color="#34D399" stop-opacity=".10"/>
+            </linearGradient>
+            <linearGradient id="gPanel" x1="0" y1="0" x2="0.35" y2="1">
+              <stop offset="0%" stop-color="#3A6DA8"/>
+              <stop offset="48%" stop-color="#1B3F68"/>
+              <stop offset="100%" stop-color="#0B2140"/>
+            </linearGradient>
+            <linearGradient id="gDish" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#EAF3FF" stop-opacity=".92"/>
+              <stop offset="100%" stop-color="#7FA8D6" stop-opacity=".45"/>
+            </linearGradient>
+            <radialGradient id="gSatGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#7DD3FC" stop-opacity=".22"/>
+              <stop offset="55%" stop-color="#3B82F6" stop-opacity=".10"/>
+              <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gBeam" cx="50%" cy="0%" r="100%">
+              <stop offset="0%" stop-color="#A7D0FF" stop-opacity=".55"/>
+              <stop offset="55%" stop-color="#60A5FA" stop-opacity=".20"/>
+              <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+            </radialGradient>
             <pattern id="pDots" width="11" height="11" patternUnits="userSpaceOnUse">
               <circle cx="2.6" cy="2.6" r="1.05" fill="#9BD2FF" fill-opacity=".55"/>
             </pattern>
-            <clipPath id="clipGlobe"><circle cx="280" cy="280" r="150"/></clipPath>
+            <clipPath id="clipGlobe"><circle cx="280" cy="280" r="144"/></clipPath>
           </defs>
 
           <circle cx="280" cy="280" r="252" fill="url(#gGlow)"/>
           <circle cx="280" cy="280" r="206" fill="none" stroke="#3B82F6" stroke-opacity=".14" stroke-dasharray="1 7"/>
 
-          <!-- 지구본 -->
-          <circle cx="280" cy="280" r="150" fill="url(#gGlobe)" stroke="#7FB4F6" stroke-opacity=".38"/>
-          <g clip-path="url(#clipGlobe)">
-            <rect x="130" y="130" width="300" height="300" fill="url(#pDots)"/>
-            <g stroke="#9CC8F7" stroke-opacity=".18" fill="none" stroke-width="1">
-              <ellipse cx="280" cy="280" rx="150" ry="150"/>
-              <ellipse cx="280" cy="280" rx="112" ry="150"/>
-              <ellipse cx="280" cy="280" rx="58" ry="150"/>
-              <ellipse cx="280" cy="280" rx="150" ry="112"/>
-              <ellipse cx="280" cy="280" rx="150" ry="58"/>
-              <line x1="130" y1="280" x2="430" y2="280"/>
-            </g>
-            <circle cx="280" cy="280" r="150" fill="url(#gShade)"/>
-          </g>
-          <path d="M196 176a132 132 0 0 1 74 -48" fill="none" stroke="#EAF4FF" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
-
-          <!-- 궤도 3개 -->
-          <ellipse cx="280" cy="280" rx="232" ry="86" transform="rotate(-20 280 280)" fill="none" stroke="url(#gOrbit)" stroke-width="1.8"/>
-          <ellipse cx="280" cy="280" rx="208" ry="66" transform="rotate(24 280 280)" fill="none" stroke="#7DD3FC" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="2 7"/>
-          <ellipse cx="280" cy="280" rx="62" ry="212" transform="rotate(18 280 280)" fill="none" stroke="#A5B4FC" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2 6"/>
-
-          <!-- 위성 노드 -->
-          <g class="orb-node n-eo">
-            <circle cx="495" cy="233" r="13" fill="#60A5FA" fill-opacity=".16"/>
-            <circle cx="495" cy="233" r="4.6" fill="#DBEAFE"/>
-            <g transform="translate(495 233) rotate(-20)">
-              <rect x="-8.5" y="-4.6" width="17" height="9.2" rx="1.6" fill="#0B1D36" stroke="#BFDBFE" stroke-width="1.2"/>
-              <rect x="-16" y="-3.4" width="6" height="6.8" fill="#93C5FD" fill-opacity=".85"/>
-              <rect x="10" y="-3.4" width="6" height="6.8" fill="#93C5FD" fill-opacity=".85"/>
-              <circle cx="0" cy="0" r="1.9" fill="#93C5FD"/>
-            </g>
-          </g>
-          <g class="orb-node">
-            <circle cx="145" cy="262" r="10" fill="#34D399" fill-opacity=".16"/>
-            <circle cx="145" cy="262" r="3.4" fill="#A7F3D0"/>
-          </g>
-          <g class="orb-node">
-            <circle cx="163" cy="292" r="8" fill="#34D399" fill-opacity=".14"/>
-            <circle cx="163" cy="292" r="2.8" fill="#A7F3D0"/>
-          </g>
-          <g class="orb-node">
-            <circle cx="126" cy="236" r="7" fill="#34D399" fill-opacity=".12"/>
-            <circle cx="126" cy="236" r="2.4" fill="#A7F3D0"/>
-          </g>
-          <g class="orb-node">
+          <!-- 극궤도(지구 뒤) -->
+          <ellipse cx="280" cy="280" rx="62" ry="212" transform="rotate(18 280 280)" fill="none" stroke="#A5B4FC" stroke-opacity=".32" stroke-width="1.2" stroke-dasharray="2 6"/>
+          <g class="orb-node n-back">
             <circle cx="345" cy="78" r="9" fill="#A5B4FC" fill-opacity=".18"/>
             <circle cx="345" cy="78" r="3.2" fill="#DDD6FE"/>
           </g>
-          <g class="orb-node">
+          <g class="orb-node n-back">
             <circle cx="214" cy="481" r="8" fill="#A5B4FC" fill-opacity=".16"/>
             <circle cx="214" cy="481" r="2.8" fill="#DDD6FE"/>
           </g>
 
-          <!-- 지상체 링크 -->
-          <path d="M280 430v34" stroke="#60A5FA" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="3 5" fill="none"/>
-          <path d="M262 476h36l-6 12h-24z" fill="#0E2748" stroke="#93C5FD" stroke-opacity=".7" stroke-width="1.2" stroke-linejoin="round"/>
-          <circle cx="280" cy="499" r="2.2" fill="#93C5FD"/>
+          <!-- 지구본 -->
+          <circle cx="280" cy="280" r="144" fill="url(#gGlobe)" stroke="#7FB4F6" stroke-opacity=".38"/>
+          <g clip-path="url(#clipGlobe)">
+            <rect x="136" y="136" width="288" height="288" fill="url(#pDots)"/>
+            <g stroke="#9CC8F7" stroke-opacity=".18" fill="none" stroke-width="1">
+              <ellipse cx="280" cy="280" rx="144" ry="144"/>
+              <ellipse cx="280" cy="280" rx="108" ry="144"/>
+              <ellipse cx="280" cy="280" rx="56" ry="144"/>
+              <ellipse cx="280" cy="280" rx="144" ry="108"/>
+              <ellipse cx="280" cy="280" rx="144" ry="56"/>
+              <line x1="136" y1="280" x2="424" y2="280"/>
+            </g>
+            <circle cx="280" cy="280" r="144" fill="url(#gShade)"/>
+          </g>
+          <path d="M200 176a128 128 0 0 1 72 -46" fill="none" stroke="#EAF4FF" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
+
+          <!-- 궤도: 425(청) / 초소형 군집(민트) -->
+          <ellipse cx="280" cy="280" rx="234" ry="170" transform="rotate(-21 280 280)" fill="none" stroke="url(#gOrbit)" stroke-width="1.8"/>
+          <ellipse cx="280" cy="280" rx="214" ry="150" transform="rotate(28 280 280)" fill="none" stroke="url(#gOrbitMicro)" stroke-width="1.4" stroke-dasharray="6 6"/>
+
+          <!-- 지상체 · 데이터 링크 -->
+          <g class="ground-link" aria-hidden="true">
+            <path d="M280 424v62" stroke="#60A5FA" stroke-opacity=".9" stroke-width="1.3" stroke-dasharray="3 6" fill="none" class="ground-dash"/>
+            <path d="M259 486h42l-6 12h-30z" fill="#0E2748" stroke="#93C5FD" stroke-opacity=".85" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M280 470v16" stroke="#93C5FD" stroke-opacity=".8" stroke-width="1.4"/>
+            <circle cx="280" cy="492" r="3.2" fill="#93C5FD" fill-opacity=".95"/>
+            <ellipse cx="280" cy="492" rx="0" ry="0" fill="none" stroke="#93C5FD" stroke-opacity="0" stroke-width="1" class="gs-ping"/>
+          </g>
+          <!-- 425사업 정찰위성 (궤도 이동) -->
+          <g class="sat-425" aria-hidden="true">
+            <animateMotion dur="26s" begin="-3s" repeatCount="indefinite" rotate="auto" path="M 498.5 196.1 A 234 170 -21 1 1 61.5 363.9 A 234 170 -21 1 1 498.5 196.1"/>
+            <g transform="scale(1.14)">
+            <!-- 스캔 빔 -->
+            <g class="sat-beam">
+              <path d="M1 15L-14 64L32 64Z" fill="url(#gBeam)" opacity="1"/>
+              <path d="M10.5 22v40" stroke="#A5C8F5" stroke-opacity=".85" stroke-width="1" stroke-dasharray="3 5" class="beam-dash"/>
+            </g>
+            <!-- 위성 광휘 -->
+            <circle cx="2" cy="2" r="26" fill="url(#gSatGlow)" opacity=".8"/>
+            <!-- 태양전지판 -->
+            <g class="sat-wings">
+              <rect x="-40" y="-9.6" width="23.5" height="19.2" rx="1" fill="url(#gPanel)" stroke="#8FC0F0" stroke-width=".9"/>
+              <path d="M-34.2 -9.6v19.2M-28.4 -9.6v19.2M-22.6 -9.6v19.2M-40 0h23.5" stroke="#D6E9FF" stroke-width=".5" stroke-opacity=".45" fill="none"/>
+              <path d="M-40 -9.6h23.5" stroke="#EAF3FF" stroke-width="1" stroke-opacity=".9"/>
+              <path d="M-40 9.6h23.5" stroke="#5B86B8" stroke-width=".7" stroke-opacity=".7"/>
+              <rect x="16.5" y="-9.6" width="23.5" height="19.2" rx="1" fill="url(#gPanel)" stroke="#8FC0F0" stroke-width=".9"/>
+              <path d="M22.3 -9.6v19.2M28.1 -9.6v19.2M33.9 -9.6v19.2M16.5 0h23.5" stroke="#D6E9FF" stroke-width=".5" stroke-opacity=".45" fill="none"/>
+              <path d="M16.5 -9.6h23.5" stroke="#EAF3FF" stroke-width="1" stroke-opacity=".9"/>
+              <path d="M16.5 9.6h23.5" stroke="#5B86B8" stroke-width=".7" stroke-opacity=".7"/>
+              <rect x="-16.8" y="-1.8" width="5.8" height="3.6" fill="#A6C6E8"/>
+              <rect x="11" y="-1.8" width="5.8" height="3.6" fill="#A6C6E8"/>
+            </g>
+            <!-- 본체 -->
+            <g class="sat-bus">
+              <rect x="-2" y="-7.6" width="16" height="15.2" rx="2" fill="#1A3A61" stroke="#E8F2FF" stroke-width="1.1"/>
+              <rect x="0.4" y="-6.2" width="6" height="3.4" rx=".4" fill="#D8B45A" fill-opacity=".6" stroke="#F5DCA0" stroke-opacity=".8" stroke-width=".4"/>
+              <rect x="-1" y="-1.4" width="14" height="3.4" rx=".6" fill="#0B1E36" stroke="#7FA5CE" stroke-opacity=".55" stroke-width=".5"/>
+              <path d="M-2 -4.6h16" stroke="#9CC0E6" stroke-opacity=".4" stroke-width=".6"/>
+              <circle cx="10.3" cy="-4.4" r="1.1" fill="#93C5FD" fill-opacity=".85"/>
+              <!-- EO/IR 광학 탑재체 -->
+              <rect x="-11" y="6.6" width="7.8" height="9" rx="1.4" fill="#0E2643" stroke="#B9D4F2" stroke-width="1"/>
+              <ellipse cx="-7.1" cy="15.2" rx="3.2" ry="1.5" fill="#08192C" stroke="#7DD3FC" stroke-width="1"/>
+              <circle cx="-7.1" cy="15.2" r=".8" fill="#7DD3FC"/>
+              <!-- SAR 안테나(포물면) -->
+              <path d="M1.2 9.4Q10.8 28.2 20.4 9.4Z" fill="#2B5581" stroke="#BCD4EE" stroke-width=".9" stroke-linejoin="round"/>
+              <path d="M2 9.4Q10.8 12.6 19.6 9.4" fill="none" stroke="#EAF4FF" stroke-width="1.1" stroke-opacity=".6"/>
+              <ellipse cx="10.8" cy="9.4" rx="9.6" ry="2.6" fill="#0A1B30" fill-opacity=".92" stroke="#D3E6FB" stroke-width="1"/>
+              <path d="M10.8 12v7.4" stroke="#B9D4F2" stroke-width=".9"/>
+              <circle cx="10.8" cy="20.4" r="1.6" fill="#E6F1FF"/>
+              <!-- S밴드 안테나 -->
+              <path d="M6 -7.6v-6.4" stroke="#CFE3FB" stroke-width=".9"/>
+              <circle cx="6" cy="-15.2" r="1.7" fill="#A5C8F5" class="sat-blink"/>
+            </g>
+            </g>
+          </g>
+
+          <!-- 초소형 군집위성 4기 (궤도 이동) -->
+          <g class="orb-micro m-a" aria-hidden="true">
+            <animateMotion dur="16s" begin="0s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-13.5" y="-3.1" width="8" height="6.2" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="5.5" y="-3.1" width="8" height="6.2" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="-4.2" y="-3.7" width="8.4" height="7.4" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="-5.2" r="1.5" fill="#6EE7B7" class="micro-blink"/>
+          </g>
+          <g class="orb-micro m-b" aria-hidden="true">
+            <animateMotion dur="16s" begin="-1.05s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-3.6" y="-9.6" width="7.2" height="4" rx=".5" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-3.6" y="5.6" width="7.2" height="4" rx=".5" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-11" y="-3.4" width="7" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="4" y="-3.4" width="7" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-4" y="-4" width="8" height="8" rx="1.2" fill="#123A32" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="0" r="1.6" fill="#6EE7B7" fill-opacity=".9" class="micro-blink"/>
+          </g>
+          <g class="orb-micro m-c" aria-hidden="true">
+            <animateMotion dur="16s" begin="-2.1s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-12" y="-3" width="12" height="6" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <path d="M-9 -3v6M-6 -3v6M-3 -3v6" stroke="#6EE7B7" stroke-opacity=".55" stroke-width=".4"/>
+            <rect x="1.6" y="-4.2" width="7.6" height="8.4" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <path d="M5.4 -4.2v-4.6" stroke="#A7F3D0" stroke-width=".8"/>
+            <circle cx="5.4" cy="-9.6" r="1.4" fill="#6EE7B7" class="micro-blink"/>
+          </g>
+          <g class="orb-micro m-d" aria-hidden="true">
+            <animateMotion dur="16s" begin="-3.15s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-12.5" y="-3.4" width="9" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="4" y="-3.4" width="9" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="-3.6" y="-4" width="7.2" height="8" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="0" r="1.5" fill="#6EE7B7" fill-opacity=".85" class="micro-blink"/>
+          </g>
+
           <text x="280" y="524" text-anchor="middle" fill="#8FB4DE" font-size="10.5" font-family="monospace" letter-spacing="1.4">GROUND</text>
           <text x="280" y="40" text-anchor="middle" fill="#8FB4DE" font-size="10.5" font-family="monospace" letter-spacing="1.6">LEO · SSO</text>
         </svg>
@@ -458,6 +545,20 @@
   </div>
 </footer>
 
+<script>
+/* 모션 최소화(prefers-reduced-motion) 환경: 궤도 위성 애니메이션을 정지 상태로 고정 */
+(function () {
+  var orb = document.querySelector('.orb');
+  if (!orb || !orb.pauseAnimations) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function apply() {
+    if (mq.matches) { orb.pauseAnimations(); orb.setCurrentTime(0); }
+    else { orb.setCurrentTime(0); orb.unpauseAnimations(); }
+  }
+  apply();
+  if (mq.addEventListener) mq.addEventListener('change', apply);
+})();
+</script>
 <script src="js/site.js?v=20261202t"></script>
 </body>
 </html>
