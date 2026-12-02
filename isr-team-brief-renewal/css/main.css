@@ -1581,12 +1581,22 @@ a.use-link:hover { background: var(--accent-line); text-decoration: none; }
 .orb-micro.m-d .micro-blink { animation-delay: 2.1s; }
 @keyframes satBlink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
 
+/* 궤도 위성 이름표 — 같은 경로·주기에 rotate="0"으로 항상 수평 유지 -------- */
+.sat-tag { pointer-events: none; }
+.sat-tag rect { fill: rgba(5, 12, 24, .82); stroke: rgba(147, 197, 253, .40); stroke-width: .8; }
+.sat-tag text {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .02em; fill: #DCEBFF;
+  paint-order: stroke; stroke: rgba(3, 8, 18, .85); stroke-width: 2px; stroke-linejoin: round;
+}
+.sat-tag.tag-micro rect { fill: rgba(4, 20, 16, .84); stroke: rgba(110, 231, 183, .42); }
+.sat-tag.tag-micro text { fill: #BDF5DA; font-size: 10px; }
+
 .beam-dash { animation: dashFlow 1.2s linear infinite; }
 .ground-dash { animation: dashFlow .9s linear infinite; }
 @keyframes dashFlow { to { stroke-dashoffset: -36; } }
 
-.ground-link { animation: linkPulse 26s linear infinite -3s; }
-.gs-ping { animation: gsPing 26s linear infinite -3s; }
+.ground-link { animation: linkPulse 56s linear infinite -6.46s; }
+.gs-ping { animation: gsPing 56s linear infinite -6.46s; }
 @keyframes linkPulse { 0%, 20% { opacity: .32; } 27%, 33% { opacity: 1; } 40%, 100% { opacity: .32; } }
 @keyframes gsPing {
   0%, 25% { rx: 0; ry: 0; opacity: 0; }
