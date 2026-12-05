@@ -1870,3 +1870,44 @@ a.use-link:hover { background: var(--accent-line); text-decoration: none; }
 [data-theme="dark"] .gantt-milestone span { background: var(--surface); }
 [data-theme="dark"] .skip { background: var(--accent-dark); color: #07101F; }
 [data-theme="dark"] .hero { border-bottom-color: #16263F; }
+
+/* =====================================================================
+   2026-12-05 — AI·AX 거점 페이지 분리 부속
+   ① 상단 메뉴 6개(900~1100px) 한 줄 유지 ② 개요 03 브리핑 구성 6장 카드
+   ===================================================================== */
+
+/* ------------------- 상단 메뉴 6개: 좁은 PC 폭에서 한 줄 유지 ---------- */
+@media (max-width: 1100px) and (min-width: 901px) {
+  .topbar .wrap { gap: 12px; }
+  .nav { gap: 0; }
+  .nav a { padding: 7px 9px; font-size: 13px; }
+  .brand em { padding-left: 8px; font-size: 11.5px; }
+}
+@media (max-width: 1010px) and (min-width: 901px) {
+  .topbar-tools { gap: 6px; }
+  .theme-toggle { padding: 6px 9px; }
+  .theme-toggle .tt-label { display: none; }
+}
+
+/* ------------------- 개요 03 브리핑 구성: 6개 페이지 카드 ------------- */
+.scope-six { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.scope-six > * { min-width: 0; }
+.linkcard .meta {
+  font-family: var(--mono); font-size: 10.8px; color: var(--ink-4);
+  letter-spacing: -.01em; margin-top: 7px; line-height: 1.5;
+}
+.linkcard.cur {
+  background: var(--bg-soft); border-color: var(--line-strong);
+  box-shadow: none; cursor: default; display: block;
+  border-radius: var(--radius); padding: 18px 18px 16px;
+}
+.linkcard.cur .go { color: var(--ink-3); }
+@media (max-width: 900px) {
+  .scope-six { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .scope-six { grid-template-columns: 1fr; }
+}
+
+/* 현재 페이지 카드: 누를 수 있지만 강조 이동 효과는 끔 */
+a.linkcard.cur:hover { transform: none; border-color: var(--line-strong); box-shadow: none; }

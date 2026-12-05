@@ -111,8 +111,27 @@
   var mbody = document.getElementById('modal-body');
   var lastFocus = null;
 
-  /* 옛 판본의 영역 코드(3-1~4-5)를 현재 페이지·장표 이름과 링크로 바꾼다 */
+  /* uses 문자열의 영역 이름을 실제 페이지·장표 링크로 바꾼다.
+     (옛 판본의 코드 2-3·3-1~4-5도 함께 받는다) */
   var USE_MAP = {
+    '개요 ② 체계 구조': ['개요 ② 체계 구조', 'index.html#structure'],
+    'ISR History 전체': ['ISR History 전체', 'history.html'],
+    'ISR History ① 정책': ['ISR History ① 정책', 'history.html#policy'],
+    'ISR History ② 획득': ['ISR History ② 획득', 'history.html#acq'],
+    'ISR History ③ 예산': ['ISR History ③ 예산', 'history.html#budget'],
+    'ISR History ④ 타임라인': ['ISR History ④ 타임라인', 'history.html#events'],
+    'ISR History ⑤ 주체': ['ISR History ⑤ 주체', 'history.html#actors'],
+    'ISR History ⑥ 성과·한계': ['ISR History ⑥ 성과·한계', 'history.html#outcomes'],
+    'Future ISR ① 로드맵': ['Future ISR ① 로드맵', 'future.html#plan'],
+    'Future ISR ② 제도·조달': ['Future ISR ② 제도·조달', 'future.html#institution'],
+    'Future ISR ③ 유럽·민간 ISR': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
+    'Future ISR ④ 시나리오': ['Future ISR ④ 시나리오', 'future.html#scenarios'],
+    'Future ISR ⑤ 정책 제언': ['Future ISR ⑤ 정책 제언', 'future.html#recommendations'],
+    'AI·AX 거점 ① AI·데이터 병목': ['AI·AX 거점 ① AI·데이터 병목', 'ax-hub.html#bottleneck'],
+    'AI·AX 거점 ② 학습데이터·검증': ['AI·AX 거점 ② 학습데이터·검증', 'ax-hub.html#data-eval'],
+    'AI·AX 거점 ③ AX 거점·적용안': ['AI·AX 거점 ③ AX 거점·적용안', 'ax-hub.html#ax-hub'],
+    'AI·AX 거점 ④ 1년 시범·제언': ['AI·AX 거점 ④ 1년 시범·제언', 'ax-hub.html#pilot'],
+    /* 옛 판본 영역 코드 */
     '2-3': ['개요 ② 체계 구조', 'index.html#structure'],
     '2-4': ['개요 ② 체계 구조', 'index.html#structure'],
     '3 History': ['ISR History 전체', 'history.html'],
@@ -125,18 +144,12 @@
     '4-1': ['Future ISR ① 로드맵', 'future.html#plan'],
     '4-2': ['Future ISR ② 제도·조달', 'future.html#institution'],
     '4-3': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
-    '4-4': ['Future ISR ④ AI·데이터 병목', 'future.html#tech'],
-    '4-5': ['Future ISR ⑥ 시나리오', 'future.html#scenarios'],
-    '4-6': ['Future ISR ⑦ 정책 제언', 'future.html#recommendations'],
-    'Future ISR ③': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
-    'Future ISR ④': ['Future ISR ④ AI·데이터 병목', 'future.html#tech'],
-    'Future ISR ⑤': ['Future ISR ⑤ AX 거점·적용안', 'future.html#ax-hub'],
-    'Future ISR ⑥': ['Future ISR ⑥ 시나리오', 'future.html#scenarios'],
-    'Future ISR ⑦': ['Future ISR ⑦ 정책 제언', 'future.html#recommendations']
+    '4-4': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
+    '4-5': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global']
   };
   function usesHtml(u) {
     var seen = {}, out = [];
-    String(u).split(/[,·]/).forEach(function (x) {
+    String(u).split(',').forEach(function (x) {
       var t = x.trim();
       var m = USE_MAP[t];
       if (!m || seen[m[0]]) return;

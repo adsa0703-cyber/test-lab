@@ -19,7 +19,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "3호기 발사와 초기 교신 시점의 근거다. 전력화 여부는 이후 정부 평가의 2·3호기 기록과 함께 읽는다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "정부 발표"
  },
  {
@@ -40,7 +40,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "최초 획득전략과 운용 가정이 붙은 평균 재방문 설명을 확인할 수 있다. 특정 날짜·지역에서 2시간마다 실제 촬영했다는 측정 자료는 따로 필요하다.",
-  "uses": "5-3",
+  "uses": "",
   "kind_raw": "정부 발표"
  },
  {
@@ -61,7 +61,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "이번에 확보한 2017년 공모의 게시·마감일과 절차를 확인할 수 있다. 최초 RFP의 실제 수령일, 업체 선정 통지일, 최종 계약 체결일은 별도 자료가 필요하다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "공모"
  },
  {
@@ -82,7 +82,7 @@ window.ISR_SOURCES = [
   "status": "직접 공시 · 한국거래소 지상체 계약 1·3·5·6·8항",
   "access": "public",
   "limits": "425 지상체의 계약자·범위·계약일을 입증한다. 같은 해의 소형 SAR 본체 연구시제 계약, 2023년 초소형 군지상체 계약과 사업을 구분할 수 있다.",
-  "uses": "3-5",
+  "uses": "ISR History ⑤ 주체",
   "kind_raw": "기업 공시"
  },
  {
@@ -103,7 +103,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "쎄트렉아이와 국과연 간 다년도 지상체 계약의 부가가치세 제외 금액이다. 회계연도별 집행액과는 집계 범위가 다르다.",
-  "uses": "3-5",
+  "uses": "ISR History ⑤ 주체",
   "kind_raw": "계약금액 정정공시"
  },
  {
@@ -125,7 +125,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "군의 SAR 정찰위성이 처음 궤도에 오른 시점과 초기 교신을 확인할 수 있다. 후속 임무 시험과 전력화 시기는 정부 평가 기록으로 확인한다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "정부 발표"
  },
  {
@@ -147,7 +147,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "4호기의 발사·초기 교신 시점에 사용할 수 있다. 이후 전력화와 2026년 운용 중단 관련 기록은 각각 연간 자체평가와 해당 시점의 보도를 따로 인용한다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "정부 발표"
  },
  {
@@ -168,7 +168,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "KAI가 맡은 K모델의 계약과 시험 계획을 설명한다. 한화시스템 검증모델의 계약, 후속 군집위성의 우선협상·본계약과 구분하며 실제 비행시험 결과는 후속 문서를 확인해야 한다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "기업 계약 발표"
  },
  {
@@ -191,7 +191,7 @@ window.ISR_SOURCES = [
   "status": "공식 회의 메타데이터 직접 · 2023-05-30 의결, 별첨 본문 미열람",
   "access": "public",
   "limits": "연간 계획의 계속 투자 대상이다. 이 문단만으로 사업별 연간 집행액은 계산할 수 없다.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책",
   "kind_raw": "정부 계획"
  },
  {
@@ -212,7 +212,7 @@ window.ISR_SOURCES = [
   "status": "직접 본문 · 제94회 제1호 안건과 질의응답",
   "access": "public",
   "limits": "전략 변경을 의결한 시점이다. 부품별 국산화 실적은 개별 계약·결과 자료가 필요하다.",
-  "uses": "3-4",
+  "uses": "ISR History ④ 타임라인",
   "kind_raw": "정부 브리핑"
  },
  {
@@ -233,7 +233,7 @@ window.ISR_SOURCES = [
   "status": "직접 본문 · 탈레스 발표 첫 4문단, 계약 상대·범위",
   "access": "public",
   "limits": "계약 당사자가 발표한 참여 범위다. 전체 위성의 부품별 국산화율 산정 근거는 없다.",
-  "uses": "3-5",
+  "uses": "ISR History ⑤ 주체",
   "kind_raw": "기업 발표"
  },
  {
@@ -254,7 +254,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "본체 연구시제 범위로 한정한다. 체계·탑재체 업체별 총괄 분담과 2023년 민간 발사 위성의 직접 계보는 미확인이다.",
-  "uses": "2-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR, AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "기업 공시"
  },
  {
@@ -275,7 +275,7 @@ window.ISR_SOURCES = [
   "status": "직접 원표 · 인쇄 96·313쪽(PDF 110·327쪽), 정부안/확정과 감액 사유",
   "access": "public",
   "limits": "국회 심의 중 감액한 이유다. 결산의 현액·집행 차이 전체의 사유로 확대할 수 없다.",
-  "uses": "3-3",
+  "uses": "ISR History ③ 예산",
   "kind_raw": "국회 예산 심의"
  },
  {
@@ -296,7 +296,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "발사·초기 교신 시점의 성과다. 전투용 적합 판정은 이듬해 기록에 따른다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "정부 발표"
  },
  {
@@ -317,7 +317,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "2시간은 5기 전력화를 조건으로 제시한 재방문 능력이다. 개별 표적의 실제 관측 간격이나 관측 요청부터 영상 수신·판독까지 걸리는 시간을 실측한 값은 이 문서에 없다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "기관 평가"
  },
  {
@@ -339,7 +339,7 @@ window.ISR_SOURCES = [
   "status": "기존 기록 확인 · 정부업무평가포털 원문 요청 시간 초과",
   "access": "public",
   "limits": "과거 사건의 공식 실적이다. 개별 위성의 오늘 운용 상태·영상 품질은 별도로 확인해야 한다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "정부 실적"
  },
  {
@@ -360,7 +360,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "후속 복구·현재 운용 여부 미확인. 모든 군 정찰위성의 상태로 일반화할 수 없다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "취재 보도"
  },
  {
@@ -381,7 +381,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "당시의 판정과 발표를 기록한다. 이후 현재 가동률을 제공하는 문서는 아니다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "정부 발표"
  },
  {
@@ -402,7 +402,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "기술 로드맵의 단계만으로 특정 사업의 승인일이나 전력화 연도를 정할 수 없다.",
-  "uses": "4-1",
+  "uses": "ISR History ⑤ 주체, AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "정부 기술기획"
  },
  {
@@ -423,7 +423,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "납품기한은 해당 물품조달 조건이다. 해당 날짜의 전체 위성군 운용 개시나 실제 납품을 의미하지 않는다.",
-  "uses": "4-1",
+  "uses": "Future ISR ① 로드맵",
   "kind_raw": "조달 공고"
  },
  {
@@ -444,7 +444,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 공시 기록 확인 · DART 뷰어 본문은 열지 못함",
   "access": "public",
   "limits": "2026-11-07 확인 범위에서 후속 본계약 원문을 확보하지 못했다. 우선협상 단계로 표기하고 제시 금액은 확정 계약액으로 쓰지 않는다.",
-  "uses": "4-1",
+  "uses": "Future ISR ① 로드맵",
   "kind_raw": "기업 공시"
  },
  {
@@ -465,7 +465,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "확인일의 공식 진행 화면에는 국방위원회 회부가 표시된다. 해당 법안이 특정 위성영상 계약을 승인했다는 해석은 보류한다.",
-  "uses": "4-2",
+  "uses": "Future ISR ② 제도·조달",
   "kind_raw": "국회 의안"
  },
  {
@@ -486,7 +486,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 기록 확인 · NRO PDF 403(자동 요청 차단)",
   "access": "public",
   "limits": "계약 사례는 광학영상에 관한 것이다. 국내 우선공급권·비용·SAR 성능은 별도 근거가 필요하다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 기관 발표"
  },
  {
@@ -507,7 +507,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "기업 시연 범위다. 군 시험평가 합격, 독립 시험의 오경보율·정확도, 전력화 근거는 확인하지 못했다.",
-  "uses": "4-4",
+  "uses": "AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "기업 시연 발표"
  },
  {
@@ -529,7 +529,7 @@ window.ISR_SOURCES = [
   "status": "직접 본문 · DIU 2023-08-03, xView3 결과의 SeaVision 통합",
   "access": "public",
   "limits": "해양 불법어업 감시 사례다. 한국군 영상의 탐지율과 실제 전투 임무의 효과는 별도 평가 대상이다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 기관 발표"
  },
  {
@@ -550,7 +550,7 @@ window.ISR_SOURCES = [
   "status": "기존 검증위성 계약 카드와 KAI의 별도 계약 기록을 읽음. 한화 공식 본문 요청은 시간 초과.",
   "access": "public",
   "limits": "한 회사의 검증위성 계약을 근거로 상위 사업 전체의 0.5m 성능, SAR 40기·EO 4기의 확정 배치, 30분 재방문 달성 여부를 판단할 수 없다.",
-  "uses": "2-3",
+  "uses": "개요 ② 체계 구조",
   "kind_raw": "기업 계약 발표"
  },
  {
@@ -571,7 +571,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "위성영상 이용과 지상시설 운영을 한 계약에 묶는 해외 사례로 비교할 수 있다. 한국의 계약 단가·재배포 권리·우선공급 조건은 국내 계약에서 별도로 확인해야 한다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정부 계약"
  },
  {
@@ -592,7 +592,7 @@ window.ISR_SOURCES = [
   "status": "발사 기록 대조 · 기관 페이지 시간 초과, 첨부 제한",
   "access": "public",
   "limits": "마지막 위성이 우주에 도달한 시점을 확인할 수 있다. 5호기의 운용시험 종료와 전력화 시점은 이듬해 정부 실적 기록에서 확인한다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "기관 발표"
  },
  {
@@ -613,7 +613,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "전체 사업의 다년도 규모·참여 구조·발표 당시 일정을 설명한다. 2026년 실제 발사, 확정 위성 수와 재방문 성능을 판단하려면 후속 집행·시험 기록이 필요하다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "기관 발표"
  },
  {
@@ -634,7 +634,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "군지상체라는 하위 계약의 범위와 금액을 확인할 수 있다. 총사업비·연간 집행액과는 집계 단위가 다르며, 실제 영상 전달 시간은 운용 실적으로 측정해야 한다.",
-  "uses": "2-4",
+  "uses": "개요 ② 체계 구조",
   "kind_raw": "기업 발표"
  },
  {
@@ -655,7 +655,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "목업 공개와 개발 목표 발표에 한정. 실제 성능·배치 여부 미확인.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR, AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "기업 발표"
  },
  {
@@ -676,7 +676,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "당해 연도 단독 사업 원표다. 총사업비·개별 위성 계약액은 별도 범위다.",
-  "uses": "3-3",
+  "uses": "ISR History ③ 예산",
   "kind_raw": "재정 원표"
  },
  {
@@ -697,7 +697,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "세출예산현액은 당해 연도 지출 가능한 한도다. 결산 미공개 연도의 빈칸을 0으로 계산하지 않는다.",
-  "uses": "3-3",
+  "uses": "ISR History ③ 예산",
   "kind_raw": "재정 원표"
  },
  {
@@ -718,7 +718,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "2023년 12월 정부가 설명한 운용 구상과 사업 착수 시점을 뒷받침한다. 2021년 국회 질의 내용이나 두 체계의 통합운용 실적을 확인하려면 별도 기록이 필요하다.",
-  "uses": "2-3·3-2",
+  "uses": "개요 ② 체계 구조, ISR History ② 획득",
   "kind_raw": "기관 발표"
  },
  {
@@ -739,7 +739,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "상세설계 검토에 도달한 시점과 다음 개발 단계를 확인할 수 있다. 검증위성의 실제 발사와 궤도 시험 결과는 별도 이정표다.",
-  "uses": "2-3·3-2",
+  "uses": "개요 ② 체계 구조, ISR History ② 획득",
   "kind_raw": "기관 발표"
  },
  {
@@ -760,7 +760,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "개발사의 기술 경로에 대한 설명이다. 15cm급 위성의 궤도 실측이나 다른 기관의 LIGSAT 성능과 연결하지 않는다.",
-  "uses": "2-3·4-4",
+  "uses": "AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "기업 기술 로드맵"
  },
  {
@@ -781,7 +781,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "두 호기의 전력화가 이뤄진 기간을 함께 확인할 수 있다. 각 호기의 정확한 전력화일이나 개별 전투용 적합 판정일은 이 묶음 기록으로 확정할 수 없다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "정부 평가"
  },
  {
@@ -802,7 +802,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "두 날짜는 개별 적합 판정일이다. 정부업무평가가 제시하는 전력화 실적은 두 호기를 묶은 기간이다.",
-  "uses": "3-6",
+  "uses": "ISR History ⑥ 성과·한계",
   "kind_raw": "합참 시험평가부 취재 기사"
  },
  {
@@ -823,7 +823,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "공식 예산 설명자료에 회고된 사업 초기 경위와 대상 범위를 확인할 수 있다. 한 기간으로 묶어 쓴 두 조사의 개별 착수·종료일은 구분되지 않는다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "정부 사업설명서"
  },
  {
@@ -844,7 +844,7 @@ window.ISR_SOURCES = [
   "status": "문헌 카드와 인용 대목 대조. 외부 원문 직접 재대조 안 함",
   "access": "public",
   "limits": "2017년 방사청 일반회계 425 단독 사업의 결산이다. 표의 백만원 단위 값을 억원으로 환산했다.",
-  "uses": "3-4",
+  "uses": "ISR History ④ 타임라인",
   "kind_raw": "국회 결산 심사보고서"
  },
  {
@@ -865,7 +865,7 @@ window.ISR_SOURCES = [
   "status": "자료실 등록 기록의 문헌 분류와 쪽수까지 확인함. 원기관 PDF는 다시 열지 않음.",
   "access": "public",
   "limits": "자료실 등록 기록의 문헌 분류와 쪽수까지 확인함. 원기관 PDF는 다시 열지 않음.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책",
   "kind_raw": "장기 기술정책"
  },
  {
@@ -886,7 +886,7 @@ window.ISR_SOURCES = [
   "status": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
   "access": "public",
   "limits": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책, AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "정부 기본계획 발간본"
  },
  {
@@ -907,7 +907,7 @@ window.ISR_SOURCES = [
   "status": "기존 조사 기록 05:S044와 계약·발행일을 대조함. 2018년 KRX 공시 URL은 응답 없음.",
   "access": "public",
   "limits": "등록 기록과 발표자료를 확인함. KRX 당시 공시 본문 재요청은 응답 없음. 후속 정정공시 SRC-034와 판본 구별.",
-  "uses": "3-2·3-5",
+  "uses": "ISR History ② 획득, ISR History ⑤ 주체",
   "kind_raw": "기업 계약 공시"
  },
  {
@@ -928,7 +928,7 @@ window.ISR_SOURCES = [
   "status": "직접 본문 · 제110회 425 협상과 C4I 3월 선정 문단",
   "access": "public",
   "limits": "425 LIG 최초 선정일 2017-12 또는 2018-01을 이 문서만으로 확정할 수 없다.",
-  "uses": "3-2",
+  "uses": "ISR History ② 획득",
   "kind_raw": "공식 심의·브리핑"
  },
  {
@@ -949,7 +949,7 @@ window.ISR_SOURCES = [
   "status": "직접 원표 · 인쇄 407쪽(PDF 423쪽) 425 행의 정부안/확정",
   "access": "public",
   "limits": "2026 예산현액·집행을 이 문서로 확인할 수 없다.",
-  "uses": "3-3",
+  "uses": "ISR History ③ 예산",
   "kind_raw": "예산 심의 결과"
  },
  {
@@ -970,7 +970,7 @@ window.ISR_SOURCES = [
   "status": "기존 기록 확인 · 방위사업청 원문 URL 본문 접근 실패",
   "access": "public",
   "limits": "해당 의결 당시의 공식 계획이며 집행완료·운용실적·확정 후속연도예산이 아니다.",
-  "uses": "4-1",
+  "uses": "Future ISR ① 로드맵",
   "kind_raw": "공식 심의·브리핑"
  },
  {
@@ -992,7 +992,7 @@ window.ISR_SOURCES = [
   "status": "기존 조사 기록·03B 편집 원고와 대조함. 기관 첨부 본문은 이번에 다시 열지 않음.",
   "access": "public",
   "limits": "연도별 투자 방향을 보여 준다. 개별 사업의 예산 배분과 완료 실적을 뜻하지 않는다.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책",
   "kind_raw": "연도별 시행계획"
  },
  {
@@ -1013,7 +1013,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1034,7 +1034,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1055,7 +1055,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1076,7 +1076,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1097,7 +1097,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1118,7 +1118,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1139,7 +1139,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1160,7 +1160,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1181,7 +1181,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1203,7 +1203,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1224,7 +1224,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1245,7 +1245,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1266,7 +1266,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1287,7 +1287,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "개별 기록의 문서 범위와 인용 대목에 한정",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "공개 문헌"
  },
  {
@@ -1308,7 +1308,7 @@ window.ISR_SOURCES = [
   "status": "기존 판본의 등록 기록을 확인함 · 외부 원문 재검증은 하지 않음",
   "access": "public",
   "limits": "파견을 명시한 대목에는 425사업 번호가 없다. 기관 간 인력교류의 사례로 한정한다.",
-  "uses": "3 History",
+  "uses": "ISR History 전체",
   "kind_raw": "정책 문헌"
  },
  {
@@ -1331,7 +1331,7 @@ window.ISR_SOURCES = [
   "status": "집행위 공식 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "전략의 방향과 발표일을 확인한다. 회원국별 예산 배분이나 개별 위성사업 집행액은 이 문서 범위가 아니다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책 문서"
  },
  {
@@ -1353,7 +1353,7 @@ window.ISR_SOURCES = [
   "status": "EUR-Lex PDF 직접 확인 · 2026-12-01 202(EUR-Lex 처리 응답)",
   "access": "public",
   "limits": "정책 선언문이다. 개별 사업의 계약·집행 실적이 아니다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책 문서"
  },
  {
@@ -1375,7 +1375,7 @@ window.ISR_SOURCES = [
   "status": "집행위 공식 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "기금 전체 규모다. 우주 분야에 배정된 금액은 연도별 작업계획을 따로 확인해야 한다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 제도·예산"
  },
  {
@@ -1397,7 +1397,7 @@ window.ISR_SOURCES = [
   "status": "집행위 페이지 직접 확인 · 2026-12-01 점검 시 429(일시 제한), 브라우저 열람 가능",
   "access": "public",
   "limits": "프로그램 전체 예산이다. 군 감시정찰 전용 예산이 아니며 회원국 국방예산과 합산할 수 없다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 제도·예산"
  },
  {
@@ -1419,7 +1419,7 @@ window.ISR_SOURCES = [
   "status": "NATO 공식 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "회원국 출연 총액(상당액)이며 NATO가 위성을 직접 소유·운용하는 사업이 아니다. 개별 계약 규모는 비공개다.",
-  "uses": "4-3,4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책·사업"
  },
  {
@@ -1441,7 +1441,7 @@ window.ISR_SOURCES = [
   "status": "NATO PDF 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "2023년 2월 기준 문서다. 이후 참여국·출연액은 NATO 현황 페이지(19개국·10억 달러 상당)로 갱신해 읽는다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책 문서"
  },
  {
@@ -1463,7 +1463,7 @@ window.ISR_SOURCES = [
   "status": "검색 색인 본문 확인 · 자동 요청 403(브라우저 열람 필요)",
   "access": "public",
   "limits": "기관 소개 페이지다. 계약·예산 수치는 담고 있지 않다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 기관 페이지"
  },
  {
@@ -1486,7 +1486,7 @@ window.ISR_SOURCES = [
   "status": "보도 본문 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "계약 금액은 비공개다. 17개국·10억 달러는 2024년 8월 보도 시점 값이며 NATO 현황 페이지는 19개국으로 갱신됐다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 보도"
  },
  {
@@ -1508,7 +1508,7 @@ window.ISR_SOURCES = [
   "status": "페이지 본문 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "위성·지상국 구성과 발사일 중심이다. 실제 관측 성능 수치는 공개되지 않았다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 사업 자료"
  },
  {
@@ -1530,7 +1530,7 @@ window.ISR_SOURCES = [
   "status": "보도 본문 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "사업 규모(12억 유로)는 언론 보도 값이며 정부 계약 공고로 재확인하지 않았다. 성능 회복의 운용 검증 결과는 별도다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 보도"
  },
  {
@@ -1552,7 +1552,7 @@ window.ISR_SOURCES = [
   "status": "CNES 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "임무 구분·발사일 중심이다. 해상도 등 성능 수치는 공개 범위가 제한적이다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 사업 자료"
  },
  {
@@ -1574,7 +1574,7 @@ window.ISR_SOURCES = [
   "status": "발사사 공식 보도자료 직접 확인 · 2026-12-01 링크 유효",
   "access": "public",
   "limits": "발사 사실과 임무 개요다. CSO 영상의 성능·공유 조건은 별도 문서다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 발사 발표"
  },
  {
@@ -1596,7 +1596,7 @@ window.ISR_SOURCES = [
   "status": "ASI 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "위성 수·발사일·겸용 구조 중심이다. 상업 판매 실적·단가는 별도다.",
-  "uses": "4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 사업 자료"
  },
  {
@@ -1618,7 +1618,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "기업의 자체 성능 주장이다. 독립 검보정·군 운용시험 결과가 아니며 '15분 이내'는 조건부 표현이다.",
-  "uses": "4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "민간 기업 발표"
  },
  {
@@ -1640,7 +1640,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "누적 발사 수이며 현재 운용 중인 위성 수와 같지 않다. 정부 전용 임무의 계약 조건은 비공개다.",
-  "uses": "4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "민간 기업 발표"
  },
  {
@@ -1662,7 +1662,7 @@ window.ISR_SOURCES = [
   "status": "검색 색인 본문 확인 · 자동 요청 403(브라우저 열람 필요)",
   "access": "public",
   "limits": "계약 금액은 비공개(예산 기밀)다. 연장 기간과 기업 목록만 확인된다.",
-  "uses": "4-3,4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 보도"
  },
  {
@@ -1684,7 +1684,7 @@ window.ISR_SOURCES = [
   "status": "공시 원문 확인 · 자동 요청 403(SEC 봇 차단, 브라우저 열람)",
   "access": "public",
   "limits": "기업 공시다. 정부 계약별 공급 조건과 군 활용 실적은 담고 있지 않다.",
-  "uses": "4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "민간 기업 공시"
  },
  {
@@ -1706,7 +1706,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "기업 자체 산정치다. 재방문 횟수는 위도·관측각 조건에 따라 달라진다.",
-  "uses": "4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "민간 기업 발표"
  },
  {
@@ -1728,7 +1728,7 @@ window.ISR_SOURCES = [
   "status": "검색 색인 본문 확인 · 자동 요청 403(브라우저 열람 필요)",
   "access": "public",
   "limits": "기업 발표다. 자동탐지 정확도·오경보율은 공개되지 않았다.",
-  "uses": "4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "민간 기업 발표"
  },
  {
@@ -1750,7 +1750,7 @@ window.ISR_SOURCES = [
   "status": "NATO 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "제도·프로그램 개요다. 한국 기업의 참여 실적이나 조달 성과는 별도다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 제도"
  },
  {
@@ -1772,7 +1772,7 @@ window.ISR_SOURCES = [
   "status": "검색 색인 본문 확인 · 자동 요청 403(브라우저 열람 필요)",
   "access": "public",
   "limits": "무인체계 중심 사례다. 우주 감시정찰 사업과 같지 않으며 목표와 실적의 차이를 보여주는 참고 사례다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책 자료"
  },
  {
@@ -1794,7 +1794,7 @@ window.ISR_SOURCES = [
   "status": "정부 PDF 확인(개요·우주 항목) · 2026-12-01 링크 유효",
   "access": "public",
   "limits": "전략 문서다. 예산 배정·사업 착수는 후속 국방투자계획에 달려 있다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정책 문서"
  },
  {
@@ -1816,7 +1816,7 @@ window.ISR_SOURCES = [
   "status": "연구기관 페이지 직접 확인 · 2026-12-01 링크 유효",
   "access": "public",
   "limits": "워크숍 요약이며 정부 공식 예산서가 아니다. '약 50억 파운드'는 영국 측 추정치다.",
-  "uses": "4-3,4-4",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 연구기관 자료"
  },
  {
@@ -1838,7 +1838,7 @@ window.ISR_SOURCES = [
   "status": "우크라이나 국방부 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "계약 금액·기간은 공개되지 않았다. 전장 효과의 정량 평가는 별도 검증이 필요하다.",
-  "uses": "4-3,4-5",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정부 발표"
  },
  {
@@ -1859,7 +1859,7 @@ window.ISR_SOURCES = [
   "status": "이스라엘 국방부 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "발사·운용 주체 중심이다. 해상도·재방문 등 성능은 공개되지 않았다.",
-  "uses": "4-3",
+  "uses": "Future ISR ③ 유럽·민간 ISR",
   "kind_raw": "해외 정부 발표"
  },
  {
@@ -1881,7 +1881,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "공급 기업의 발표다. 국산화율 수치와 관측 횟수는 정부 시험평가 결과가 아니다.",
-  "uses": "3-5,3-6",
+  "uses": "ISR History ⑤ 주체, ISR History ⑥ 성과·한계",
   "kind_raw": "기업 발표"
  },
  {
@@ -1902,7 +1902,7 @@ window.ISR_SOURCES = [
   "status": "국방부 페이지 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "개념 소개다. 감시정찰 사업별 예산·일정은 담고 있지 않다.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책",
   "kind_raw": "정부 정책 페이지"
  },
  {
@@ -1923,7 +1923,7 @@ window.ISR_SOURCES = [
   "status": "보도 본문 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "발표 당시 계획 보도다. 실제 조직·예산 집행 결과는 후속 자료로 확인해야 한다.",
-  "uses": "3-1",
+  "uses": "ISR History ① 정책",
   "kind_raw": "언론 보도"
  },
  {
@@ -1946,7 +1946,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "협약 단계이며 계약·개발 성과가 아니다. 대학·연구소의 역할 범위는 이 발표 범위에서만 확인된다.",
-  "uses": "3-5"
+  "uses": "ISR History ⑤ 주체"
  },
  {
   "id": "SRC-230",
@@ -1968,7 +1968,7 @@ window.ISR_SOURCES = [
   "status": "기업 보도자료 직접 확인 · 2026-12-01 HTTP 200",
   "access": "public",
   "limits": "기업 발표다. 계약 금액·기간·위성 수는 공개되지 않았고, 한국 사업과의 직접 연관은 확인되지 않는다. ELINT·COMINT 등 세부 수집 유형 구분도 이 발표에는 없다.",
-  "uses": "4-3"
+  "uses": "Future ISR ③ 유럽·민간 ISR"
  },
  {
   "id": "SRC-231",
@@ -1989,7 +1989,7 @@ window.ISR_SOURCES = [
   "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "공급업체 선정과 계약 규모 공개 범위다. 업체별 정확도·전달 시간 실적과 국내 사업 연계는 공개되지 않는다.",
-  "uses": "Future ISR ③, Future ISR ④"
+  "uses": "Future ISR ③ 유럽·민간 ISR"
  },
  {
   "id": "SRC-232",
@@ -2012,7 +2012,7 @@ window.ISR_SOURCES = [
   "status": "공개 페이지 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "연구모델 공개 단계다. 군 운용 성능·특정 센서 조합의 실측 성능과 국내 체계 적용 실적은 이 페이지에 없다.",
-  "uses": "Future ISR ③, Future ISR ④"
+  "uses": "Future ISR ③ 유럽·민간 ISR"
  },
  {
   "id": "SRC-233",
@@ -2034,7 +2034,7 @@ window.ISR_SOURCES = [
   "status": "보도 자료 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "연구팀 실증 결과다. 국내 위성·군 체계에 적용한 성능 근거가 아니며, 탐지 정확도 수치는 이 자료의 검증 대상이 아니다.",
-  "uses": "Future ISR ③, Future ISR ⑤"
+  "uses": "Future ISR ③ 유럽·민간 ISR"
  },
  {
   "id": "SRC-234",
@@ -2055,7 +2055,7 @@ window.ISR_SOURCES = [
   "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "공개 규모와 이용 조건의 근거다. 이 공개분은 2025년 해외 촬영 광학영상이며, 국내 지형·SAR 조건과 정밀 판독 성능은 별도 시험 자료가 필요하다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-235",
@@ -2076,7 +2076,7 @@ window.ISR_SOURCES = [
   "status": "원문 직접 확인(표 2 대조) · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "명목 지상표본거리(GSD)다. 실제 식별 정확도는 촬영각·대비·영상처리에 좌우되며, 7호는 이번 표준영상 배포 목록에 포함되지 않는다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-236",
@@ -2098,7 +2098,7 @@ window.ISR_SOURCES = [
   "status": "데이터 개요 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "드론 촬영 영상 데이터셋이다. 위성영상 AI 학습자료의 대체물이 아니며, 국내 연구 현장이 드론·합성자료를 활용한다는 설명의 근거 범위에 머문다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-237",
@@ -2119,7 +2119,7 @@ window.ISR_SOURCES = [
   "status": "자동 요청 403(차단) · 브라우저 열람 경로 확인, PDF 본문 대조는 기존 기록 범위",
   "access": "public",
   "limits": "설립 당시 역할 분장 문서다. 이후 사업 성과·정확도 수치와 국내 적용 가능성은 별도 근거가 필요하다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-238",
@@ -2140,7 +2140,7 @@ window.ISR_SOURCES = [
   "status": "기업 페이지 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "기업 사업 소개다. 미군 영상의 학습 이력·성능 개선 수치와 국내 도입 실적은 확인되지 않는다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-239",
@@ -2161,7 +2161,7 @@ window.ISR_SOURCES = [
   "status": "보도 본문 직접 확인 · 2026-12-05",
   "access": "public",
   "limits": "계약 구조와 공급 범위의 근거다. 위성영상 학습 이력과 효율 개선 수치는 공개 확인 범위에서 제외했다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-240",
@@ -2182,7 +2182,7 @@ window.ISR_SOURCES = [
   "status": "HTTP 200 확인 · 본문 대조는 기존 기록 범위",
   "access": "public",
   "limits": "일반 AI 위험관리 표준이다. 위성영상 판독의 구체 지표·합격 기준을 규정하지 않으므로, 지표와 허용범위는 연구팀 제안으로 표시했다.",
-  "uses": "Future ISR ④, Future ISR ⑤"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-241",
@@ -2203,7 +2203,7 @@ window.ISR_SOURCES = [
   "status": "페이지 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "민간 건물 윤곽 과제다. 군 표적 식별 성능이나 국내 지형·기상 조건의 성능 근거가 아니다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-242",
@@ -2224,7 +2224,7 @@ window.ISR_SOURCES = [
   "status": "HTTP 200 확인 · 본문 대조는 기존 기록 범위",
   "access": "public",
   "limits": "민간 공개 침수 감시 자료다. 군 표적 변화 감시 성능과 국내 하천 조건의 성능 근거가 아니다.",
-  "uses": "Future ISR ④"
+  "uses": "AI·AX 거점 ② 학습데이터·검증"
  },
  {
   "id": "SRC-243",
@@ -2245,7 +2245,7 @@ window.ISR_SOURCES = [
   "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "거점 위치·전문 분야·개소일과 플랫폼 사업 추진상황의 근거다. 거점별 실증 과제 내용과 성과, 위성영상 과제 지정 여부는 공개되지 않았다.",
-  "uses": "Future ISR ⑤, Future ISR ⑦"
+  "uses": "AI·AX 거점 ③ AX 거점·적용안, AI·AX 거점 ④ 1년 시범·제언, Future ISR ⑤ 정책 제언"
  },
  {
   "id": "SRC-244",
@@ -2267,6 +2267,6 @@ window.ISR_SOURCES = [
   "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
   "access": "public",
   "limits": "개소 규모와 2026년 과제 목록의 근거다. 위성영상 공동학습·독립 검증 과제는 연구팀 제안이며, 개소 이후 실적은 공개되지 않았다.",
-  "uses": "Future ISR ⑤, Future ISR ⑦"
+  "uses": "AI·AX 거점 ③ AX 거점·적용안, AI·AX 거점 ④ 1년 시범·제언, Future ISR ⑤ 정책 제언"
  }
 ];
