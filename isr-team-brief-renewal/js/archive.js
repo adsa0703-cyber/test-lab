@@ -125,8 +125,14 @@
     '4-1': ['Future ISR ① 로드맵', 'future.html#plan'],
     '4-2': ['Future ISR ② 제도·조달', 'future.html#institution'],
     '4-3': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
-    '4-4': ['Future ISR ④ 기술 병목', 'future.html#tech'],
-    '4-5': ['Future ISR ⑤ 시나리오', 'future.html#scenarios']
+    '4-4': ['Future ISR ④ AI·데이터 병목', 'future.html#tech'],
+    '4-5': ['Future ISR ⑥ 시나리오', 'future.html#scenarios'],
+    '4-6': ['Future ISR ⑦ 정책 제언', 'future.html#recommendations'],
+    'Future ISR ③': ['Future ISR ③ 유럽·민간 ISR', 'future.html#global'],
+    'Future ISR ④': ['Future ISR ④ AI·데이터 병목', 'future.html#tech'],
+    'Future ISR ⑤': ['Future ISR ⑤ AX 거점·적용안', 'future.html#ax-hub'],
+    'Future ISR ⑥': ['Future ISR ⑥ 시나리오', 'future.html#scenarios'],
+    'Future ISR ⑦': ['Future ISR ⑦ 정책 제언', 'future.html#recommendations']
   };
   function usesHtml(u) {
     var seen = {}, out = [];

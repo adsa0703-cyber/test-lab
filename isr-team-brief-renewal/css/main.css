@@ -746,6 +746,16 @@ footer .fnav a { color: var(--ink-2); font-size: 12.5px; }
 .anchorbar a.last { margin-left: auto; background: var(--ink); border-color: var(--ink); color: #fff; }
 .anchorbar a.last b { color: #93C5FD; }
 .anchorbar a.last:hover { background: #1E293B; border-color: #1E293B; color: #fff; }
+/* 7개 탭(①~⑦) 앵커 바: 좁은 화면에서 잘리지 않게 줄바꿈 */
+@media (max-width: 1040px) {
+  .anchorbar.seven .wrap { flex-wrap: wrap; overflow-x: visible; row-gap: 4px; }
+  .anchorbar.seven a { font-size: 12px; padding: 4px 9px; }
+  .anchorbar.seven a b { font-size: 10px; }
+}
+@media (max-width: 480px) {
+  .anchorbar.seven .wrap { gap: 3px; padding: 7px 10px; }
+  .anchorbar.seven a { font-size: 11px; padding: 4px 7px; gap: 4px; }
+}
 
 .section { scroll-margin-top: 124px; }
 /* 초소형 3단 블록은 장표(section)가 아니라 자체 앵커를 갖는다 */
@@ -1071,6 +1081,13 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
   font-size: 10.5px; color: var(--ink-4); display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
 }
 .firm .f-claim .badge { font-size: 9.5px; padding: 1px 5px; }
+/* 거점 카드 강조(우선 시범 대상) */
+.firm.hl {
+  border-color: var(--sx-line, var(--accent-line));
+  background: linear-gradient(180deg, var(--sx-soft, #EFF6FF), var(--surface) 72%);
+  box-shadow: 0 6px 18px rgba(14, 116, 144, .12);
+}
+.firm.hl .f-n { color: var(--sx-deep, var(--ink)); }
 
 /* --------------------------- processing pipeline ---------------------- */
 .pipe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
@@ -1430,6 +1447,7 @@ details.panel .panel-body > .tbl-wrap { margin: 0; }
 .sx-amber  { --sx: #B45309; --sx-soft: #FFFBEB; --sx-line: #FDE68A; --sx-deep: #7C2D12; }
 .sx-rose   { --sx: #BE123C; --sx-soft: #FFF1F2; --sx-line: #FECDD3; --sx-deep: #881337; }
 .sx-teal   { --sx: #047857; --sx-soft: #ECFDF5; --sx-line: #A7F3D0; --sx-deep: #064E3B; }
+.sx-cyan   { --sx: #0E7490; --sx-soft: #ECFEFF; --sx-line: #A5F3FC; --sx-deep: #164E63; }
 .sx-navy   { --sx: #1E3A8A; --sx-soft: #EEF2FF; --sx-line: #C7D2FE; --sx-deep: #172554; }
 
 /* ------------------- 흐름 도해 3단계 + 단계별 쉬운 말 ------------------ */
@@ -1744,6 +1762,9 @@ a.use-link:hover { background: var(--accent-line); text-decoration: none; }
 }
 [data-theme="dark"] .sx-teal, [data-theme="dark"] .s-actors {
   --sx: #4FD99A; --sx-soft: #10261D; --sx-line: #1E4636; --sx-deep: #C8F7E0; --sx-chip: #0B7A57;
+}
+[data-theme="dark"] .sx-cyan {
+  --sx: #4CC9E8; --sx-soft: #0C2027; --sx-line: #1B3E49; --sx-deep: #CCF5FF; --sx-chip: #0E7490;
 }
 [data-theme="dark"] .sx-navy, [data-theme="dark"] .s-outcomes {
   --sx: #8FB6FF; --sx-soft: #141F3A; --sx-line: #2A3B60; --sx-deep: #DCE8FF; --sx-chip: #2A4BA8;

@@ -1,4 +1,4 @@
-/* 출처·자료실 데이터 — 공개 문헌만 수록 (내부·비공개 자료 제외, 2026-12-01 갱신) */
+/* 출처·자료실 데이터 — 공개 문헌만 수록 (내부·비공개 자료 제외, 2026-12-05 갱신) */
 window.ISR_SOURCES = [
  {
   "id": "SRC-059",
@@ -1969,5 +1969,304 @@ window.ISR_SOURCES = [
   "access": "public",
   "limits": "기업 발표다. 계약 금액·기간·위성 수는 공개되지 않았고, 한국 사업과의 직접 연관은 확인되지 않는다. ELINT·COMINT 등 세부 수집 유형 구분도 이 발표에는 없다.",
   "uses": "4-3"
+ },
+ {
+  "id": "SRC-231",
+  "title": "NGA awards $290 million Luno A commercial data contract",
+  "institution": "미국 국가지상정보국(NGA)",
+  "org": [
+   "미국 국가지상정보국(NGA)"
+  ],
+  "date": "2024-09-13",
+  "kind": "정부 문서",
+  "kind_raw": "정부 계약 발표",
+  "projects": [
+   "해외·상용 ISR"
+  ],
+  "summary": "미 NGA가 2024년 9월 13일 상용 영상에서 도출한 컴퓨터 비전·분석 서비스 역량을 확보하기 위해 10개 공급업체를 선정하고 2억 9,000만 달러 규모의 Luno A 계약(5년 IDIQ)을 발주했다고 밝혔다. 분석 결과는 기존 분석 워크플로에 직접 통합된다.",
+  "locator": "보도자료 제목·발표일과 1~3문단, 선정 업체 10개 목록, 계약 형태(5년 IDIQ) 설명 문단",
+  "url": "https://www.nga.mil/news/NGA_awards_%24290_million_Luno_A_commercial_data_con.html",
+  "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "공급업체 선정과 계약 규모 공개 범위다. 업체별 정확도·전달 시간 실적과 국내 사업 연계는 공개되지 않는다.",
+  "uses": "Future ISR ③, Future ISR ④"
+ },
+ {
+  "id": "SRC-232",
+  "title": "TerraMind — IBM·ESA Φ-lab 지구관측 기반모델",
+  "institution": "IBM · ESA Φ-lab",
+  "org": [
+   "IBM",
+   "유럽우주국(ESA) Φ-lab"
+  ],
+  "date": "2025 (ICCV 2025 채택 · 상시 페이지 2026-12-05 확인)",
+  "kind": "해외 자료",
+  "kind_raw": "연구모델 공개 페이지",
+  "projects": [
+   "위성·센서·처리 기술",
+   "해외 벤치마크"
+  ],
+  "summary": "IBM과 ESA Φ-lab이 지구관측용 다중모달 생성 기반모델 TerraMind를 공개했다. Sentinel-1 SAR·Sentinel-2 광학 등 여러 모달리티를 토큰·픽셀 두 단계 표현으로 사전학습하고, ICCV 2025에 채택됐다.",
+  "locator": "페이지 상단 소개 문단과 How does TerraMind work 항목의 사전학습 설명",
+  "url": "https://ibm.github.io/terramind/",
+  "status": "공개 페이지 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "연구모델 공개 단계다. 군 운용 성능·특정 센서 조합의 실측 성능과 국내 체계 적용 실적은 이 페이지에 없다.",
+  "uses": "Future ISR ③, Future ISR ④"
+ },
+ {
+  "id": "SRC-233",
+  "title": "NASA's Prithvi Becomes First AI Geospatial Foundation Model In Orbit",
+  "institution": "미국 항공우주국(NASA)",
+  "org": [
+   "미국 항공우주국(NASA)"
+  ],
+  "date": "2026-05-07",
+  "kind": "해외 자료",
+  "kind_raw": "연구기관 보도 자료",
+  "projects": [
+   "위성·센서·처리 기술",
+   "해외 벤치마크"
+  ],
+  "summary": "NASA와 IBM의 오픈소스 Prithvi 지구관측 기반모델을 압축해 호주 Kanyini 위성 등 두 궤도 플랫폼에 올리고 침수·구름 탐지를 시험했다. 지구관측 기반모델의 첫 궤도 배치 사례로 발표됐다.",
+  "locator": "본문 1~3문단과 두 궤도 플랫폼 설명, 편집자 주(2026-05-07·05-13 갱신)",
+  "url": "https://science.nasa.gov/science-research/ai-foundation-model-in-orbit/",
+  "status": "보도 자료 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "연구팀 실증 결과다. 국내 위성·군 체계에 적용한 성능 근거가 아니며, 탐지 정확도 수치는 이 자료의 검증 대상이 아니다.",
+  "uses": "Future ISR ③, Future ISR ⑤"
+ },
+ {
+  "id": "SRC-234",
+  "title": "국가위성 표준영상 대규모 공개로 인공지능(AI) 기반 위성정보 활용산업 키운다",
+  "institution": "우주항공청",
+  "org": [
+   "우주항공청"
+  ],
+  "date": "2026-09-29",
+  "kind": "정부 문서",
+  "kind_raw": "정부 보도자료",
+  "projects": [
+   "기술·제도·정책"
+  ],
+  "summary": "우주항공청이 2026년 9월 30일부터 국내 위성활용기업의 AI 개발을 지원하기 위해 다목적실용위성 3호(0.7m)·3A호(0.55m)가 2025년 해외에서 촬영한 운량 25% 미만 광학 표준영상 약 6만 7천 장을 무상 공개한다고 밝혔다. AI 모델 학습과 상용화는 허용되나 영상 자체 판매·재배포는 금지되며, 2030년까지 30만 장 공개가 계획이다.",
+  "locator": "보도자료 1~5문단(공개 규모·대상 위성·해상도·운량 조건·이용 조건)과 연간 공개 계획 문단",
+  "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=508",
+  "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "공개 규모와 이용 조건의 근거다. 이 공개분은 2025년 해외 촬영 광학영상이며, 국내 지형·SAR 조건과 정밀 판독 성능은 별도 시험 자료가 필요하다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-235",
+  "title": "다목적실용위성 탑재체 주요 사양(표 2)",
+  "institution": "한국항공우주연구원",
+  "org": [
+   "한국항공우주연구원"
+  ],
+  "date": "상시 페이지 (2026-12-05 확인)",
+  "kind": "해외 자료",
+  "kind_raw": "연구기관 공개 자료",
+  "projects": [
+   "위성·센서·처리 기술"
+  ],
+  "summary": "항우연 공개 자료의 표 2에서 다목적실용위성 3호 PAN 0.70m, 3A호 PAN 0.55m, 7호 PAN 0.3m의 관측 해상도와 센서 구성을 확인했다. 7호는 AEISS-HR 광학 탑재체다.",
+  "locator": "표 2. 다목적실용위성 탑재체 주요 사양의 관측 해상도 행",
+  "url": "https://www.kari.re.kr/download/viewer/1782261676700/index.html",
+  "status": "원문 직접 확인(표 2 대조) · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "명목 지상표본거리(GSD)다. 실제 식별 정확도는 촬영각·대비·영상처리에 좌우되며, 7호는 이번 표준영상 배포 목록에 포함되지 않는다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-236",
+  "title": "AI-Hub 드론 이동체 인지 영상(도로 고정)",
+  "institution": "AI-Hub(과학기술정보통신부·한국지능정보사회진흥원)",
+  "org": [
+   "과학기술정보통신부",
+   "한국지능정보사회진흥원(NIA)"
+  ],
+  "date": "상시 페이지 (2020 구축 · 2021-06-18 개방)",
+  "kind": "정부 문서",
+  "kind_raw": "공개 데이터셋",
+  "projects": [
+   "기술·제도·정책"
+  ],
+  "summary": "AI-Hub가 도로 고정 드론 관점에서 촬영한 이동체 인지용 비행 영상·이미지 데이터를 공개했다. 2020년 구축해 2021년 6월 18일 개방했고, 이후 샘플 데이터가 추가됐다.",
+  "locator": "데이터 개요, 변경이력(2021-06-18 개방), 데이터 히스토리(2022-10-13 샘플 개방)",
+  "url": "https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=182&topMenu=100",
+  "status": "데이터 개요 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "드론 촬영 영상 데이터셋이다. 위성영상 AI 학습자료의 대체물이 아니며, 국내 연구 현장이 드론·합성자료를 활용한다는 설명의 근거 범위에 머문다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-237",
+  "title": "Project Maven 설립 국방부 부장관 메모(2017-04-25)",
+  "institution": "미국 국방부",
+  "org": [
+   "미국 국방부"
+  ],
+  "date": "2017-04-25",
+  "kind": "해외 자료",
+  "kind_raw": "정부 메모",
+  "projects": [
+   "해외·상용 ISR"
+  ],
+  "summary": "미 국방부가 2017년 4월 25일 Project Maven을 설립하며 알고리즘 개발과 데이터 라벨링, 현장 적용 책임을 사업 구조에 명시한 메모다. 정부가 라벨링을 주도한 사례로 인용된다.",
+  "locator": "메모 본문의 사업 목적·역할 분장 항목",
+  "url": "https://dodcio.defense.gov/Portals/0/Documents/Project%20Maven%20DSD%20Memo%2020170425.pdf",
+  "status": "자동 요청 403(차단) · 브라우저 열람 경로 확인, PDF 본문 대조는 기존 기록 범위",
+  "access": "public",
+  "limits": "설립 당시 역할 분장 문서다. 이후 사업 성과·정확도 수치와 국내 적용 가능성은 별도 근거가 필요하다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-238",
+  "title": "Esri 국방·정보기관 GIS·영상분석 사업 분야",
+  "institution": "Esri",
+  "org": [
+   "Esri"
+  ],
+  "date": "상시 페이지 (2026-12-05 확인)",
+  "kind": "기업 발표",
+  "kind_raw": "기업 사업 소개",
+  "projects": [
+   "해외·상용 ISR"
+  ],
+  "summary": "Esri가 국방·정보기관에 영상·공간정보 분석과 지휘·상황 인식용 GIS 도구를 공급하는 사업 분야를 소개한다. 민간 분석 도구를 군 영상 업무에 붙이는 경로의 사례다.",
+  "locator": "국방·정보기관 산업 소개 페이지의 적용 분야 항목",
+  "url": "https://www.esri.com/en-us/industries/defense-intelligence/overview",
+  "status": "기업 페이지 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "기업 사업 소개다. 미군 영상의 학습 이력·성능 개선 수치와 국내 도입 실적은 확인되지 않는다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-239",
+  "title": "U.S. Army Awards Enterprise Service Agreement to Enhance Military Readiness and Drive Operational Efficiency",
+  "institution": "미국 육군",
+  "org": [
+   "미국 육군"
+  ],
+  "date": "2025-07-31",
+  "kind": "해외 자료",
+  "kind_raw": "군 보도 자료",
+  "projects": [
+   "해외·상용 ISR"
+  ],
+  "summary": "미 육군이 2025년 7월 31일 Palantir와 기업계약(EA)을 체결해 15개 주계약과 60개 관련 계약 등 75개 계약을 1개로 통합했다. 데이터 통합·분석·AI 도구를 병력에 직접 공급하는 구조다.",
+  "locator": "보도자료 1~3문단(계약 규모·통합 계약 수·공급 내용)",
+  "url": "https://www.army.mil/article/287506",
+  "status": "보도 본문 직접 확인 · 2026-12-05",
+  "access": "public",
+  "limits": "계약 구조와 공급 범위의 근거다. 위성영상 학습 이력과 효율 개선 수치는 공개 확인 범위에서 제외했다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-240",
+  "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+  "institution": "미국 국립표준기술연구소(NIST)",
+  "org": [
+   "미국 국립표준기술연구소(NIST)"
+  ],
+  "date": "2023-01-26",
+  "kind": "해외 자료",
+  "kind_raw": "표준 문서",
+  "projects": [
+   "기술·제도·정책"
+  ],
+  "summary": "NIST AI RMF 1.0은 AI 위험관리 체계를 제시하며, Measure 기능에서 독립 검토·평가와 문서화, 시험 조건 기록 원칙을 담는다. 데이터 분리와 독립 평가 설계의 근거로 인용했다.",
+  "locator": "Measure 기능의 1.3·2.3·2.5 항목",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+  "status": "HTTP 200 확인 · 본문 대조는 기존 기록 범위",
+  "access": "public",
+  "limits": "일반 AI 위험관리 표준이다. 위성영상 판독의 구체 지표·합격 기준을 규정하지 않으므로, 지표와 허용범위는 연구팀 제안으로 표시했다.",
+  "uses": "Future ISR ④, Future ISR ⑤"
+ },
+ {
+  "id": "SRC-241",
+  "title": "SpaceNet 6: Multi-Sensor All-Weather Mapping",
+  "institution": "SpaceNet",
+  "org": [
+   "SpaceNet"
+  ],
+  "date": "2020-02-14",
+  "kind": "해외 자료",
+  "kind_raw": "공개 챌린지",
+  "projects": [
+   "해외 벤치마크"
+  ],
+  "summary": "SpaceNet 6는 SAR·광학 다센서 영상으로 건물 윤곽을 추출하는 공개 챌린지다. 동일 장면에서 센서별 판독 결과를 같은 정답·평가 기준으로 비교하는 절차를 공개했다.",
+  "locator": "챌린지 소개 페이지의 문제 정의와 SAR·광학 데이터 설명",
+  "url": "https://spacenet.ai/sn6-challenge/",
+  "status": "페이지 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "민간 건물 윤곽 과제다. 군 표적 식별 성능이나 국내 지형·기상 조건의 성능 근거가 아니다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-242",
+  "title": "Copernicus GloFAS Global Flood Monitoring",
+  "institution": "Copernicus 긴급관리서비스",
+  "org": [
+   "유럽연합 Copernicus"
+  ],
+  "date": "상시 페이지 (2026-12-05 확인)",
+  "kind": "해외 자료",
+  "kind_raw": "공개 운영자료",
+  "projects": [
+   "해외 벤치마크"
+  ],
+  "summary": "Copernicus GloFAS Global Flood Monitoring은 Sentinel-1 SAR 기반으로 전 지구 침수 범위를 공개하는 운영 자료다. 기준 수역과 변화 영역을 나눠 영역 겹침과 잘못 표시한 경보를 확인할 수 있다.",
+  "locator": "서비스 소개와 Sentinel-1 기반 침수 지도 설명 항목",
+  "url": "https://global-flood.emergency.copernicus.eu/",
+  "status": "HTTP 200 확인 · 본문 대조는 기존 기록 범위",
+  "access": "public",
+  "limits": "민간 공개 침수 감시 자료다. 군 표적 변화 감시 성능과 국내 하천 조건의 성능 근거가 아니다.",
+  "uses": "Future ISR ④"
+ },
+ {
+  "id": "SRC-243",
+  "title": "2026 국방인공지능 추진평가 회의",
+  "institution": "국방부",
+  "org": [
+   "국방부"
+  ],
+  "date": "2026-10-22",
+  "kind": "정부 문서",
+  "kind_raw": "정부 보도자료",
+  "projects": [
+   "기술·제도·정책"
+  ],
+  "summary": "국방부가 2026년 10월 22일 국방 AI 대전환(AX) 추진평가 회의를 열고 국방AX 거점 5개소의 운영·개소 준비상황을 확인했다. 합참 용산(지휘통제 AI, 10.13), 육군 판교(피지컬 AI, 10.12), 육군 대전(에이전틱 AI, 11.3), 해군·해병대 부산(해양 AX, 11.6), 공군 양재(항공우주 AX, 10.28)이며, 국방망 기반 데이터 가공·모델 개발 플랫폼 사업 추진상황도 점검했다.",
+  "locator": "보도자료 5~8문단(국방AX 거점 5개소 목록과 개소일, 데이터 가공·모델 개발 플랫폼, D.AX 프로젝트)",
+  "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156786154&pageIndex=1&repCode=A00005",
+  "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "거점 위치·전문 분야·개소일과 플랫폼 사업 추진상황의 근거다. 거점별 실증 과제 내용과 성과, 위성영상 과제 지정 여부는 공개되지 않았다.",
+  "uses": "Future ISR ⑤, Future ISR ⑦"
+ },
+ {
+  "id": "SRC-244",
+  "title": "서울시, 공군 AX 거점 개소…AI 스타트업 기술로 K-방산 경쟁력 강화",
+  "institution": "서울특별시",
+  "org": [
+   "서울특별시",
+   "공군"
+  ],
+  "date": "2026-10-28 (수정 2026-10-30)",
+  "kind": "정부 문서",
+  "kind_raw": "지방정부 보도자료",
+  "projects": [
+   "기술·제도·정책"
+  ],
+  "summary": "서울시와 공군이 2026년 10월 28일 서울 AI 허브 산업 AX 혁신센터에서 공군 AX 거점 개소식을 열었다. 1,230㎡ 연구공간과 서버실, 국방 데이터 안심존을 갖추고 올해 오픈이노베이션 3과제·R&D 3과제를 진행하며, R&D 과제에 표적 자동 식별 모델이 포함된다. 2030년까지 매년 5개 AX 과제 발굴이 계획이다.",
+  "locator": "보도자료 1~6문단(개소일·규모·안심존)과 과제 목록 문단(오픈이노베이션 3·R&D 3)",
+  "url": "https://news.seoul.go.kr/economy/archives/575043",
+  "status": "보도자료 본문 직접 확인 · 2026-12-05 HTTP 200",
+  "access": "public",
+  "limits": "개소 규모와 2026년 과제 목록의 근거다. 위성영상 공동학습·독립 검증 과제는 연구팀 제안이며, 개소 이후 실적은 공개되지 않았다.",
+  "uses": "Future ISR ⑤, Future ISR ⑦"
  }
 ];

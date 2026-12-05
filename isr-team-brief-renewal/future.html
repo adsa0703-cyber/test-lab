@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Future ISR · 우주기반 감시정찰 — 2026–2036 로드맵, 제도 전환, 유럽·민간 ISR</title>
-<meta name="description" content="2026–2036년 우주기반 감시정찰 전망. 군정찰위성-Ⅱ·SAR 군집·425 지상체 로드맵, 직접 소유·구독·혼합 조달 비교, 유럽 주요국(독일·프랑스·이탈리아)과 EU·NATO, 민간 ISR 5개 사업자, 4단계 처리 파이프라인 병목, 2036년 두 시나리오와 정책 제언 3건.">
+<title>Future ISR · 우주기반 감시정찰 — 2026–2036 로드맵, 국방 AI 검증, AX 거점 적용안</title>
+<meta name="description" content="2026–2036년 우주기반 감시정찰 전망. 군정찰위성-Ⅱ·SAR 군집·425 지상체 로드맵, 직접 소유·구독·혼합 조달 비교, 유럽 주요국과 EU·NATO·미국 AI 3사례, AI·데이터 병목과 검증 지표, 국방부 AX 거점 5개소와 3자 환류 적용안, 2036년 두 시나리오와 정책 제언 3건.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261202t">
+<link rel="stylesheet" href="css/main.css?v=20261205t">
 <script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
 (function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
 </script>
@@ -52,23 +52,25 @@
       <h1>다음 10년: 2026–2036 우주기반 감시정찰(ISR) 발전 전략</h1>
       <p class="lead">
         위성 확보를 넘어 민간·동맹 연계와 AI 처리 역량까지, 향후 10년 우주기반 감시정찰의 핵심 대비 방향을 짚음.
+        국방 AI는 학습데이터와 독립 검증이 관문임을 확인하고, 국방부 AX 거점 5개소에 붙일 적용안을 함께 제시함.
       </p>
       <div class="meta-line">
         <span>공식 계획 2026–2036</span>
-        <span>해외 사례 유럽 주요국+EU·NATO</span>
-        <span>정책 제언 3건</span>
+        <span>해외 사례 유럽·미국·EU/NATO</span>
+        <span>AX 거점 5개소 · 정책 제언 3건</span>
       </div>
     </div>
   </div>
 
-  <nav class="anchorbar" aria-label="이 페이지의 영역 이동">
+  <nav class="anchorbar seven" aria-label="이 페이지의 영역 이동">
     <div class="wrap">
       <a href="#plan"><b>①</b> 로드맵</a>
       <a href="#institution"><b>②</b> 제도·조달</a>
       <a href="#global"><b>③</b> 유럽·민간 ISR</a>
-      <a href="#tech"><b>④</b> 기술 병목</a>
-      <a href="#scenarios"><b>⑤</b> 시나리오</a>
-      <a href="#recommendations"><b>⑥</b> 정책 제언</a>
+      <a href="#tech"><b>④</b> AI·데이터 병목</a>
+      <a href="#ax-hub"><b>⑤</b> AX 거점·적용안</a>
+      <a href="#scenarios"><b>⑥</b> 시나리오</a>
+      <a href="#recommendations"><b>⑦</b> 정책 제언</a>
     </div>
   </nav>
 
@@ -310,7 +312,7 @@
     <div class="wrap">
       <div class="slide-head">
         <div class="slide-tag"><b>03</b><span>유럽·민간 ISR</span><em>GLOBAL SHIFT</em></div>
-        <h2>유럽·글로벌 ISR 동향: 공동 조달(EU·NATO)과 민간 상용 서비스 확대</h2>
+        <h2>유럽·글로벌 ISR 동향: 공동 조달(EU·NATO)과 민간 상용 서비스, 분석 AI 확대</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
           <p>유럽은 나라끼리 <b>돈과 위성을 모으고</b>, 민간 기업은 위성을 팔지 않고 <b>‘찍어 주는 서비스’</b>를 팔기 시작함.</p>
@@ -366,6 +368,40 @@
           </tbody>
         </table>
         <p class="tbl-note">각 사업의 위성 수·발사일·운용 주체까지만 비교함. 해상도·재방문 등 성능 수치는 대부분 비공개이며, 기업·언론 값은 별도 표기함.</p>
+      </div>
+
+      <h3>영상 접근에서 분석 서비스로: 글로벌 AI 3사례</h3>
+      <p class="small">상용 서비스 조달·다출처 기반모델·궤도 내 실증은 서로 다른 단계에서 진행 중임. 셋을 같은 성능 순위로 환산하지 않음.</p>
+
+      <div class="grid g3 mt14">
+        <div class="card">
+          <div class="card-kicker">서비스 조달 · 공급업체 선정</div>
+          <h4 class="mt0">미국 NGA · Luno A</h4>
+          <p>2024.09.13 상용 영상에서 도출한 <b>컴퓨터 비전·분석 서비스</b>를 10개 공급업체와 5년 IDIQ 계약(<b>2억 9,000만 달러</b>)으로 확보함. 분석 결과를 기존 분석 워크플로에 직접 통합함.</p>
+          <p class="small">영상이 아니라 분석 결과를 사는 방식임. 업체별 정확도·전달 시간 실적은 공개되지 않음.
+            <a class="srclink" href="archive.html?source=SRC-231">SRC-231</a></p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">다출처 학습 · 연구모델 공개</div>
+          <h4 class="mt0">IBM·ESA · TerraMind</h4>
+          <p>Sentinel-1 SAR과 Sentinel-2 광학 등 <b>여러 종류의 데이터를 함께 학습</b>한 지구관측 기반모델을 공개함. 토큰·픽셀 두 단계 표현으로 센서가 다른 자료를 한 모델에 묶음.</p>
+          <p class="small">연구모델 공개 단계이며 군 운용 성능은 아님.
+            <a class="srclink" href="archive.html?source=SRC-232">SRC-232</a></p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">궤도 내 영상분석 · 실증</div>
+          <h4 class="mt0">NASA·IBM · Prithvi</h4>
+          <p>오픈소스 지구관측 기반모델을 압축해 <b>두 궤도 플랫폼</b>에 올리고 침수·구름 탐지를 시험함. 지구관측 기반모델의 첫 궤도 배치 사례임(2026.05 공개).</p>
+          <p class="small">연구팀 실증이며 국내 체계 적용 근거는 아님.
+            <a class="srclink" href="archive.html?source=SRC-233">SRC-233</a></p>
+        </div>
+      </div>
+
+      <div class="note rule mt14">
+        <span class="note-k">국방 AI 과제로 옮길 때</span>
+        세 사례가 공통으로 남기는 것은 <b>센서 종류·자료 출처·판독 인력·서비스 조달을 함께 계획해야 한다</b>는 점임.
+        업무에 쓸 분석 결과는 정확도와 전달 시간을 요구조건에 넣고, 같은 시험자료로 검증해야 함.
+        <span class="small">국내 운용 성능으로 일반화하지 않음.</span>
       </div>
 
       <h3 id="commercial">관측은 ‘제품’에서 ‘서비스’가 됨</h3>
@@ -521,15 +557,16 @@
     <span class="slide-wm" aria-hidden="true">04</span>
     <div class="wrap">
       <div class="slide-head">
-        <div class="slide-tag"><b>04</b><span>기술 병목</span><em>TECHNOLOGY</em></div>
-        <h2>기술 병목 진단: 위성 관측 속도 대비 AI 판독·지상 처리 지연</h2>
+        <div class="slide-tag"><b>04</b><span>AI·데이터 병목</span><em>AI · DATA BOTTLENECK</em></div>
+        <h2>AI·데이터 병목: 판독·지상 처리 지연을 구간으로 나누고, 검증 자료를 따로 둠</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>위성을 더 띄워도 <b>AI 판독·처리(3단계)</b>가 느리면, 작전에 영상이 닿는 시간은 그대로 늘어남.</p>
+          <p>위성을 더 띄워도 <b>AI 판독·처리(3단계)</b>가 느리면 작전에 영상이 닿는 시간은 그대로 늘어남. 게다가 <b>공개 영상·검증 자료</b>가 부족하면 모델을 바꿔도 좋아졌는지 알 수 없음.</p>
         </div>
       </div>
       <p class="sec-desc">
         기술기획서는 관측과 자료처리를 함께 제시하지만, 사업 성과는 관측·처리·전달 중 가장 늦은 단계에서 결정됨.
+        이 장은 지연을 재는 구간과 검증 자료의 조건을 정리함.
       </p>
 
       <div class="pipe mt20">
@@ -610,15 +647,299 @@
           </div>
         </div>
       </details>
+
+      <h3>군지상국 서버팜: 증설보다 먼저 지연이 생긴 구간을 나눠 잼</h3>
+      <p class="small">요청 접수·영상 도착·판독 준비·확인·배포 시각을 같은 기준으로 기록하면, 공급 지연과 지상 처리 지연을 구분할 수 있음. 연산 자원 증설은 병목이 지상 처리에 있을 때만 효과가 있음.</p>
+
+      <div class="grid g4 mt14">
+        <div class="card pad-sm">
+          <div class="card-kicker">구간 1 · 접수 → 영상 도착</div>
+          <h4 class="mt0">요청 시각과 수신 시각</h4>
+          <p class="small">관측 기회와 계약 공급 조건의 영향을 받는 구간임. 지연 원인이 위성·공급에 있는지 먼저 가름.</p>
+        </div>
+        <div class="card pad-sm">
+          <div class="card-kicker">구간 2 · 도착 → 판독 준비</div>
+          <h4 class="mt0">초기 처리 완료 시각과 대기량</h4>
+          <p class="small">수신·저장·처리 용량의 영향을 받는 구간임. 서버팜 증설 효과가 드러나는 지점.</p>
+        </div>
+        <div class="card pad-sm">
+          <div class="card-kicker">구간 3 · 판독 준비 → 확인</div>
+          <h4 class="mt0">AI 후보 표시·판독 완료 시각</h4>
+          <p class="small">인력 판독과 AI 오류의 영향을 받는 구간임. 보조 도구가 실제로 시간을 줄였는지 확인.</p>
+        </div>
+        <div class="card pad-sm">
+          <div class="card-kicker">구간 4 · 확인 → 배포</div>
+          <h4 class="mt0">사용자 전달 완료 시각</h4>
+          <p class="small">권한과 업무 전달 절차의 영향을 받는 구간임. 처리 개선이 전달 단계에서 되돌아가는지 확인.</p>
+        </div>
+      </div>
+
+      <div class="note rule mt14">
+        <span class="note-k">적용 기준</span>
+        유입 자료가 같은 조건에서 <b>서버팜 적용 전후의 대기시간·처리량</b>을 비교하고, 전체 전달시간이 개선됐는지로 판단함.
+        다출처영상융합체계 연동은 기능 개념이며, 기존 군 체계의 구현 방식과 운용 실적은 <b>확인 필요</b>임.
+        <span class="small">국내 지상체 처리 용량·전달 시간 실적이 공개되지 않아 병목의 크기는 <b>확인 불가</b>로 둠.</span>
+      </div>
+
+      <h3>공개 아리랑 표준영상: 6만 7천 장은 초기 개발용, 정밀 판독 검증은 별도</h3>
+      <div class="grid g2 mt14">
+        <div class="card">
+          <h4 class="mt0">공개된 것</h4>
+          <ul class="arrow-list">
+            <li>2026.09.30부터 다목적실용위성 3호·3A호 <b>광학 표준영상 약 6만 7천 장</b>을 무상 공개하고 신청 기업에 순차 배포함
+              <a class="srclink" href="archive.html?source=SRC-234">SRC-234</a></li>
+            <li>2025년 해외 촬영분, 운량 25% 미만임. AI 모델 학습과 상용화는 허용되나 영상 자체 판매·재배포는 금지됨</li>
+            <li>공개 제원은 3호 PAN 0.70m·3A호 PAN 0.55m임
+              <a class="srclink" href="archive.html?source=SRC-235">SRC-235</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4 class="mt0">정밀 판독에 걸리는 조건</h4>
+          <p>폭 1m 물체를 가로지르는 이론상 픽셀 수는 0.70m에서 약 1.4개, 0.55m에서 약 1.8개임. 형태를 가르는 데는 촬영각·대비·영상처리가 함께 영향을 주므로 식별 정확도는 별도 평가 대상임.</p>
+          <p>SAR 조건과 국내 지형·기상은 이 공개분(광학·해외 촬영)에 없어 별도 시험군이 필요함.</p>
+          <p class="small">2025년 공개한 해양 학습데이터 약 15만 건은 별도 사업이며, 이번 광학 표준영상과 합산하지 않음.</p>
+        </div>
+      </div>
+
+      <div class="tbl-wrap mt14">
+        <table class="tbl compact">
+          <caption>표 4 · 지상표본거리별 폭 1m 물체의 이론상 픽셀 수(단순 환산)</caption>
+          <thead>
+            <tr><th scope="col" style="width:20%">위성·구분</th><th scope="col" style="width:22%">공개 제원(지상표본거리)</th><th scope="col" style="width:22%">1m 물체의 이론상 픽셀 수</th><th scope="col">읽는 범위</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">아리랑 3호</th><td>0.70m</td><td class="num">약 1.4개</td><td>이번 시범공개 대상</td></tr>
+            <tr><th scope="row">아리랑 3A호</th><td>0.55m</td><td class="num">약 1.8개</td><td>이번 시범공개 대상</td></tr>
+            <tr><th scope="row">아리랑 7호(참고)</th><td>0.30m</td><td class="num">약 3.3개</td><td>공개 제원 참고값이며 이번 배포 목록에는 미포함</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">물체 폭 ÷ 지상표본거리로 계산한 단순 환산임. 실제 경계 구분은 촬영각·점활산·대비·영상처리에 좌우되므로 식별 정확도는 별도 시험으로 판단함.
+          <a class="srclink" href="archive.html?source=SRC-235">SRC-235</a></p>
+      </div>
+
+      <h3>국내 연구 현장의 병목은 학습자료·검증 결과: 미국은 라벨링과 분석 도구를 먼저 붙임</h3>
+      <div class="tbl-wrap mt14">
+        <table class="tbl compact">
+          <caption>표 5 · 단계별 국내 연구 현장 사례와 미국 공개 확인 사례</caption>
+          <thead>
+            <tr><th scope="col" style="width:16%">단계</th><th scope="col" style="width:38%">국내 연구 현장 사례</th><th scope="col">미국 공개 확인 사례</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">자료 확보</th><td>드론 영상 촬영, 해외 상용 위성영상 구매
+              <a class="srclink" href="archive.html?source=SRC-236">SRC-236</a></td><td>Project Maven에서 정부 주도로 라벨링 추진
+              <a class="srclink" href="archive.html?source=SRC-237">SRC-237</a></td></tr>
+            <tr><th scope="row">초기 개발</th><td>공개 보도 사진을 기반으로 3D 합성자료 활용</td><td>Esri ArcGIS로 영상·공간정보 분석 지원
+              <a class="srclink" href="archive.html?source=SRC-238">SRC-238</a></td></tr>
+            <tr><th scope="row">군 검증·활용</th><td>실촬영 자료와 비교할 <b>군 판독 피드백 부족</b></td><td>미 육군–Palantir 데이터·분석 도구 계약(2025.07.31, 75개 계약을 1개로 통합)
+              <a class="srclink" href="archive.html?source=SRC-239">SRC-239</a></td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">국내 사례는 발표자가 공유한 연구개발 현장 경험이며, 업계 전체 실태·조달 비율로 확대하지 않음. 업체별 학습 내역·효율 개선 수치는 공개 확인 범위에서 제외함.</p>
+      </div>
+      <div class="note rule mt14">
+        <span class="note-k">비교에서 확인되는 개선점</span>
+        군이 <b>데이터 준비와 검증 결과 제공</b>에 참여하고, 기업·대학이 그 결과로 모델과 학습자료를 개선하는 구조가 필요함.
+        정답과 확인 기준을 줄 접점이 없으면 합성자료의 오류와 실영상에서의 성능 격차를 개발자가 알기 어려움.
+      </div>
+
+      <h3>학습용·보완용·독립 시험용 데이터를 처음부터 분리</h3>
+      <div class="micro mt14">
+        <div class="micro-step">
+          <span class="ms-k">학습용 실촬영</span>
+          <b>공개·상용 및 승인된 비민감 영상</b>
+          <p>출처·사용권·센서·해상도·촬영 조건을 함께 기록함. 상용·공개 자료도 가공·재배포·학습 허용 범위 확인이 선행 조건임.</p>
+        </div>
+        <div class="micro-step s2">
+          <span class="ms-k">보완용 합성</span>
+          <b>실촬영이 부족할 때의 보조 자료</b>
+          <p>실제 영상과의 차이, 합성 버전, 사용 범위와 출처를 기록함. 합성자료만으로 실영상 성능을 대신하지 않음.</p>
+        </div>
+        <div class="micro-step s3">
+          <span class="ms-k">독립 시험용</span>
+          <b>승인된 실촬영과 별도 판독 정답</b>
+          <p>지역·시점을 기준으로 학습과 겹치지 않게 구성함. 같은 장면에서 잘라낸 패치를 학습과 시험에 섞으면 평가가 낙관적으로 나옴.</p>
+        </div>
+      </div>
+      <div class="note rule mt14">
+        <span class="note-k">정답과 이력의 책임</span>
+        군 판독기관이 <b>정답 판독과 독립 평가</b>를 맡고, AX 거점은 <b>승인 범위·이용 이력·버전</b>을 관리함.
+        <a class="srclink" href="archive.html?source=SRC-240">SRC-240</a>
+      </div>
+
+      <div class="tbl-wrap mt14">
+        <table class="tbl compact">
+          <caption>표 6 · AI 보조 판독 검증 지표와 판정 방법</caption>
+          <thead>
+            <tr><th scope="col" style="width:16%">관점</th><th scope="col" style="width:22%">지표</th><th scope="col">판정 방법</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">객체 식별</th><td>정밀도·재현율</td><td>표시된 후보 중 정확한 비율 / 실제 객체 중 찾아낸 비율</td></tr>
+            <tr><th scope="row">변화 감시</th><td>IoU·장면당 오탐</td><td>표시 영역과 실제 변화 영역의 겹침 / 변화가 없는 영상의 잘못된 경보 수</td></tr>
+            <tr><th scope="row">업무 효율</th><td>전달 시간 P50·P90</td><td>요청 접수부터 판독 결과 배포까지의 중앙값과 느린 처리 구간</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">비교 조건은 난이도가 비슷한 영상 묶음에서 판독 순서를 교차 배정하고, 독립 판독 정답과 비교함.
+        누락·오탐이 사전에 합의한 허용범위 안에 있고 전달 시간이 개선된 경우에만 연동 시험으로 진행함.
+          <a class="srclink" href="archive.html?source=SRC-240">SRC-240</a></p>
+      </div>
+
+      <h3>공개 벤치마크로 판독 시험 절차를 먼저 점검</h3>
+      <div class="grid g2 mt14">
+        <div class="card">
+          <div class="card-kicker">복수 센서 비교</div>
+          <h4 class="mt0">SpaceNet 6</h4>
+          <p>SAR·광학 영상으로 공개 건물 윤곽을 추출하는 과제임. 동일 장면에 대한 센서별 판독 결과를 같은 정답·평가 기준으로 비교하는 절차를 점검함.</p>
+          <p class="small"><a class="srclink" href="archive.html?source=SRC-241">SRC-241</a></p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">시점 간 변화 비교</div>
+          <h4 class="mt0">Copernicus GloFAS</h4>
+          <p>Sentinel-1 SAR 기반 전 지구 침수 감시 공개 자료임. 기준 수역과 변화 영역을 나눠 영역 겹침과 잘못 표시한 경보를 확인함.</p>
+          <p class="small"><a class="srclink" href="archive.html?source=SRC-242">SRC-242</a></p>
+        </div>
+      </div>
+      <div class="note warn mt14">
+        <span class="note-k">공개 자료의 쓰임</span>
+        공개 자료는 <b>시험 설계 점검</b>에 쓰고, 실제 군 운용 효과는 승인된 독립 실촬영 시험으로 판단함. 건물 윤곽과 침수 변화는 서로 다른 과제이므로 정답과 지표를 같이 쓰지 않음.
+      </div>
     </div>
   </section>
 
-  <!-- 05 시나리오 -->
-  <section class="section slide s-a sx-teal" id="scenarios">
+  <!-- 05 AX 거점 -->
+  <section class="section slide s-a sx-cyan" id="ax-hub">
     <span class="slide-wm" aria-hidden="true">05</span>
     <div class="wrap">
       <div class="slide-head">
-        <div class="slide-tag"><b>05</b><span>시나리오</span><em>2036 SCENARIOS</em></div>
+        <div class="slide-tag"><b>05</b><span>AX 거점·적용안</span><em>DEFENSE AI · AX HUB</em></div>
+        <h2>국방 AI는 거점 실증에서 끝나지 않음: 자료 기준·체계 연결·운영 책임을 먼저 붙임</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>AX 거점 5개소는 문을 열었지만 <b>거점마다 다른 라벨·권한</b>, <b>군 체계에서의 재시험</b>, <b>후속 적용 기관</b>이 비어 있으면 실증은 현장으로 넘어가지 않음. 그래서 <b>군 소요·거점·군 판독기관 3자 환류</b>와 첫 1년 시범 일정을 붙임.</p>
+        </div>
+      </div>
+      <p class="sec-desc">
+        거점 위치·전문 분야는 국방부·서울시 공개 발표를 따르고, 운영안과 1년 일정은 연구팀 제안임.
+        위성영상 학습·검증을 붙일 곳은 항공우주 AX를 맡은 공군 양재 거점임.
+      </p>
+
+      <h3>국방부 공개 AX 거점 5개소</h3>
+      <div class="firms mt14">
+        <div class="firm">
+          <div class="f-n">합참 용산</div>
+          <span class="f-tag ai">지휘통제 AI</span>
+          <p class="f-d">2026.10.13 개소. AI 기반 지휘통제체계(KCCS) 발전 방향과 전장데이터 구축 방안을 제시함.</p>
+          <p class="f-claim"><span class="badge slate">개소 확인</span></p>
+        </div>
+        <div class="firm">
+          <div class="f-n">육군 판교</div>
+          <span class="f-tag ai">피지컬 AI</span>
+          <p class="f-d">2026.10.12 개소. 육군 피지컬 AI 분야 거점임. 실증 과제 내용은 공개되지 않음.</p>
+          <p class="f-claim"><span class="badge slate">개소 확인</span></p>
+        </div>
+        <div class="firm">
+          <div class="f-n">육군 대전</div>
+          <span class="f-tag ai">에이전틱 AI</span>
+          <p class="f-d">2026.11.03 개소. 육군 에이전틱 AI 분야 거점임. 실증 과제 내용은 공개되지 않음.</p>
+          <p class="f-claim"><span class="badge slate">개소 확인</span></p>
+        </div>
+        <div class="firm">
+          <div class="f-n">해군·해병대 부산</div>
+          <span class="f-tag ai">해양 AX</span>
+          <p class="f-d">2026.11.06 개소. 해군·해병대 해양 AX 분야 거점임. 실증 과제 내용은 공개되지 않음.</p>
+          <p class="f-claim"><span class="badge slate">개소 확인</span></p>
+        </div>
+        <div class="firm hl">
+          <div class="f-n">공군 양재</div>
+          <span class="f-tag eo">항공우주 AX</span>
+          <p class="f-d">2026.10.28 개소. 서울 AI 허브 1,230㎡·국방 데이터 안심존. 2026년 오픈이노베이션 3·R&amp;D 3과제 중 <b>표적 자동 식별 모델</b> 포함.</p>
+          <p class="f-claim"><span class="badge blue">우선 시범 대상</span></p>
+        </div>
+      </div>
+      <p class="small mt14">거점 5개소의 위치·전문 분야와 2026년 개소 일정은 국방부·서울시 발표 기준임.
+        <a class="srclink" href="archive.html?source=SRC-243">SRC-243</a>
+        <a class="srclink" href="archive.html?source=SRC-244">SRC-244</a>
+        같은 회의에서 수송·경계·위험물 취급 등에 민간 피지컬 AI를 시범 도입하는 D.AX 프로젝트와 국방망 기반 데이터 가공·모델 개발 플랫폼 추진상황도 점검됨.
+        거점별 실증 결과·운용 실적은 공개되지 않아 <b>확인 불가</b>로 둠.</p>
+
+      <h3>거점 실증만으로 군 적용이 어려운 3대 한계</h3>
+      <div class="grid g3 mt14">
+        <div class="card">
+          <div class="card-kicker">한계 1</div>
+          <h4 class="mt0">자료 기준</h4>
+          <p>거점마다 라벨과 사용 권한이 다르면 같은 모델을 다른 거점에서 다시 쓸 수 없음. 데이터·모델 버전과 사용권이 공통 기준으로 남아야 재사용이 가능함.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">한계 2</div>
+          <h4 class="mt0">체계 연결</h4>
+          <p>실증 환경과 군 지상체의 영상 형식·처리 절차가 달라 동일 조건 재시험이 필요함. 거점에서의 성능이 현장 성능을 뜻하지 않음.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">한계 3</div>
+          <h4 class="mt0">운영 책임</h4>
+          <p>후속 적용 기관이 정해지지 않으면 실증 결과를 현장에 반영할 주체가 없음. 평가 이후 연동·운용을 판단할 기관 지정이 선행 조건임.</p>
+        </div>
+      </div>
+
+      <h3>개선 방안: 군 소요·거점·판독기관 3자 환류 운영안</h3>
+      <div class="steps mt14">
+        <div class="step-card">
+          <span class="sc-k">STEP 1 · 군 소요기관</span>
+          <h3>사용 승인</h3>
+          <p>승인 대상 영상과 사용 목적을 지정함. 비민감 실촬영 자료를 제공하고 시험 기준과 후속 수요를 확정함.</p>
+          <p class="small">산출 · 자료 목록, 시험계획</p>
+        </div>
+        <div class="step-card">
+          <span class="sc-k">STEP 2 · AX 거점</span>
+          <h3>공동 학습 환경 운영</h3>
+          <p>기업·대학의 학습·시험을 지원함. 데이터·모델 버전과 사용권을 기록하고 합성자료 사용 범위·출처를 관리함.</p>
+          <p class="small">산출 · 버전 기록, 중간 평가</p>
+        </div>
+        <div class="step-card final">
+          <span class="sc-k">STEP 3 · 군 판독기관</span>
+          <h3>독립 평가와 환류</h3>
+          <p>실촬영 자료로 모델과 합성자료를 평가함. 오탐·누락 유형을 승인 범위에서 요약하고, 기준 미충족 과제는 보완·재시험을 요청함.</p>
+          <p class="small">산출 · 시험기록, 채택·보완 판단</p>
+        </div>
+      </div>
+      <div class="note rule mt14">
+        <span class="note-k">실증 이후 책임</span>
+        군 소요기관이 평가 결과로 후속 필요성을 판단하고, <b>체계기관이 기존 지상체 연동 시험</b>을 맡음. 판독 결과는 학습자료·모델 보완에 환류함.
+        국방망 기반 데이터 가공·모델 개발 플랫폼과 한 사업 흐름으로 묶는 것이 연계 원칙임.
+        <a class="srclink" href="archive.html?source=SRC-243">SRC-243</a>
+      </div>
+
+      <h3>첫 1년 시범 로드맵: 자료 승인에서 체계 연동 판정까지</h3>
+      <p class="small">사업 착수 후 12개월을 가정한 상대 일정임. 실제 기간은 자료 승인, 군 판독 인력, 기존 체계 연계 여건에 달려 있음.</p>
+      <div class="micro mt14">
+        <div class="micro-step s1">
+          <div class="ms-k">1–3개월 · 군 소요기관 + AX 거점</div>
+          <b>과제와 기준 합의</b>
+          <p>공개영상 기반 과제 선정, 접근권한·평가기준 확정 → 자료 목록과 시험계획.</p>
+        </div>
+        <div class="micro-step s2">
+          <div class="ms-k">4–6개월 · AX 거점 + 기업·대학</div>
+          <b>학습과 교차 비교</b>
+          <p>공통 학습자료 구축, 판독자 단독·AI 보조 교차 비교 → 버전 기록과 중간 평가.</p>
+        </div>
+        <div class="micro-step s3">
+          <div class="ms-k">7–12개월 · 군 판독기관 + 체계기관</div>
+          <b>독립 평가와 연동</b>
+          <p>독립 실촬영 자료 재평가, 기준 충족 시 제한된 연동 시험 → 채택·보완 판단과 시험기록.</p>
+        </div>
+      </div>
+      <div class="note warn mt14">
+        <span class="note-k">다음 단계 조건</span>
+        독립 시험의 정확도와 시간이 기준을 충족하고, 군 체계의 보안·권한·책임 분장이 확인될 때 연동 범위를 넓힘. 기준 미달이면 실패 원인을 기록하고 보완·재시험함.
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 시나리오 -->
+  <section class="section slide s-b sx-teal" id="scenarios">
+    <span class="slide-wm" aria-hidden="true">06</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>06</b><span>시나리오</span><em>2036 SCENARIOS</em></div>
         <h2>2036년 2대 시나리오: 자체 정밀·군집 중심 vs 국가·상용 하이브리드</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
@@ -690,16 +1011,16 @@
     </div>
   </section>
 
-  <!-- 06 제언 -->
-  <section class="section slide s-b sx-navy" id="recommendations">
-    <span class="slide-wm" aria-hidden="true">06</span>
+  <!-- 07 제언 -->
+  <section class="section slide s-a sx-navy" id="recommendations">
+    <span class="slide-wm" aria-hidden="true">07</span>
     <div class="wrap">
       <div class="slide-head">
-        <div class="slide-tag"><b>06</b><span>정책 제언</span><em>POLICY RECOMMENDATIONS</em></div>
-        <h2>차기 계획 정책 제언: 증빙 기록·공동평가·혼합 조달 시범 3대 과제</h2>
+        <div class="slide-tag"><b>07</b><span>정책 제언</span><em>POLICY RECOMMENDATIONS</em></div>
+        <h2>차기 계획 정책 제언: 증빙 기록·공동평가·혼합 조달, 그리고 양재 AX 시범 우선 지정</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>세 제언은 결국 한 방향임 — <b>“무엇을 언제 받았는지 기록으로 남기고, 같은 문제로 견줘 보자”</b>.</p>
+          <p>세 제언은 결국 한 방향임 — <b>“무엇을 언제 받았는지 기록으로 남기고, 같은 문제로 견줘 보자”</b>. 그 첫 시험장은 <b>공군 양재 항공우주 AX 거점</b>임.</p>
         </div>
       </div>
       <div class="recs mt20">
@@ -739,6 +1060,14 @@
           <p class="small"><a class="srclink" href="archive.html?source=SRC-204">SRC-204</a>
             <a class="srclink" href="archive.html?source=SRC-012">SRC-012</a></p>
         </article>
+      </div>
+
+      <div class="verdict mt20">
+        <span class="vk">우선 승인 과제</span>
+        <p><b>공군 양재 AX 거점에 위성영상 공동학습·독립 검증 시범과제를 우선 지정</b>하고, 군 소요기관(자료·시험 기준)·군 판독기관(독립 평가·환류)·체계기관(지상체 연동)의 책임을 함께 분장함.
+          채택 여부와 연동 범위는 독립 시험의 정확도·전달시간·연동성 자료로 판단함.
+          <a class="srclink" href="archive.html?source=SRC-243">SRC-243</a>
+          <a class="srclink" href="archive.html?source=SRC-244">SRC-244</a></p>
       </div>
 
       <details class="panel">
@@ -808,11 +1137,11 @@
       <a href="methodology.html">방법론·AI</a>
       <a href="archive.html">출처·자료실</a>
     </nav>
-    <p>원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 공개 출처 92건(내부·비공개 0건).
+    <p>원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 국방 AI·AX 거점 보완 확인일 2026-12-05 · 공개 출처 105건(내부·비공개 0건).
     계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않음.</p>
   </div>
 </footer>
 
-<script src="js/site.js?v=20261202t"></script>
+<script src="js/site.js?v=20261205t"></script>
 </body>
 </html>
