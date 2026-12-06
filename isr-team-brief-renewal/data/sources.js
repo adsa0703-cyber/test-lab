@@ -883,9 +883,9 @@ window.ISR_SOURCES = [
   "summary": "2023~2037 기본계획의 국방부 발간본은 우주기반 감시정찰을 우주 분야 전략기술 ⑩으로 분류한다. 인쇄 46쪽 표 13과 82쪽 부록 1을 참조한다.",
   "locator": "46쪽 표 13, 82쪽 부록 1, 90~91쪽 부록 2",
   "url": "https://dl.nanet.go.kr/view/callViewer.do?controlNo=MONO12023000030622&orgId=dl&linkSysId=NADL",
-  "status": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
+  "status": "국방부 발간본 인쇄쪽 기준(심의안 판본과 구별). 자료실 등록 기록과 대조함.",
   "access": "public",
-  "limits": "국방부 발간본의 인쇄쪽이며 SRC-032 심의안 판본과 구별함. 자료실 등록 기록과 대조함.",
+  "limits": "국방부 발간본 인쇄쪽 기준(심의안 판본과 구별). 자료실 등록 기록과 대조함.",
   "uses": "ISR History ① 정책, AI·AX 거점 ① AI·데이터 병목",
   "kind_raw": "정부 기본계획 발간본"
  },
@@ -906,7 +906,7 @@ window.ISR_SOURCES = [
   "url": "https://kind.krx.co.kr/external/2018/12/05/000041/20181130000722/91370.htm",
   "status": "기존 조사 기록 05:S044와 계약·발행일을 대조함. 2018년 KRX 공시 URL은 응답 없음.",
   "access": "public",
-  "limits": "등록 기록과 발표자료를 확인함. KRX 당시 공시 본문 재요청은 응답 없음. 후속 정정공시 SRC-034와 판본 구별.",
+  "limits": "등록 기록과 발표자료를 확인함. KRX 당시 공시 본문 재요청은 응답 없음. 후속 정정공시와 판본 구별.",
   "uses": "ISR History ② 획득, ISR History ⑤ 주체",
   "kind_raw": "기업 계약 공시"
  },
